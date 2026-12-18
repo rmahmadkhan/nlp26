@@ -1,0 +1,53 @@
+{
+ "file": {
+  "object": "file",
+  "id": "file-4KuQtkTwpZLr6dmrY5cyMz",
+  "purpose": "batch",
+  "filename": "nlp_project_rq2_agreement_batch_input.jsonl",
+  "bytes": 90655,
+  "created_at": 1797254594,
+  "expires_at": 1799846594,
+  "status": "processed",
+  "status_details": null
+ },
+ "batch": {
+  "id": "batch_6b1fedc3a95c8190889bc001285d7f47",
+  "object": "batch",
+  "endpoint": "/v1/chat/completions",
+  "model": null,
+  "errors": null,
+  "input_file_id": "file-4KuQtkTwpZLr6dmrY5cyMz",
+  "completion_window": "24h",
+  "status": "validating",
+  "output_file_id": null,
+  "error_file_id": null,
+  "created_at": 1797254595,
+  "in_progress_at": null,
+  "expires_at": 1797340995,
+  "finalizing_at": null,
+  "completed_at": null,
+  "failed_at": null,
+  "expired_at": null,
+  "cancelling_at": null,
+  "cancelled_at": null,
+  "request_counts": {
+   "total": 0,
+   "completed": 0,
+   "failed": 0
+  },
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "total_tokens": 0,
+   "input_tokens_details": {
+    "cached_tokens": 0
+   },
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "metadata": {
+   "task": "nlp_project_rq2_agreement_check"
+  }
+ }
+}

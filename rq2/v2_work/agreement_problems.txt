@@ -1,0 +1,807 @@
+results 262 flagged 262 missing [] extra []
+Counter({('problem', 'high'): 160, ('ok', 'high'): 87, ('ok', 'medium'): 14, ('problem', 'medium'): 1})
+
+## bioasq-5e3c6e15b5b409ea53000023|RU yes high | Oblique forms required before postpositions.
+  EDIT: Kya do lariyon wala DNA mein breaks ionizing shuaaen se mutaliq hain?
+  SNIP: Kya double stranded DNA mein breaks => Kya do lariyon wala DNA mein breaks || mein breaks ionizing radiation se mutaliq hain? => mein breaks ionizing shuaaen se mutaliq hain?
+  FIX: Kya do lariyon wale DNA mein breaks ionizing shuaaon se mutaliq hain?
+
+## bioasq-5e3c6e15b5b409ea53000023|UR yes high | Oblique plural required before سے.
+  EDIT: کیا دو لڑیوں والا ڈی این اے میں بریکس آئنائزنگ شعاعیں سے متعلق ہیں؟
+  SNIP: کیا ڈبل اسٹرینڈڈ ڈی این اے => کیا دو لڑیوں والا ڈی این اے || میں بریکس آئنائزنگ ریڈی ایشن سے متعلق ہیں؟ => میں بریکس آئنائزنگ شعاعیں سے متعلق ہیں؟
+  FIX: میں بریکس آئنائزنگ شعاعوں سے متعلق ہیں؟
+
+## bioasq-5e44c59848dab47f26000021|RU yes high | Oblique possessive required before falaj.
+  EDIT: Kya tirilazad ko dimaghi sharyan ki bandish ka falaj ke ilaj ke liye istemal karna chahiye?
+  SNIP: Kya tirilazad ko ischemic stroke ke ilaj ke => Kya tirilazad ko dimaghi sharyan ki bandish ka falaj ke ilaj ke
+  FIX: Kya tirilazad ko dimaghi sharyan ki bandish ke falaj ke ilaj ke
+
+## bioasq-5e44c59848dab47f26000021|UR yes high | Oblique possessive required before فالج.
+  EDIT: کیا ٹیریلازاد کو دماغی شریان کی بندش کا فالج کے علاج کے لیے استعمال کرنا چاہیے؟
+  SNIP: کیا ٹیریلازاد کو آئسکیمک اسٹروک کے علاج کے => کیا ٹیریلازاد کو دماغی شریان کی بندش کا فالج کے علاج کے
+  FIX: کیا ٹیریلازاد کو دماغی شریان کی بندش کے فالج کے علاج کے
+
+## bioasq-621b950f3a8413c653000044|UR yes high | Verbal noun needs oblique form.
+  EDIT: کیا SMOC2 زخم بھرنا کے دوران اظہار ہوتا ہے؟
+  SNIP: کیا SMOC2 زخم بھرنے کے دوران اظہار => کیا SMOC2 زخم بھرنا کے دوران اظہار
+  FIX: کیا SMOC2 زخم بھرنے کے دوران اظہار
+
+## bioasq-622629d13a8413c65300007e|RU yes high | Oblique possessive required before sartan.
+  EDIT: Kya FTO lablabe ka sartan ki taraqqi ko barha sakta hai?
+  SNIP: Kya FTO pancreatic cancer ki taraqqi ko => Kya FTO lablabe ka sartan ki taraqqi ko
+  FIX: Kya FTO lablabe ke sartan ki taraqqi ko
+
+## bioasq-622629d13a8413c65300007e|UR yes high | Oblique possessive required before سرطان.
+  EDIT: کیا FTO لبلبے کا سرطان کی ترقی کو بڑھا سکتا ہے؟
+  SNIP: کیا FTO پینکریاس کے کینسر کی ترقی کو => کیا FTO لبلبے کا سرطان کی ترقی کو
+  FIX: کیا FTO لبلبے کے سرطان کی ترقی کو
+
+## bioasq-627a6ef856bf9aee6f000020|RU yes high | Dabao is masculine and oblique.
+  EDIT: Kya lumbar puncture pehla test hai jo barhti hui khopri ke andar ka dabao wale mareez par kiya jana chahiye?
+  SNIP: jo barhti hui intracranial pressure wale mareez par => jo barhti hui khopri ke andar ka dabao wale mareez par
+  FIX: jo barhte hue khopri ke andar ke dabao wale mareez par
+
+## bioasq-627a6ef856bf9aee6f000020|UR yes high | دباؤ is masculine and oblique.
+  EDIT: کیا لمبر پنکچر پہلا ٹیسٹ ہے جو بڑھتی ہوئی کھوپڑی کے اندر کا دباؤ والے مریض پر کیا جانا چاہئے؟
+  SNIP: جو بڑھتی ہوئی انٹراکرینیل پریشر والے مریض پر => جو بڑھتی ہوئی کھوپڑی کے اندر کا دباؤ والے مریض پر
+  FIX: جو بڑھتے ہوئے کھوپڑی کے اندر کے دباؤ والے مریض پر
+
+## bioasq-643c396457b1c7a31500002d|UR yes high | Singular دوا takes ہے.
+  EDIT: کیا کورونا وائرس کے سمپرک میں آنے کے بعد روک تھام کے لیے کوئی دوا دستیاب ہیں؟
+  SNIP: کیا COVID-19 کے سمپرک میں => کیا کورونا وائرس کے سمپرک میں || کے لیے کوئی دوائیں دستیاب ہیں؟ => کے لیے کوئی دوا دستیاب ہیں؟
+  FIX: کے لیے کوئی دوا دستیاب ہے؟
+
+## medmcqa-018e350b-8675-4b2d-99a2-eba98fe07f31|RU yes high | Oblique forms required before postpositions.
+  EDIT: Nauzaida bacha mein sar mein paani bharna ke tamam nishan hain siwaye –a) Sar ka bara hona b) Sunset sign c) Crack post sign d) Depressed bachay ke sar ka narm hissa
+  SNIP: Neonate mein hydrocephalus ke => Nauzaida bacha mein sar mein || Neonate mein hydrocephalus ke tamam nishan => Nauzaida bacha mein sar mein paani bharna ke tamam nishan || sign d) Depressed fontanelle => sign d) Depressed bachay ke sar ka narm hissa
+  FIX: Nauzaida bachay mein sar mein paani bharne ke tamam nishan
+
+## medmcqa-018e350b-8675-4b2d-99a2-eba98fe07f31|UR yes high | Oblique forms required before postpositions.
+  EDIT: نوزائیدہ بچہ میں سرمیں پانی بھرنا کے تمام نشان ہیں سِواے –   a) سر کا بڑا ہونا   b) سن سیٹ سائن   c) کریک پوسٹ سائن   d) سر کا دھنسا ہوا نرم حصہ
+  SNIP: نیونیٹ میں ہائیڈروسفیلس کے => نوزائیدہ بچہ میں سرمیں پانی || نیونیٹ میں ہائیڈروسفیلس کے تمام نشان => نوزائیدہ بچہ میں سرمیں پانی بھرنا کے تمام نشان || پوسٹ سائن d) ڈیپریسڈ فانٹانیل => پوسٹ سائن d) سر کا دھنسا ہوا نرم حصہ
+  FIX: نوزائیدہ بچے میں سر میں پانی بھرنے کے تمام نشان
+
+## medmcqa-0778d314-486a-4af0-b2bd-cab83e7e2166|RU yes high | Oblique possessive required before siaal.
+  EDIT: Ek 10 saal ki larki bukhar, jhunjhunaahat, gardan ki sakhti ke sath pesh hui. dimagh aur reedge ki haddi ka siaal ke natije lahmiyaat 150 mg, shakar 40 mg, chloride 2500 mg ke sath giltiyon ka barhna –
+  SNIP: sath pesh hui. CSF ke natije protein => sath pesh hui. dimagh aur reedge ki haddi ka siaal ke natije lahmiyaat || CSF ke natije protein 150 mg, sugar => siaal ke natije lahmiyaat 150 mg, shakar || protein 150 mg, sugar 40 mg, chloride => lahmiyaat 150 mg, shakar 40 mg, chloride || mg ke sath lymphadenopathy – => mg ke sath giltiyon ka barhna –
+  FIX: sath pesh hui. dimagh aur reedge ki haddi ke siaal ke natije lahmiyaat
+
+## medmcqa-0778d314-486a-4af0-b2bd-cab83e7e2166|UR yes high | Oblique possessives required before postpositions.
+  EDIT: ایک 10 سال کی لڑکی بخار، جھنجھناہٹ، گردن کا اکڑاؤ کے ساتھ پیش ہوئی۔ دماغ اور ریڑھ کی ہڈی کا سیال کے نتائج لحمیات 150 mg، شکر 40 mg، کلورائیڈ 2500 mg کے ساتھ گلٹیوں کا بڑھنا –
+  SNIP: بخار، جھنجھناہٹ، گردن کی سختی کے ساتھ پیش => بخار، جھنجھناہٹ، گردن کا اکڑاؤ کے ساتھ پیش || ساتھ پیش ہوئی۔ CSF کے نتائج پروٹین => ساتھ پیش ہوئی۔ دماغ اور ریڑھ کی ہڈی کا سیال کے نتائج لحمیات || CSF کے نتائج پروٹین 150 mg، شوگر => سیال کے نتائج لحمیات 150 mg، شکر || پروٹین 150 mg، شوگر 40 mg، کلورائیڈ => لحمیات 150 mg، شکر 40 mg، کلورائیڈ || mg کے ساتھ لیمف ایڈینوپیتھی – => mg کے ساتھ گلٹیوں کا بڑھنا –
+  FIX: بخار، جھنجھناہٹ، گردن کے اکڑاؤ کے ساتھ پیش؛ ساتھ پیش ہوئی۔ دماغ اور ریڑھ کی ہڈی کے سیال کے نتائج لحمیات
+
+## medmcqa-086cd30e-0ed9-4b7b-9346-38529b1445b8|RU yes high | Khulna is masculine.
+  EDIT: Ek daai jo PI-IC mein hai, wo hamal ki nigrani kar rahi hai aur hamal ke progression ka paograph maintain kar rahi hai. Paograph plotting kab shuru karni chahiye jab bachadani ke munh ka khulna kitni ho?
+  SNIP: Ek midwife jo PI-IC mein => Ek daai jo PI-IC mein || mein hai, wo pregnancy ki nigrani kar => mein hai, wo hamal ki nigrani kar || rahi hai aur pregnancy ke progression ka => rahi hai aur hamal ke progression ka || karni chahiye jab cervical dilation kitni ho? => karni chahiye jab bachadani ke munh ka khulna kitni ho?
+  FIX: karni chahiye jab bachadani ke munh ka khulna kitna ho?
+
+## medmcqa-086cd30e-0ed9-4b7b-9346-38529b1445b8|UR yes high | کھلنا is masculine.
+  EDIT: ایک دائی جو پی آئی-آئی سی میں ہے، وہ حمل کی نگرانی کر رہی ہے اور حمل کے پروگریشن کا پاؤگراف مینٹین کر رہی ہے۔ پاؤگراف پلاٹنگ کب شروع کرنی چاہیے جب بچہ دانی کے منہ کا کھلنا کتنی ہو؟
+  SNIP: ایک مڈوائف جو پی آئی-آئی => ایک دائی جو پی آئی-آئی || میں ہے، وہ پریگنینسی کی نگرانی کر => میں ہے، وہ حمل کی نگرانی کر || رہی ہے اور پریگنینسی کے پروگریشن کا => رہی ہے اور حمل کے پروگریشن کا || کرنی چاہیے جب سروائیکل ڈائیلیشن کتنی ہو؟ => کرنی چاہیے جب بچہ دانی کے منہ کا کھلنا کتنی ہو؟
+  FIX: کرنی چاہیے جب بچہ دانی کے منہ کا کھلنا کتنا ہو؟
+
+## medmcqa-10050537-157e-47df-8995-ca68cd67467e|UR yes high | Verb must agree with دوا.
+  EDIT: کونسا اینٹی کولینرجک دوا خون دماغی رکاوٹ اور أنول سے نہیں گزرتا؟
+  SNIP: کولینرجک دوا خون دماغ کی حد اور پلیسنٹا سے => کولینرجک دوا خون دماغی رکاوٹ اور أنول سے || کی حد اور پلیسنٹا سے نہیں گزرتا؟ => دماغی رکاوٹ اور أنول سے نہیں گزرتا؟
+  FIX: کولینرجک دوا خون دماغی رکاوٹ اور آنول سے نہیں گزرتی؟
+
+## medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|RU yes high | Masculine oblique plural required.
+  EDIT: Woh khubi jo chambal ko doosri aable daar daane se mukhtalif karti hai woh hai
+  SNIP: Woh khubi jo herpes zoster ko doosri vesiculo => Woh khubi jo chambal ko doosri aable || zoster ko doosri vesiculo butlous eruptions se mukhtalif karti => chambal ko doosri aable daar daane se mukhtalif karti
+  FIX: chambal ko doosre aable daar daanon se mukhtalif karti
+
+## medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|UR yes high | Masculine oblique plural required.
+  EDIT: وہ خوبی جو چبل کو دوسری آبلے دار دانے سے مختلف کرتی ہے وہ ہے
+  SNIP: وہ خوبی جو ہرپیس زوسٹر کو دوسری وسی => وہ خوبی جو چبل کو دوسری آبلے || زوسٹر کو دوسری وسی کیولو بٹلس ایروپشنز سے مختلف کرتی => چبل کو دوسری آبلے دار دانے سے مختلف کرتی
+  FIX: چبل کو دوسرے آبلے دار دانوں سے مختلف کرتی
+
+## medmcqa-23d97589-5dbe-4c51-b3ff-3d102f13d781|UR yes high | Plural noun required with کتنی and ہیں.
+  EDIT: ذیلی مرکز کے لیے خام شرح پیدائش 20 ہے۔ ذیلی مرکز میں کتنی حاملہ عورت رجسٹرڈ ہیں؟
+  SNIP: سب سینٹر کے لیے کروڈ => ذیلی مرکز کے لیے خام || سینٹر کے لیے کروڈ برتھ ریٹ 20 ہے۔ سب => مرکز کے لیے خام شرح پیدائش 20 ہے۔ ذیلی || ریٹ 20 ہے۔ سب سینٹر میں کتنی حاملہ => پیدائش 20 ہے۔ ذیلی مرکز میں کتنی حاملہ || میں کتنی حاملہ عورتیں رجسٹرڈ ہیں؟ => میں کتنی حاملہ عورت رجسٹرڈ ہیں؟
+  FIX: میں کتنی حاملہ عورتیں رجسٹرڈ ہیں؟
+
+## medmcqa-338105fa-a46d-440e-8d92-a1cf4b8ff075|UR yes high | Feminine دوا requires سی.
+  EDIT: ایک مریض دست کی وجہ سے پانی کی کمی کا شکار ہے۔ اس صورت میں کون سا وریدی دوا استعمال کی جاتی ہے؟
+  SNIP: میں کون سا intravenous دوا استعمال کی => میں کون سا وریدی دوا استعمال کی
+  FIX: میں کون سی وریدی دوا استعمال کی
+
+## medmcqa-357b068e-85e8-47c7-80e8-af83875a6986|UR yes high | Treatment phrase does not modify خلا.
+  EDIT: دانتوں کو سیدھا کرنے کا علاج سامنے کے دانتوں کے درمیان خلا کو بہترین طور پر یہ طریقہ برقرار رکھا جاتا ہے:
+  SNIP: Orthodontically treated midline diastema کو بہترین طور => دانتوں کو سیدھا کرنے کا علاج سامنے کے دانتوں کے درمیان خلا کو بہترین طور
+  FIX: دانتوں کو سیدھا کرنے کے علاج سے درست کیے گئے سامنے کے دانتوں کے درمیان خلا کو بہترین طور
+
+## medmcqa-363aca43-6b66-4640-9cfe-93057f5c50f1|UR yes high | دورہ needs oblique form.
+  EDIT: اینجائنا کا شدید دورہ میں nitrates کا major اثر کرنے کا طریقہ ہے:
+  SNIP: Acute attack of angina میں nitrates کا => اینجائنا کا شدید دورہ میں nitrates کا || nitrates کا major mechanism of action ہے: => nitrates کا major اثر کرنے کا طریقہ ہے:
+  FIX: اینجائنا کے شدید دورے میں nitrates کا؛ nitrates کا major اثر کرنے کا طریقہ ہے:
+
+## medmcqa-36b43626-f928-486f-b724-abecea127f62|RU yes high | Genitive agreement and redundant approach.
+  EDIT: Ek jarrah ne cecum ka cancer ke mareez ka operation karne ka faisla kiya hai aur pait ka darmiyani cheera approach ke zariye right hemicolectomy perform karni hai. Aapko mareez ke operation ke liye tayyari karne ki hidayat di gayi hai. Aap kya karenge?
+  SNIP: Ek surgeon ne carcinoma cecum => Ek jarrah ne cecum ka || Ek surgeon ne carcinoma cecum ke mareez => Ek jarrah ne cecum ka cancer || ne carcinoma cecum ke mareez ka => jarrah ne cecum ka cancer ke mareez ka || kiya hai aur midline laparotomy approach ke zariye => kiya hai aur pait ka darmiyani cheera approach ke zariye
+  FIX: Ek jarrah ne cecum ka; Ek jarrah ne cecum ka cancer; jarrah ne cecum ke cancer ke mareez ka; kiya hai aur pait ke darmiyani cheere ke zariye
+
+## medmcqa-36b43626-f928-486f-b724-abecea127f62|UR yes high | Genitive agreement and redundant approach.
+  EDIT: ایک جراح نے سیکم کا کینسر کے مریض کا جراحی کرنے کا فیصلہ کیا ہے اور پیٹ کا درمیانی چیرا اپروچ کے ذریعے رائٹ ہیمیکولیکٹمی پرفارم کرنی ہے۔ آپ کو مریض کے جراحی کے لیے تیاری کرنے کی ہدایت دی گئی ہے۔ آپ کیا کریں گے؟
+  SNIP: ایک سرجن نے کارسینوما سیکم => ایک جراح نے سیکم کا || ایک سرجن نے کارسینوما سیکم کے مریض => ایک جراح نے سیکم کا کینسر || نے کارسینوما سیکم کے مریض کا => جراح نے سیکم کا کینسر کے مریض کا || کے مریض کا آپریشن کرنے کا فیصلہ => کے مریض کا جراحی کرنے کا فیصلہ || کیا ہے اور مڈ لائن لیپاروٹمی اپروچ کے ذریعے => کیا ہے اور پیٹ کا درمیانی چیرا اپروچ کے ذریعے || کو مریض کے آپریشن کے لیے تیاری => کو مریض کے جراحی کے لیے تیاری
+  FIX: ایک جراح نے سیکم کا؛ ایک جراح نے سیکم کا کینسر؛ جراح نے سیکم کے کینسر کے مریض کا؛ کے مریض کی جراحی کرنے کا فیصلہ؛ کیا ہے اور پیٹ کے درمیانی چیرے کے ذریعے؛ کو مریض کی جراحی کے لیے تیاری
+
+## medmcqa-376472be-1031-446f-abbd-f35a14669d7f|RU yes high | Typo and oblique genitive.
+  EDIT: 8 saal ka bacha apna uproti jabray ka markazi daant 10 mahine pehle fracture kar chuka hai. daant ka goda ka koi response nahi hai. Radiograph mein koi periapical zakham nahi hai. Munasib ilaaj yeh hai:
+  SNIP: ka bacha apna maxillary central incisor 10 mahine pehle => ka bacha apna uproti jabray ka markazi daant 10 mahine pehle || kar chuka hai. Pulp ka koi response => kar chuka hai. daant ka goda ka koi response || mein koi periapical lesion nahi hai. Munasib => mein koi periapical zakham nahi hai. Munasib
+  FIX: ka bacha apna oopri jabray ka markazi daant 10 mahine pehle; kar chuka hai. daant ke goode ka koi response; mein koi periapical zakham nahi hai. Munasib
+
+## medmcqa-376472be-1031-446f-abbd-f35a14669d7f|UR yes high | Wrong verbal slot and genitive agreement.
+  EDIT: ۸ سال کا بچہ اپنا اوپر والے جبڑے کا مرکزی دانت ۱۰ مہینے پہلے ہڈی کا ٹوٹنا کر چکا ہے۔ دانت کا گودا کا کوئی رسپانس نہیں ہے۔ ریڈیوگراف میں کوئی پیری ایپیکل زخم نہیں ہے۔ مناسب علاج یہ ہے:
+  SNIP: کا بچہ اپنا میکسلیری سینٹرل انسیزر ۱۰ مہینے پہلے => کا بچہ اپنا اوپر والے جبڑے کا مرکزی دانت ۱۰ مہینے پہلے || ۱۰ مہینے پہلے فریکچر کر چکا ہے۔ => ۱۰ مہینے پہلے ہڈی کا ٹوٹنا کر چکا ہے۔ || کر چکا ہے۔ پلپ کا کوئی رسپانس => کر چکا ہے۔ دانت کا گودا کا کوئی رسپانس || میں کوئی پیری اپیکل لیژن نہیں ہے۔ مناسب => میں کوئی پیری ایپیکل زخم نہیں ہے۔ مناسب
+  FIX: کا بچہ اپنا اوپر والے جبڑے کا مرکزی دانت ۱۰ مہینے پہلے؛ ۱۰ مہینے پہلے توڑ چکا ہے۔؛ کر چکا ہے۔ دانت کے گودے کا کوئی رسپانس؛ میں کوئی پیری ایپیکل زخم نہیں ہے۔ مناسب
+
+## medmcqa-3a9f2b69-a6e9-437a-aec2-955872905eec|UR yes high | Oblique adjective required before میں.
+  EDIT: نیچے دیے گئے حل کرنے والا مائع میں سے کون سا سب سے محفوظ اور موثر گٹّا پرچا حل کرنے والا مائع ہے؟
+  SNIP: نیچے دیے گئے سالوینٹ میں سے کون => نیچے دیے گئے حل کرنے والا مائع میں سے کون || موثر گٹّا پرچا سالوینٹ ہے؟ => موثر گٹّا پرچا حل کرنے والا مائع ہے؟
+  FIX: نیچے دیے گئے حل کرنے والے مائع میں سے کون؛ موثر گٹّا پرچا حل کرنے والا مائع ہے؟
+
+## medmcqa-3b566437-e44a-4c6a-a0e1-973042e5819c|RU yes high | Plural subject and oblique noun.
+  EDIT: Resha jo seedha Purkinje cell of chota dimagh tak pohanchti hain, woh in mein se kis se nikalti hain:
+  SNIP: Fibers jo seedha Purkinje => Resha jo seedha Purkinje || Purkinje cell of cerebellum tak pohanchti hain, => Purkinje cell of chota dimagh tak pohanchti hain,
+  FIX: Reshay jo seedha Purkinje; Purkinje cell of chotay dimagh tak pohanchti hain,
+
+## medmcqa-3b566437-e44a-4c6a-a0e1-973042e5819c|UR yes high | Oblique adjective required before تک.
+  EDIT: فائبرز جو سیدھا پرکنجے سیل آف چھوٹا دماغ تک پہنچتی ہیں، وہ ان میں سے کس سے نکلتی ہیں:
+  SNIP: پرکنجے سیل آف سیریبلم تک پہنچتی ہیں، => پرکنجے سیل آف چھوٹا دماغ تک پہنچتی ہیں،
+  FIX: پرکنجے سیل آف چھوٹے دماغ تک پہنچتی ہیں،
+
+## medmcqa-3ff2f4ae-4e85-475c-9456-223c81930e98|RU yes high | Genitive agrees with madaniyat.
+  EDIT: Mutaabiq scientiston ke, haal hi mein ki gayi tahqiqat enamel prism ke madaniyat ki kami ke pattern ke baare mein kehti hain, sach yeh hai:
+  SNIP: enamel prism ke demineralization ke pattern ke => enamel prism ke madaniyat ki kami ke pattern ke
+  FIX: enamel prism ki madaniyat ki kami ke pattern ke
+
+## medmcqa-3ff2f4ae-4e85-475c-9456-223c81930e98|UR yes high | Genitive agrees with معدنیات.
+  EDIT: مطابق سائنسدانوں کے، حال ہی میں کی گئی تحقیق تحقیق اینامل پریزم کے معدنیات کی کمی کے پیٹرن کے بارے میں کہتی ہے، سچ یہ ہے:
+  SNIP: اینامل پریزم کے ڈی منرلائزیشن کے پیٹرن کے => اینامل پریزم کے معدنیات کی کمی کے پیٹرن کے
+  FIX: اینامل پریزم کی معدنیات کی کمی کے پیٹرن کے
+
+## medmcqa-40a0dd3c-a176-4669-964e-5583d3917c4d|RU yes high | Bukhar takes oblique genitive.
+  EDIT: Na maloom wajah ka bukhar ki tareef mein sab shamil hain siwaye:
+  SNIP: Pyrexia of unknown origin ki tareef mein => Na maloom wajah ka bukhar ki tareef mein
+  FIX: Na maloom wajah ke bukhar ki tareef mein
+
+## medmcqa-40a0dd3c-a176-4669-964e-5583d3917c4d|UR yes high | بخار takes oblique genitive.
+  EDIT: نا معلوم وجہ کا بخار کی تعریف میں سب شامل ہیں سِواے:
+  SNIP: Pyrexia of unknown origin کی تعریف میں => نا معلوم وجہ کا بخار کی تعریف میں
+  FIX: نا معلوم وجہ کے بخار کی تعریف میں
+
+## medmcqa-44bb378d-cada-475a-88a0-1383d314bae0|RU yes high | Agreement with sarna, nok and rasoli.
+  EDIT: Ek be-aalamat daant ke occlusal satah par gehri daant ka sarna hai. Radiograph mein daant ke nok par shuaon ko rokne wala rasoli nazar aata hai; yeh rasoli sab se zyada mumkin hai ke:
+  SNIP: satah par gehri caries hai. Radiograph mein => satah par gehri daant ka sarna hai. Radiograph mein || mein daant ke apex par radiopaque mass => mein daant ke nok par shuaon ko || ke apex par radiopaque mass nazar aata hai; => ke nok par shuaon ko rokne wala rasoli nazar aata hai; || aata hai; yeh mass sab se zyada => aata hai; yeh rasoli sab se zyada
+  FIX: satah par daant ka gehra sarna hai. Radiograph mein; mein daant ki nok par shuaon ko; ki nok par shuaon ko rokne wali rasoli nazar aati hai; aata hai; yeh rasoli sab se zyada
+
+## medmcqa-44bb378d-cada-475a-88a0-1383d314bae0|UR yes high | Agreement with سڑنا and نوک.
+  EDIT: ایک بے علامت دانت کے اوکلوزل سطح پر گہری دانت کا سڑنا ہے۔ ریڈیئوگراف میں دانت کے نوک پر شعاعوں کو روکنے والا ماس نظر آتا ہے؛ یہ ماس سب سے زیادہ ممکن ہے کہ:
+  SNIP: سطح پر گہری کیریز ہے۔ ریڈیئوگراف میں => سطح پر گہری دانت کا سڑنا ہے۔ ریڈیئوگراف میں || میں دانت کے ایپیکس پر ریڈیواپیک ماس => میں دانت کے نوک پر شعاعوں کو || کے ایپیکس پر ریڈیواپیک ماس نظر آتا => کے نوک پر شعاعوں کو روکنے والا ماس نظر آتا
+  FIX: سطح پر دانت کا گہرا سڑنا ہے۔ ریڈیئوگراف میں؛ میں دانت کی نوک پر شعاعوں کو؛ کی نوک پر شعاعوں کو روکنے والا ماس نظر آتا
+
+## medmcqa-470d2dcb-0af2-4dae-8598-208eff783a95|UR yes high | Misspelled نیلاہٹ.
+  EDIT: ایک نیا پیدا شدہ بچہ جس کو مرکزی نلاہٹ ہے اور پیدائش کے دوسرے دن چھوٹا سسٹولک مرمر سنائی دیتا ہے۔ تشخیص ہے –
+  SNIP: جس کو مرکزی نیلا پن ہے اور پیدائش => جس کو مرکزی نلاہٹ ہے اور پیدائش
+  FIX: جس کو مرکزی نیلاہٹ ہے اور پیدائش
+
+## medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|RU yes high | Missing postposition and oblique infinitive.
+  EDIT: Esophageal varices khoon behna mein, in mein se konsa istemal nahi hota?
+  SNIP: Esophageal varices bleeding mein, in mein => Esophageal varices khoon behna mein, in mein
+  FIX: Esophageal varices se khoon behne mein, in mein
+
+## medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|UR yes high | Missing postposition and oblique infinitive.
+  EDIT: ایسوفیجیل ویرائسس خون بہنا میں، ان میں سے کون سا استعمال نہیں ہوتا؟
+  SNIP: ایسوفیجیل ویرائسس بلیڈنگ میں، ان میں => ایسوفیجیل ویرائسس خون بہنا میں، ان میں
+  FIX: ایسوفیجیل ویرائسس سے خون بہنے میں، ان میں
+
+## medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|RU yes high | Dabao takes oblique genitive.
+  EDIT: Gardan ki wareed ka dabao mein C wave ki wajah
+  SNIP: JVP mein C wave => Gardan ki wareed ka dabao mein C wave
+  FIX: Gardan ki wareed ke dabao mein C wave
+
+## medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|UR yes high | دباؤ takes oblique genitive.
+  EDIT: گردن کی ورید کا دباؤ میں C wave کی وجہ
+  SNIP: JVP میں C wave => گردن کی ورید کا دباؤ میں C wave
+  FIX: گردن کی ورید کے دباؤ میں C wave
+
+## medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|RU yes high | Haddi is feminine.
+  EDIT: Halaq ka kurkuri haddi kis cheez se taraqqi karta hai:
+  SNIP: Larynx ka cartilage kis => Halaq ka kurkuri haddi || Larynx ka cartilage kis cheez se => Halaq ka kurkuri haddi kis cheez se
+  FIX: Halaq ki kurkuri haddi; Halaq ki kurkuri haddi kis cheez se
+
+## medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|UR yes high | ہڈی is feminine.
+  EDIT: حلق کا کرکری ہڈی کس چیز سے ترقی کرتا ہے:
+  SNIP: Larynx کا cartilage کس => حلق کا کرکری ہڈی || Larynx کا cartilage کس چیز سے => حلق کا کرکری ہڈی کس چیز سے
+  FIX: حلق کی کرکری ہڈی؛ حلق کی کرکری ہڈی کس چیز سے
+
+## medmcqa-4f2920dd-315c-4f5a-9208-80a4c443ceab|RU yes high | Duplicated phrase and oblique shoba.
+  EDIT: Ek 50 saal ki aurat, jise dama ki tashkhis pehle se hai, AIIMS hungami shoba mein shiddat bhari saans ki takleef, paseena aana aur sain sain ki awaz ki shikayat ke saath pesh hui. Jaanch par pata chala ke mareez hosh mein hai, saans ki raftaar 30 dafa har minute, khoon ka dabao 96/64 mm Hg aur nabz ki raftaar ki raftaar 144 dafa har minute hai. Ek arterial blood gas test mein pH 7.2, pO2 50 mm Hg 
+  SNIP: ki aurat, jise bronchial asthma ki tashkhis pehle => ki aurat, jise dama ki tashkhis pehle || se hai, AIIMS emergency mein shiddat bhari => se hai, AIIMS hungami shoba mein shiddat bhari || paseena aana aur wheezing ki shikayat ke => paseena aana aur sain sain ki awaz ki shikayat ke || mm Hg aur pulse ki raftaar 144 => mm Hg aur nabz ki raftaar ki raftaar 144 || minute hai. Ek aerial blood gas analysis => minute hai. Ek arterial blood gas test || aerial blood gas analysis mein pH 7.2, => arterial blood gas test mein pH 7.2,
+  FIX: ki aurat, jise dama ki tashkhis pehle; se hai, AIIMS ke hungami shobay mein shiddat bhari; paseena aana aur sain sain ki awaz ki shikayat ke; mm Hg aur nabz ki raftaar 144; minute hai. Ek arterial blood gas test; arterial blood gas test mein pH 7.2,
+
+## medmcqa-4f844d64-4b97-4a11-997c-ec1bfb5d75e4|RU yes high | Oblique infinitive and masculine tajziya.
+  EDIT: 14 saal ke larke ke class II die 1 daanton ka theek tarah se na milna ke liye, kaun si tajziya daanton ke nikaalne ka pata lagane ke liye zaroori hai?
+  SNIP: II die 1 malocclusion ke liye, kaun => II die 1 daanton ka theek tarah se na milna ke liye, kaun || liye, kaun si analysis daanton ke nikaalne => liye, kaun si tajziya daanton ke nikaalne
+  FIX: II die 1 daanton ka theek tarah se na milne ke liye, kaun; liye, kaun sa tajziya daanton ke nikaalne
+
+## medmcqa-4f844d64-4b97-4a11-997c-ec1bfb5d75e4|UR yes high | Infinitives need oblique forms.
+  EDIT: 14 سال کے لڑکے کے کلاس II ڈائی 1 دانتوں کا ٹھیک طرح سے نہ ملنا کے لیے، کون سی انالیسس دانت نکالنا کا پتہ لگانے کے لیے ضروری ہے؟
+  SNIP: II ڈائی 1 مال اکلوژن کے لیے، کون => II ڈائی 1 دانتوں کا ٹھیک طرح سے نہ ملنا کے لیے، کون || کون سی انالیسس دانتوں کے نکالنے کا پتہ لگانے => کون سی انالیسس دانت نکالنا کا پتہ لگانے
+  FIX: II ڈائی 1 دانتوں کا ٹھیک طرح سے نہ ملنے کے لیے، کون؛ کون سی انالیسس دانت نکالنے کا پتہ لگانے
+
+## medmcqa-52e11926-2d45-4bbd-aa2d-f1c4cf6e4682|UR yes high | سرطان takes oblique genitive.
+  EDIT: منہ کا سرطان کے سب سے زیادہ خطرے والے افراد
+  SNIP: زبانی کینسر کے سب سے => منہ کا سرطان کے سب سے
+  FIX: منہ کے سرطان کے سب سے
+
+## medmcqa-562c151c-3bd4-4b3d-8bb1-118503304818|UR yes high | Duplicate noun, oblique plural and wrong slot.
+  EDIT: روٹ کنال شدہ دانت پچھلے دانت انٹریٹڈ دانت کے مقابلے میں زیادہ آسانی سے ہڈی کا ٹوٹنا کے لیے زیادہ محتاج ہوتے ہیں کیونکہ:
+  SNIP: اینڈوڈونٹکلی ٹریٹڈ پوسٹیریئر دانت انٹریٹڈ دانتوں => روٹ کنال شدہ دانت پچھلے دانت انٹریٹڈ دانت || پوسٹیریئر دانت انٹریٹڈ دانتوں کے مقابلے میں => پچھلے دانت انٹریٹڈ دانت کے مقابلے میں || زیادہ آسانی سے ٹوٹنے کے لیے زیادہ => زیادہ آسانی سے ہڈی کا ٹوٹنا کے لیے زیادہ
+  FIX: روٹ کنال شدہ پچھلے دانت انٹریٹڈ دانتوں؛ پچھلے دانت انٹریٹڈ دانتوں کے مقابلے میں؛ زیادہ آسانی سے ٹوٹنے کے لیے زیادہ
+
+## medmcqa-5bfd1b1b-9631-4170-b708-e0504da5086e|RU yes high | Wrong phrase order, duplication and agreement.
+  EDIT: Ek chronic sharabi mareez hangami shoba mein shadid dard-e-pet ka oopri hissa aur kai dafa ulti ke sath aaya. Jaanch par, upper pet ka oopri hissa mein pet ka sakht hona mojood thi. seene ka x-ray normal thi. Agla behtareen qadam kya hai?
+  SNIP: chronic sharabi mareez emergency mein shadid dard-e-epigastrium => chronic sharabi mareez hangami shoba mein shadid dard-e-pet || emergency mein shadid dard-e-epigastrium aur kai dafa => shoba mein shadid dard-e-pet ka oopri hissa aur kai dafa || Jaanch par, upper epigastrium mein guarding mojood => Jaanch par, upper pet ka oopri hissa mein pet ka || upper epigastrium mein guarding mojood thi. Chest => oopri hissa mein pet ka sakht hona mojood thi. seene || guarding mojood thi. Chest X-ray normal thi. Agla => hona mojood thi. seene ka x-ray normal thi. Agla
+  FIX: chronic sharabi mareez hangami shobay mein pet ke oopri hissay mein shadid dard; shobay mein pet ke oopri hissay mein shadid dard aur kai dafa; Jaanch par, pet ke oopri hissay mein pet ka; oopri hissay mein pet ka sakht hona mojood tha. seene; hona mojood tha. seene ka x-ray normal tha. Agla
+
+## medmcqa-5bfd1b1b-9631-4170-b708-e0504da5086e|UR yes high | Wrong phrase order, duplication and agreement.
+  EDIT: ایک دائمی شرابی مریض ایمرجنسی میں شدید دردِ پیٹ کا اوپری حصہ اور کئی دفعہ الٹی کے ساتھ آیا۔ جانچ پر، اپر پیٹ کا اوپری حصہ میں پیٹ کا سخت ہونا موجود تھی۔ سینے کا ایکسرے نارمل تھی۔ اگلا بہترین قدم کیا ہے؟
+  SNIP: ایک کرونک شرابی مریض ایمرجنسی => ایک دائمی شرابی مریض ایمرجنسی || میں شدید دردِ ایپی گیسٹریم اور کئی دفعہ => میں شدید دردِ پیٹ کا اوپری حصہ اور کئی دفعہ || جانچ پر، اپر ایپی گیسٹریم میں گارڈنگ موجود => جانچ پر، اپر پیٹ کا اوپری حصہ میں پیٹ کا || ایپی گیسٹریم میں گارڈنگ موجود تھی۔ چیسٹ => اوپری حصہ میں پیٹ کا سخت ہونا موجود تھی۔ سینے || گارڈنگ موجود تھی۔ چیسٹ ایکس رے نارمل تھی۔ اگلا => ہونا موجود تھی۔ سینے کا ایکسرے نارمل تھی۔ اگلا
+  FIX: ایک دائمی شرابی مریض ایمرجنسی؛ میں پیٹ کے اوپری حصے میں شدید درد اور کئی دفعہ؛ جانچ پر، پیٹ کے اوپری حصے میں پیٹ کا؛ اوپری حصے میں پیٹ کا سخت ہونا موجود تھا۔ سینے؛ ہونا موجود تھا۔ سینے کا ایکسرے نارمل تھا۔ اگلا
+
+## medmcqa-5ca66e2e-503b-4847-a729-c8be53fa9325|RU yes high | Tadad is feminine.
+  EDIT: Miyadi bukhar mein monocyte ki tadad barhta hai aur neeche diye gaye kaun se halat mein bhi?
+  SNIP: Typhoid mein Monocytic count => Miyadi bukhar mein monocyte ki || Typhoid mein Monocytic count barhta hai aur => Miyadi bukhar mein monocyte ki tadad barhta hai aur
+  FIX: Miyadi bukhar mein monocyte ki tadad barhti hai aur
+
+## medmcqa-5ca66e2e-503b-4847-a729-c8be53fa9325|UR yes high | تعداد is feminine.
+  EDIT: میعادی بخار میں مونو سائیٹ کی تعداد بڑھتا ہے اور نیچے دیے گئے کون سے حالات میں بھی؟
+  SNIP: ٹائفائیڈ میں مونو سائٹک => میعادی بخار میں مونو سائیٹ || ٹائفائیڈ میں مونو سائٹک کاؤنٹ بڑھتا ہے اور => بخار میں مونو سائیٹ کی تعداد بڑھتا ہے اور
+  FIX: بخار میں مونو سائیٹ کی تعداد بڑھتی ہے اور
+
+## medmcqa-639123bc-8fe4-40b6-966d-a564fb9c9dd7|RU yes high | Oblique form before mein.
+  EDIT: Seese ka zahar mein, heme biosynthetic pathway ke kuch enzymes ki rokawat hoti hai. Iska asar khoon mein kis maddah ke jama hone se zahir hota hai?
+  SNIP: Lead zeharat mein, heme biosynthetic => Seese ka zahar mein, heme biosynthetic
+  FIX: Seese ke zahar mein, heme biosynthetic
+
+## medmcqa-639123bc-8fe4-40b6-966d-a564fb9c9dd7|UR yes high | Possessive and noun need oblique forms.
+  EDIT: سیسے کا زہر میں، ہیم حیاتیاتی ترکیب کا راستہ کے کچھ enzymes کی روکawat ہوتی ہے۔ اس کا اثر خون میں کس مادہ کے جمع ہونے سے ظاہر ہوتا ہے؟
+  SNIP: لیڈ زہرات میں، ہیم biosynthetic => سیسے کا زہر میں، ہیم حیاتیاتی || زہرات میں، ہیم biosynthetic pathway کے کچھ enzymes => زہر میں، ہیم حیاتیاتی ترکیب کا راستہ کے کچھ enzymes
+  FIX: زہر میں، ہیم حیاتیاتی ترکیب کے راستے کے کچھ enzymes
+
+## medmcqa-66092ccf-9a06-466a-a08f-8964f3091a9c|RU yes high | Oblique possessive before infection.
+  EDIT: 4 saal ke bache mein kaan ka shadeed peep dar infection ke sath infekt karne wala jarthuma mumkin hai –
+  SNIP: ke bache mein ASOM ke sath infekt => ke bache mein kaan ka shadeed peep dar infection ke sath infekt || infekt karne wala organism mumkin hai – => infekt karne wala jarthuma mumkin hai –
+  FIX: ke bache mein kaan ke shadeed peep dar infection ke sath infekt
+
+## medmcqa-68902ae5-487b-4240-9fc5-fd3d61d764b0|RU yes high | Plural and oblique forms required.
+  EDIT: Neeche diye gaye tamam pattha ko "chabana ke pattha" ke taur par group kiya gaya hai siwaye:
+  SNIP: diye gaye tamam muscles ko "mastication ke => diye gaye tamam pattha ko "chabana ke || tamam muscles ko "mastication ke muscles" ke => tamam pattha ko "chabana ke pattha" ke || ko "mastication ke muscles" ke taur par => ko "chabana ke pattha" ke taur par
+  FIX: tamam patthon ko "chabane ke patthay" ke
+
+## medmcqa-68902ae5-487b-4240-9fc5-fd3d61d764b0|UR yes high | Plural and oblique forms required.
+  EDIT: نیچے دیے گئے تمام پٹھا کو "چبانا کے پٹھا" کے طور پر گروپ کیا گیا ہے سوائے:
+  SNIP: دیے گئے تمام ماسلز کو "ماسٹیکیشن کے => دیے گئے تمام پٹھا کو "چبانا کے || تمام ماسلز کو "ماسٹیکیشن کے ماسلز" کے => تمام پٹھا کو "چبانا کے پٹھا" کے || کو "ماسٹیکیشن کے ماسلز" کے طور پر => کو "چبانا کے پٹھا" کے طور پر
+  FIX: تمام پٹھوں کو "چبانے کے پٹھے" کے
+
+## medmcqa-6f03967a-8c4b-4a57-8443-1c81d4543711|RU yes high | Oblique forms required.
+  EDIT: 6 mahine ke larke mein dono gurdayon ko shamil karne wale primary grade V peshab ka masanay se gurday ki naali ki taraf ulta bahao ka pasandeeda ilaaj hai –
+  SNIP: primary grade V vesicoureteric reflux ka pasandeeda ilaaj => primary grade V peshab ka masanay se gurday ki naali ki taraf ulta bahao ka pasandeeda ilaaj
+  FIX: primary grade V peshab ke masanay se gurday ki naali ki taraf ulte bahao ka pasandeeda ilaaj
+
+## medmcqa-6f03967a-8c4b-4a57-8443-1c81d4543711|UR yes high | Plural and oblique forms required.
+  EDIT: 6 مہینے کے لڑکے میں دونوں گردہ کو شامل کرنے والے پرائمری گریڈ V پیشاب کا مثانے سے گردے کی نالی کی طرف الٹا بہاؤ کا پسندیدہ علاج ہے –
+  SNIP: لڑکے میں دونوں گردوں کو شامل کرنے => لڑکے میں دونوں گردہ کو شامل کرنے || پرائمری گریڈ V ویسیکوریٹریریک ریفلاکس کا پسندیدہ علاج => پرائمری گریڈ V پیشاب کا مثانے سے گردے کی نالی کی طرف الٹا بہاؤ کا پسندیدہ علاج
+  FIX: لڑکے میں دونوں گردوں کو شامل کرنے؛ پرائمری گریڈ V پیشاب کے مثانے سے گردے کی نالی کی طرف الٹے بہاؤ کا پسندیدہ علاج
+
+## medmcqa-70d87e90-4362-422a-9611-847021b23c33|RU yes high | Oblique forms before mein.
+  EDIT: Dil ka daura mein pehla enzyme jo barhta hai:
+  SNIP: Myocardial infarction mein pehla enzyme => Dil ka daura mein pehla enzyme
+  FIX: Dil ke daure mein pehla enzyme
+
+## medmcqa-70d87e90-4362-422a-9611-847021b23c33|UR yes high | Oblique forms before میں.
+  EDIT: دل کا دورہ میں پہلا enzyme جو بڑھتا ہے:
+  SNIP: Myocardial infarction میں پہلا enzyme => دل کا دورہ میں پہلا enzyme
+  FIX: دل کے دورے میں پہلا enzyme
+
+## medmcqa-756277e4-4420-466e-adee-3aee112a7b69|UR yes high | Both eyes require oblique plural.
+  EDIT: امتحان میں 18 مہینے کے بچے کی دونوں آنکھ میں اندر کی طرف مڑوّت ہے، ان میں سے کون سا معائنہ کرنا چاہیے؟
+  SNIP: بچے کی دونوں آنکھوں میں اندر کی => بچے کی دونوں آنکھ میں اندر کی || سے کون سا ٹیسٹ کرنا چاہیے؟ => سے کون سا معائنہ کرنا چاہیے؟
+  FIX: بچے کی دونوں آنکھوں میں اندر کی
+
+## medmcqa-78cde0de-1205-4bcb-a646-992a909fd268|RU yes high | Plural deaths and children required.
+  EDIT: 2012 ke data ke mutabiq abadi ke liye nawazaida bachon ki sharah amwaat ka hisaab lagayen. nauzaida bachay ki maut ki tadaad- 450, murda paidaish ki tadaad- 212, zinda paida honay walon ki kul tadaad- 12,450.
+  SNIP: abadi ke liye neonatal mortality rate ka hisaab lagayen. => abadi ke liye nawazaida bachon ki sharah amwaat ka hisaab lagayen. || ka hisaab lagayen. Neonatal mautain ki tadaad- 450, => ka hisaab lagayen. nauzaida bachay ki maut ki tadaad- 450, || ki tadaad- 450, stillbirths ki tadaad- 212, => ki tadaad- 450, murda paidaish ki tadaad- 212,
+  FIX: ka hisaab lagayen. nauzaida bachon ki mauton ki tadaad- 450,
+
+## medmcqa-78cde0de-1205-4bcb-a646-992a909fd268|UR yes high | Plural deaths and children required.
+  EDIT: 2012 کے ڈیٹا کے مطابق آبادی کے لیے نوزائیدہ بچوں کی شرح اموات کا حساب لگائیں۔ نوزائیدہ بچے کی موت کی تعداد- 450، مردہ پیدائش کی تعداد- 212، زندہ پیدا ہونے والوں کی کل تعداد- 12,450۔
+  SNIP: آبادی کے لیے نیونٹل مورٹالٹی ریٹ کا حساب لگائیں۔ => آبادی کے لیے نوزائیدہ بچوں کی شرح اموات کا حساب لگائیں۔ || کا حساب لگائیں۔ نیونٹل موتوں کی تعداد- 450، => کا حساب لگائیں۔ نوزائیدہ بچے کی موت کی تعداد- 450، || کی تعداد- 450، سٹیل برتھز کی تعداد- 212، => کی تعداد- 450، مردہ پیدائش کی تعداد- 212،
+  FIX: کا حساب لگائیں۔ نوزائیدہ بچوں کی موتوں کی تعداد- 450،
+
+## medmcqa-822d5c68-39fe-40e8-97ef-f50d7af91ebb|UR yes high | Possessive needs oblique form.
+  EDIT: ایک نوزائیدہ بچہ بغیر کسی جلد کا داغ کے ورم دماغ ڈیویلپ کرتا ہے۔ سب سے ممکن سبب بننے والا جرثومہ ہے –
+  SNIP: ایک نیا پیدا شدہ بچہ بغیر کسی => ایک نوزائیدہ بچہ بغیر کسی || بغیر کسی جلد کے داغ کے اینسفالائٹس => بغیر کسی جلد کا داغ کے ورم || کے داغ کے اینسفالائٹس ڈیویلپ کرتا ہے۔ => کا داغ کے ورم دماغ ڈیویلپ کرتا ہے۔ || سبب بننے والا آرگنزم ہے – => سبب بننے والا جرثومہ ہے –
+  FIX: بغیر کسی جلد کے داغ کے ورم؛ کے داغ کے ورم دماغ ڈیویلپ کرتا ہے۔
+
+## medmcqa-8adc8a84-b0a1-4b6c-b076-91ba05e9a37e|RU yes high | Adjective requires oblique form.
+  EDIT: Chota dimagh se nikalne wale efferent tracts kahan se uthte hain:
+  SNIP: Cerebellum se nikalne wale => Chota dimagh se nikalne wale
+  FIX: Chote dimagh se nikalne wale
+
+## medmcqa-8adc8a84-b0a1-4b6c-b076-91ba05e9a37e|UR yes high | Adjective requires oblique form.
+  EDIT: چھوٹا دماغ سے نکلنے والے efferent tracts کہاں سے اٹھتے ہیں:
+  SNIP: Cerebellum سے نکلنے والے => چھوٹا دماغ سے نکلنے والے
+  FIX: چھوٹے دماغ سے نکلنے والے
+
+## medmcqa-96b90e71-5964-4438-8852-9bf9af38ad44|UR yes high | Duplicated expansion.
+  EDIT: ایک 10 سال کا مریض دونوں طرف کا کٹا ہوا ہونٹ اور تالو (دونوں طرف کا کٹا ہوا ہونٹ اور تالو) کے ساتھ ڈپارٹمنٹ میں رپورٹ ہوا؛ اوپری جبڑے کی چوڑائی نارمل تھی، بغل کا سامنے والا دانت کانجینیٹل طور پر مسنگ تھا اور نوکیلا دانت پھنسا ہوا تھا۔ علاج کا طریقہ کیا ہوگا؟
+  SNIP: سال کا مریض BCLP (bilateral cleft lip اور palate) کے => سال کا مریض دونوں طرف کا کٹا ہوا ہونٹ اور تالو (دونوں || cleft lip اور palate) کے ساتھ ڈپارٹمنٹ => ہوا ہونٹ اور تالو (دونوں طرف کا کٹا ہوا ہونٹ اور تالو) کے ساتھ ڈپارٹمنٹ || میں رپورٹ ہوا؛ میکسیلری ٹرانسورس چوڑائی نارمل تھی، => میں رپورٹ ہوا؛ اوپری جبڑے کی چوڑائی نارمل تھی، || چوڑائی نارمل تھی، لیٹرل انسیزر کانجینیٹل طور پر => چوڑائی نارمل تھی، بغل کا سامنے والا دانت کانجینیٹل طور پر || مسنگ تھا اور کینائن امپیکٹڈ تھا۔ علاج کا => مسنگ تھا اور نوکیلا دانت پھنسا ہوا تھا۔ علاج کا
+  FIX: سال کا مریض دونوں طرف کا کٹا ہوا ہونٹ اور تالو کے ساتھ ڈپارٹمنٹ
+
+## medmcqa-9c728d18-2481-4292-bd23-e13be8e509ed|RU yes high | Oblique plural required.
+  EDIT: Reerh ki haddi mein mojood kul manka ki tadaad kitni hai?
+  SNIP: Vertebral column mein mojood kul => Reerh ki haddi mein mojood kul || mein mojood kul vertebrae ki tadaad kitni => mein mojood kul manka ki tadaad kitni
+  FIX: mein mojood kul mankon ki tadaad kitni
+
+## medmcqa-9c728d18-2481-4292-bd23-e13be8e509ed|UR yes high | Oblique plural required.
+  EDIT: ریڑھ کی ہڈی میں موجود کل منکا کی تعداد کتنی ہے؟
+  SNIP: ورٹیبرل کالم میں موجود کل => ریڑھ کی ہڈی میں موجود کل || میں موجود کل ورٹیبری کی تعداد کتنی => میں موجود کل منکا کی تعداد کتنی
+  FIX: میں موجود کل منکوں کی تعداد کتنی
+
+## medmcqa-9f529003-8d44-442b-8dfc-f839e7f96a72|RU yes high | Infinitive needs oblique form.
+  EDIT: Ek 56 saal ka mareez hangami shoba mein aaya jis ke paas massive khansi mein khoon aana ki tareekh thi. Us ke routine investigations aur seene ka x-ray normal thay. Neeche mein se konsa amal khansi mein khoon aana ko rokne ke liye nahi kiya jata?
+  SNIP: saal ka mareez casualty mein aaya jis => saal ka mareez hangami shoba mein aaya jis || ke paas massive hemoptysis ki tareekh thi. => ke paas massive khansi mein khoon aana ki tareekh thi. || routine investigations aur chest X-ray normal thay. Neeche => routine investigations aur seene ka x-ray normal thay. Neeche || se konsa amal hemoptysis ko rokne ke => se konsa amal khansi mein khoon aana ko rokne ke
+  FIX: ke paas massive khansi mein khoon aane ki tareekh thi.؛ se konsa amal khansi mein khoon aane ko rokne ke
+
+## medmcqa-9f529003-8d44-442b-8dfc-f839e7f96a72|UR yes high | Infinitive needs oblique form.
+  EDIT: ایک 56 سال کا مریض ہنگامی شعبہ میں آیا جس کے پاس massive کھانسی میں خون آنا کی تاریخ تھی۔ اس کے بنیادی ٹیسٹ اور سینے کا ایکسرے نارمل تھے۔ نیچے میں سے کونسا عمل کھانسی میں خون آنا کو روکنے کے لیے نہیں کیا جاتا؟
+  SNIP: سال کا مریض کیسوالیٹی میں آیا جس => سال کا مریض ہنگامی شعبہ میں آیا جس || کے پاس massive hemoptysis کی تاریخ تھی۔ => کے پاس massive کھانسی میں خون آنا کی تاریخ تھی۔ || تھی۔ اس کے routine investigations اور chest X-ray => تھی۔ اس کے بنیادی ٹیسٹ اور سینے کا || routine investigations اور chest X-ray نارمل تھے۔ نیچے => بنیادی ٹیسٹ اور سینے کا ایکسرے نارمل تھے۔ نیچے || سے کونسا عمل hemoptysis کو روکنے کے => سے کونسا عمل کھانسی میں خون آنا کو روکنے کے
+  FIX: کے پاس massive کھانسی میں خون آنے کی تاریخ تھی۔؛ سے کونسا عمل کھانسی میں خون آنے کو روکنے کے
+
+## medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|RU yes high | Oblique possessive required.
+  EDIT: Woh dawa jo halq ka jakrao ke ilaaj ke liye istemal hoti hai wo hai
+  SNIP: Woh dawa jo laryngospasm ke ilaaj ke => Woh dawa jo halq ka jakrao ke ilaaj ke
+  FIX: Woh dawa jo halq ke jakrao ke ilaaj ke
+
+## medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|UR yes high | Oblique possessive required.
+  EDIT: وہ دوا جو حلق کا جکڑاؤ کے علاج کے لیے استعمال ہوتی ہے وہ ہے؟
+  SNIP: وہ دوا جو لارنگوسپاسم کے علاج کے => وہ دوا جو حلق کا جکڑاؤ کے علاج کے
+  FIX: وہ دوا جو حلق کے جکڑاؤ کے علاج کے
+
+## medmcqa-a1111432-f1c4-4e04-b61b-449b435e99ad|RU yes high | Duplicated noun and wrong oblique form.
+  EDIT: Kaun sa alamat ka majmua hai jo cheek aur kaan ke kaan ka bairooni hissa par laalima, garmi aur paseena aane par paaya jata hai jab zyada masaledar khana khaya jata hai?
+  SNIP: Kaun sa syndrome hai jo cheek => Kaun sa alamat ka majmua hai jo cheek || aur kaan ke pinna par laalima, garmi => aur kaan ke kaan ka bairooni hissa par laalima, garmi
+  FIX: aur kaan ke bairooni hisse par laalima, garmi
+
+## medmcqa-a1111432-f1c4-4e04-b61b-449b435e99ad|UR yes high | Duplicated noun and wrong oblique form.
+  EDIT: کون سا علامات کا مجموعہ ہے جو رخسار اور کان کے کان کا بیرونی حصہ پر لالی، گرمائش اور پسینہ آنے پر پایا جاتا ہے جب زیادہ مسالیدار کھانا کھایا جاتا ہے؟
+  SNIP: کون سا سنڈروم ہے جو چیک => کون سا علامات کا مجموعہ ہے جو رخسار || سنڈروم ہے جو چیک اور کان کے => مجموعہ ہے جو رخسار اور کان کے || اور کان کے پِنّا پر لالی، گرمائش => اور کان کے کان کا بیرونی حصہ پر لالی، گرمائش
+  FIX: اور کان کے بیرونی حصے پر لالی، گرمائش
+
+## medmcqa-aba2b078-4340-4cc2-95b3-52e1fceb87ff|RU yes high | Plural noun and oblique forms required.
+  EDIT: Tamam neeche diye gaye asab nichla jabra se mutaliq hain siwaye:
+  SNIP: neeche diye gaye nerves mandible se mutaliq hain => neeche diye gaye asab nichla jabra se mutaliq hain
+  FIX: neeche diye gaye asaab nichle jabre se mutaliq hain
+
+## medmcqa-aba2b078-4340-4cc2-95b3-52e1fceb87ff|UR yes high | Plural noun and oblique forms required.
+  EDIT: تمام نیچے دیے گئے عصب نچلا جبڑا سے متعلق ہیں سوائے:
+  SNIP: نیچے دیے گئے نروز مینڈیبل سے متعلق ہیں => نیچے دیے گئے عصب نچلا جبڑا سے متعلق ہیں
+  FIX: نیچے دیے گئے اعصاب نچلے جبڑے سے متعلق ہیں
+
+## medmcqa-ac920278-1568-4a55-a4f2-114832edb868|RU yes high | Duplicated karna
+  EDIT: Sab se mushkil upri jabde ka daant jo local anesthesia se sun karna karna hota hai wo hai :
+  SNIP: Sab se mushkil maxillary daant jo infiltration => Sab se mushkil upri jabde ka daant jo local || maxillary daant jo infiltration se anaesthetize karna => ka daant jo local anesthesia se sun karna || jo infiltration se anaesthetize karna hota hai => local anesthesia se sun karna karna hota hai
+  FIX: local anesthesia se sun karna hota hai
+
+## medmcqa-ac920278-1568-4a55-a4f2-114832edb868|UR yes high | Duplicated کرنا
+  EDIT: سب سے مشکل اوپری جبڑے کا دات جو سرایت سے سن کرنا کرنا ہوتا ہے وہ ہے:
+  SNIP: سب سے مشکل میکسیلری دات جو انفلتریشن => سب سے مشکل اوپری جبڑے کا دات جو سرایت || میکسیلری دات جو انفلتریشن سے اینستھیسائز کرنا => کا دات جو سرایت سے سن کرنا || جو انفلتریشن سے اینستھیسائز کرنا ہوتا ہے => جو سرایت سے سن کرنا کرنا ہوتا ہے
+  FIX: جو سرایت سے سن کرنا ہوتا ہے
+
+## medmcqa-b3554a03-5d0e-42ef-8033-6b3062193ae1|RU yes high | Oblique form required
+  EDIT: Kamla 4 saal ki umar mein hangami shoba mein mild saans ki takleef ke sath pesh hui. Laryngoscopy par usay halaq ke kai juvenile papillomatosis tashkhis hui. Agla ilaj kya hai -
+  SNIP: ki umar mein emergency mein mild saans => ki umar mein hangami shoba mein mild saans || Laryngoscopy par usay larynx ke kai juvenile => Laryngoscopy par usay halaq ke kai juvenile
+  FIX: ki umar mein hangami shobay mein mild saans
+
+## medmcqa-b3554a03-5d0e-42ef-8033-6b3062193ae1|UR yes high | Oblique form required
+  EDIT: کملا ۴ سال کی عمر میں ہنگامی شعبہ میں ہلکی سانس کی تکلیف کے ساتھ پیش ہوئی۔ لارنگوسکوپی پر اسے حلق کے کئی جووینائل پیپیلومیٹوسس تشخیص ہوئی۔ اگلا علاج کیا ہے؟
+  SNIP: کی عمر میں ایمرجنسی میں ہلکی سانس => کی عمر میں ہنگامی شعبہ میں ہلکی سانس || لارنگوسکوپی پر اسے لارینکس کے کئی جووینائل => لارنگوسکوپی پر اسے حلق کے کئی جووینائل
+  FIX: کی عمر میں ہنگامی شعبے میں ہلکی سانس
+
+## medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|RU yes high | Infection requires oblique form
+  EDIT: Garre ki haddi ka infection ke tamam bayanat durust hain siwaye:
+  SNIP: Garre ki osteomyelitis ke tamam bayanat => Garre ki haddi ka infection ke tamam bayanat
+  FIX: Garre ki haddi ke infection ke tamam bayanat
+
+## medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|UR yes high | Infection requires oblique form
+  EDIT: گرے کی ہڈی کا انفیکشن کے تمام بیانات درست ہیں سوائے:
+  SNIP: گرے کی اوسٹیومیلیٹس کے تمام بیانات => گرے کی ہڈی کا انفیکشن کے تمام بیانات
+  FIX: گرے کی ہڈی کے انفیکشن کے تمام بیانات
+
+## medmcqa-baba5fba-6965-463e-af76-ad1192248260|UR yes high | Oblique form required
+  EDIT: ڈپریسڈ زائگو میٹک آرک ہڈی کا ٹوٹنا میں، منہ کھولنے میں مشکل پیدا ہوتی ہے جو کہ امپنجمنٹ کی وجہ سے ہوتی ہے:
+  SNIP: زائگو میٹک آرک فریکچر میں، منہ کھولنے => زائگو میٹک آرک ہڈی کا ٹوٹنا میں، منہ کھولنے
+  FIX: زائگو میٹک آرک ہڈی کے ٹوٹنے میں، منہ کھولنے
+
+## medmcqa-bba8abed-d437-429f-bb4d-fd224fc9ead8|UR yes high | Replacement conflicts with دیوار
+  EDIT: میزیئل اور دور والا حصہ دیوار کلاس V خلا پر ڈیپنڈ کرتی ہے۔
+  SNIP: میزیئل اور ڈسٹل دیوار کلاس V => میزیئل اور دور والا حصہ دیوار کلاس V || دیوار کلاس V کیفٹی پر ڈیپنڈ کرتی => دیوار کلاس V خلا پر ڈیپنڈ کرتی
+  FIX: میزیئل اور دور والی دیوار کلاس V
+
+## medmcqa-bc041127-1659-41db-909f-71bc5514bc5c|RU yes high | Duplicated dil and oblique form
+  EDIT: Ek mardana bacha coarse chehre ke sath, ubhra hua pait, sar ke samne wala hissa bara hona, dil ke dil ka dareecha ka mota hona, jigar aur spleen ka barhna, sunne mein masla ke sath pesh hua. Sab se mumkin tashkhis kya hai?
+  SNIP: hona, dil ke valve ka mota hona, => hona, dil ke dil ka dareecha ka mota hona,
+  FIX: hona, dil ke dareechay ka mota hona,
+
+## medmcqa-bc041127-1659-41db-909f-71bc5514bc5c|UR yes high | Oblique form required
+  EDIT: ایک مردانہ بچہ کوARSE چہرے کے ساتھ، ابھرا ہوا پیٹ، سر کے سامنے والا حصہ بڑا ہونا، دل کا دریچہ کا موٹا ہونا، جگر اور سپلین کا بڑھنا، سننے میں مسئلہ کے ساتھ پیش ہوا۔ سب سے ممکن تشخیص کیا ہے؟
+  SNIP: بڑا ہونا، دل کے والوز کا موٹا ہونا، => بڑا ہونا، دل کا دریچہ کا موٹا ہونا،
+  FIX: بڑا ہونا، دل کے دریچے کا موٹا ہونا،
+
+## medmcqa-c0991329-cb18-490a-b032-579c7331ffad|RU yes high | Oblique forms required
+  EDIT: Nichla jabra ke solitary langerhans histiocytoma ka ilaj hai by
+  SNIP: Mandible ke solitary langerhans => Nichla jabra ke solitary langerhans
+  FIX: Nichlay jabray ke solitary langerhans
+
+## medmcqa-c0991329-cb18-490a-b032-579c7331ffad|UR yes high | Oblique forms required
+  EDIT: نچلا جبڑا کے سولیٹری لانگئرہانس ہسٹیوسائٹوما کا علاج ہے بائی
+  SNIP: منڈیبل کے سولیٹری لانگئرہانس => نچلا جبڑا کے سولیٹری لانگئرہانس
+  FIX: نچلے جبڑے کے سولیٹری لانگئرہانس
+
+## medmcqa-c196913e-1147-43ad-a9f5-69199b85b03e|RU yes high | Oblique particle and typo
+  EDIT: Uprit jabray ka sinus ka behtareen radiograph jo nazar ata hai wo hai:
+  SNIP: Maxillary sinus ka behtareen => Uprit jabray ka sinus ka behtareen
+  FIX: Upri jabray ke sinus ka behtareen
+
+## medmcqa-c196913e-1147-43ad-a9f5-69199b85b03e|UR yes high | Oblique particle required
+  EDIT: اوپری جبڑے کا سائنَس کا بہترین radiograph جو نظر آتا ہے وہ ہے:
+  SNIP: Maxillary sinus کا بہترین radiograph => اوپری جبڑے کا سائنَس کا بہترین radiograph
+  FIX: اوپری جبڑے کے سائنَس کا بہترین radiograph
+
+## medmcqa-ca49d5c3-9678-4b4f-b10d-4021802c636d|UR yes high | Missing postposition
+  EDIT: پینسلین حساسیت میں، پینسلین ایک:
+  SNIP: پینسلین الرجی میں، پینسلین ایک: => پینسلین حساسیت میں، پینسلین ایک:
+  FIX: پینسلین سے حساسیت میں، پینسلین ایک:
+
+## medmcqa-d3298813-ec9f-4fb0-8f6d-be5d39543480|RU yes high | Feminine daarh requires agreement
+  EDIT: Bachay ke nichlay jabray ka pehle daarh par khala tayar karne ke liye humein dena chahiye:
+  SNIP: Bachay ke mandibular pehle molar par => Bachay ke nichlay jabray ka pehle daarh par || ke mandibular pehle molar par cavity tayar => jabray ka pehle daarh par khala tayar || pehle molar par cavity tayar karne ke => pehle daarh par khala tayar karne ke
+  FIX: Bachay ke nichlay jabray ki pehli daarh par khala tayar karne ke
+
+## medmcqa-d4a07671-8036-4d23-9aed-b13b7e8b99b5|RU yes high | Oblique particle and feminine agreement
+  EDIT: Ek 11 saal ka larka jiske daant ke daahine uproti jabray ka baghli daant mein bohat zyada sadh gaya hai, muqami behissi diya gaya, daahine aankh mein jalan ka ehsas, daahine palak mein soojan ki shikayat karta hai, is halat ko samjhane ke liye behtareen bayan.
+  SNIP: daant ke daahine maxillary lateral incisor mein bohat zyada => daant ke daahine uproti jabray ka baghli daant mein bohat zyada || sadh gaya hai, LA diya gaya, daahine => sadh gaya hai, muqami behissi diya gaya, daahine
+  FIX: daant ke daahine upri jabray ke baghli daant mein bohat zyada; sadh gaya hai, muqami behissi di gayi, daahine
+
+## medmcqa-d4a07671-8036-4d23-9aed-b13b7e8b99b5|UR yes high | Oblique particle and feminine agreement
+  EDIT: ایک 11 سال کا لڑکا جس کے دانت کے دائیں اوپر والے جبڑے کا بغلی دانت میں بہت زیادہ سڑھ گیا ہے، مقامی بے حسی دیا گیا، دائیں آنکھ میں جلن کا احساس، دائیں پلک میں سوجن کی شکایت کرتا ہے، اس حالت کو سمجھانے کے لیے بہترین بیان۔
+  SNIP: دانت کے دائیں میکسلیری لیٹرل انسیزر میں بہت زیادہ => دانت کے دائیں اوپر والے جبڑے کا بغلی دانت میں بہت زیادہ || سڑھ گیا ہے، لوکل انیس تھیزیا دیا گیا، دائیں => سڑھ گیا ہے، مقامی بے حسی دیا گیا، دائیں
+  FIX: دانت کے دائیں اوپر والے جبڑے کے بغلی دانت میں بہت زیادہ؛ سڑھ گیا ہے، مقامی بے حسی دی گئی، دائیں
+
+## medmcqa-da529e73-61fe-4b52-81b1-8686b6a62ffd|RU yes high | Oblique and feminine particles
+  EDIT: Ek mareez jo rheumatoid arthritis ke liye dawa le raha hai aur jiska aik saal pehle motia ka operation ka tareekh hai, mareez achanak be dard nazar ki kami ke sath pesh hua, mumkin tashkhees kya hai?
+  SNIP: aik saal pehle cataract surgery ka tareekh hai, => aik saal pehle motia ka operation ka tareekh hai,
+  FIX: aik saal pehle motia ke operation ki tareekh hai,
+
+## medmcqa-da529e73-61fe-4b52-81b1-8686b6a62ffd|UR yes high | Oblique and feminine particles
+  EDIT: ایک مریض جو ریمیٹائیڈ آرٹریٹس کے لیے دوا لے رہا ہے اور جسکا ایک سال پہلے موتیا کا آپریشن کا تاریخ ہے، مریض اچانک بے درد نظر کی کمی کے ساتھ پیش ہوا، ممکن تشخیص کیا ہے؟
+  SNIP: ایک سال پہلے کٹارکٹ سرجری کا تاریخ ہے، => ایک سال پہلے موتیا کا آپریشن کا تاریخ ہے،
+  FIX: ایک سال پہلے موتیا کے آپریشن کی تاریخ ہے،
+
+## medmcqa-dea9021b-e874-4096-9195-ac758f2de19d|RU yes high | Oblique forms required
+  EDIT: Ek mareez jo medical intehai nigahdasht ka shoba mein saans ki naali mein tube lagi hui hai, achanak saans ki naali ki tube nikaal deta hai. Agla kya karna chahiye?
+  SNIP: mareez jo medical intensive care unit mein intubated hai, => mareez jo medical intehai nigahdasht ka shoba mein saans ki || care unit mein intubated hai, achanak endotracheal => ka shoba mein saans ki naali mein tube lagi hui hai, achanak saans || intubated hai, achanak endotracheal tube nikaal deta => hui hai, achanak saans ki naali ki tube nikaal deta
+  FIX: mareez jo medical intehai nigahdasht ke shobay mein saans ki
+
+## medmcqa-dea9021b-e874-4096-9195-ac758f2de19d|UR yes high | Wrong word سائنس
+  EDIT: ایک مریض جو میڈیکل انٹینسیو کیئر یونٹ میں سانس کی نالی میں ٹیوب لگی ہوئی ہے، اچانک سائنس کی نالی کی ٹیوب نکال دیتا ہے۔ اگلا کیا کرنا چاہیے؟
+  SNIP: کیئر یونٹ میں انٹیوبیٹڈ ہے، اچانک اینڈوٹریکئیل => کیئر یونٹ میں سانس کی نالی میں ٹیوب لگی ہوئی ہے، اچانک سائنس || انٹیوبیٹڈ ہے، اچانک اینڈوٹریکئیل ٹیوب نکال دیتا => ہوئی ہے، اچانک سائنس کی نالی کی ٹیوب نکال دیتا
+  FIX: کیئر یونٹ میں سانس کی نالی میں ٹیوب لگی ہوئی ہے، اچانک سانس کی نالی کی ٹیوب نکال دیتا
+
+## medmcqa-dfe219a6-198c-476c-9d38-195856bc9b00|UR yes high | Ungrammatical participial phrase
+  EDIT: ایک چوٹ لگا ہوا دانت جو بے جان ہو، چاہے کراؤن فریکچر ہو یا نہ ہو، اُسے اس طرح کلاسفائی کیا جاتا ہے۔
+  SNIP: ایک ٹراماٹائزڈ دانت جو نان => ایک چوٹ لگا ہوا دانت جو بے || ٹراماٹائزڈ دانت جو نان وائیٹل ہو، چاہے کراؤن => ہوا دانت جو بے جان ہو، چاہے کراؤن
+  FIX: ایک چوٹ لگا دانت جو بے جان ہو، چاہے کراؤن
+
+## medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|RU yes high | Oblique particle required
+  EDIT: Daanton ka mawaad mein jamne ka waqt kis test se mapha jata hai?
+  SNIP: Dental materials mein setting time => Daanton ka mawaad mein jamne ka || Dental materials mein setting time kis test se => ka mawaad mein jamne ka waqt kis test se
+  FIX: Daanton ke mawaad mein jamne ka waqt kis test se
+
+## medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|UR yes high | Oblique particle required
+  EDIT: دانتوں کا مواد میں جمنے کا وقت کس ٹیسٹ سے mapa جاتا ہے؟
+  SNIP: ڈینٹل میٹیریل میں سیٹنگ ٹائم => دانتوں کا مواد میں جمنے کا || ڈینٹل میٹیریل میں سیٹنگ ٹائم کس ٹیسٹ سے => کا مواد میں جمنے کا وقت کس ٹیسٹ سے
+  FIX: دانتوں کے مواد میں جمنے کا وقت کس ٹیسٹ سے
+
+## medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|RU yes high | Sankochan is masculine
+  EDIT: Honth aur thoodi kay patthay ki sankochan nahi dekhi jati:
+  SNIP: Honth aur mentalis muscle ki sankochan nahi => Honth aur thoodi kay patthay ki sankochan nahi
+  FIX: Honth aur thoodi kay patthay ka sankochan nahi
+
+## medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|UR yes high | سنکوشن is masculine
+  EDIT: ہونٹ اور ٹھوڑی کے پٹھے کی سنکوشن نہیں دیکھی جاتی۔
+  SNIP: ہونٹ اور مینٹالیس مسلز کی سنکوشن نہیں => ہونٹ اور ٹھوڑی کے پٹھے کی سنکوشن نہیں
+  FIX: ہونٹ اور ٹھوڑی کے پٹھے کا سنکوشن نہیں
+
+## medmcqa-edbdb125-7a27-4740-9e03-b379ae34773d|RU yes high | Oblique infinitive required
+  EDIT: Falaj ke mareez mein khoon ke lothre ko pighlana ke liye window period hai:
+  SNIP: Stroke ke mareez mein => Falaj ke mareez mein || ke mareez mein thrombolysis ke liye window => ke mareez mein khoon ke lothre ko pighlana ke liye window
+  FIX: ke mareez mein khoon ke lothre ko pighlanay ke liye window
+
+## medmcqa-edbdb125-7a27-4740-9e03-b379ae34773d|UR yes high | Oblique infinitive required
+  EDIT: فالج کے مریض میں خون کے لوتھڑے کو پگھلانا کے لیے ونڈو پیریڈ ہے:
+  SNIP: اسٹروک کے مریض میں => فالج کے مریض میں || کے مریض میں تھرومبولائسز کے لیے ونڈو => کے مریض میں خون کے لوتھڑے کو پگھلانا کے لیے ونڈو
+  FIX: کے مریض میں خون کے لوتھڑے کو پگھلانے کے لیے ونڈو
+
+## medmcqa-f3a56182-648b-4ca9-9e60-6ef497b1b54f|RU yes high | Oblique forms required
+  EDIT: Class II light cured composite restoration ke 2 mahine baad masoorhe ka ilaqa mein hasasiyat ki wajah hai:
+  SNIP: 2 mahine baad gingival area mein sensitivity ki => 2 mahine baad masoorhe ka ilaqa mein hasasiyat ki || gingival area mein sensitivity ki wajah hai: => ka ilaqa mein hasasiyat ki wajah hai:
+  FIX: 2 mahine baad masoorhe ke ilaqay mein hasasiyat ki wajah hai:
+
+## medmcqa-f3a56182-648b-4ca9-9e60-6ef497b1b54f|UR yes high | Oblique forms required
+  EDIT: Class II light cured composite restoration کے 2 مہینے بعد مسوڑھے کا علاقہ میں حساسیت کی وجہ ہے:
+  SNIP: 2 مہینے بعد gingival area میں sensitivity کی => 2 مہینے بعد مسوڑھے کا علاقہ میں حساسیت کی || gingival area میں sensitivity کی وجہ ہے: => کا علاقہ میں حساسیت کی وجہ ہے:
+  FIX: 2 مہینے بعد مسوڑھے کے علاقے میں حساسیت کی وجہ ہے:
+
+## medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|RU yes high | Oblique infinitive required.
+  EDIT: Mareez nichle jabde ki doosri daarh ke talluq se shadid dhadaknay wala dard ki shikayat karta hai. Daant garam aur thandi cheezon dono ke liye hassas hai aur thapthapana par dardnaak response deta hai. Aapka pasandeeda ilaj kya hoga?
+  SNIP: Mareez mandibular doosre molar ke talluq se => Mareez nichle jabde ki doosri daarh ke talluq se || hassas hai aur percussion par dardnaak response => hassas hai aur thapthapana par dardnaak response
+  FIX: hassas hai aur thapthapane par dardnaak response
+
+## medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|UR yes high | Feminine agreement and oblique infinitive.
+  EDIT: مریض نچلے جبڑے کا دوسرے داڑھ کے تعلق سے شدید دھڑکنے والا درد کی شکایت کرتا ہے۔ دانت گرم اور ٹھنڈی چیزوں دونوں کے لیے حساس ہے اور تھپتھپانا پر دردناک ردِعمل دیتا ہے۔ آپ کا پسندیدہ علاج کیا ہوگا؟
+  SNIP: مریض مینڈیبلر دوسرے مولر کے => مریض نچلے جبڑے کا دوسرے داڑھ کے || مریض مینڈیبلر دوسرے مولر کے تعلق سے => جبڑے کا دوسرے داڑھ کے تعلق سے || حساس ہے اور پرسکشن پر دردناک رسپانس => حساس ہے اور تھپتھپانا پر دردناک ردِعمل || پرسکشن پر دردناک رسپانس دیتا ہے۔ آپ => تھپتھپانا پر دردناک ردِعمل دیتا ہے۔ آپ
+  FIX: مریض نچلے جبڑے کی دوسری داڑھ کے تعلق سے؛ حساس ہے اور تھپتھپانے پر دردناک ردِعمل دیتا ہے۔ آپ
+
+## medmcqa-ff070552-6e90-4e3b-ad82-918bed4d632c|RU yes high | Disease cannot modify mother directly; feminine agreement.
+  EDIT: Ek G2 P1+0+0 ziyabetes maa jo 32 hafton ki hamal mein hai, pichli hamal mein full term janeen ki maut ka tareekh hai. Uske bunyaadi alaamaat stable hain, sugar control mein hai aur janeen stable hai. Neeche diye gaye mein se sabse munasib intizam kya hoga?
+  SNIP: Ek G2 P1+0+0 diabetic maa jo 32 => Ek G2 P1+0+0 ziyabetes maa jo 32 || mein full term fetal demise ka tareekh hai. => mein full term janeen ki maut ka tareekh hai. || tareekh hai. Uske vitals stable hain, sugar => tareekh hai. Uske bunyaadi alaamaat stable hain, sugar || mein hai aur fetus stable hai. Neeche => mein hai aur janeen stable hai. Neeche
+  FIX: Ek G2 P1+0+0 ziyabetes ki mareez maa jo 32; mein full term janeen ki maut ki tareekh hai; tareekh hai. Uski bunyaadi alaamaat stable hain, sugar
+
+## medmcqa-ff070552-6e90-4e3b-ad82-918bed4d632c|UR yes high | Tareekh and alamat are feminine.
+  EDIT: ایک G2 P1+0+0 ذیابیطس والی ماں جو 32 ہفتوں کی حمل میں ہے، پچھلی حمل میں فل ٹرم جنین کی موت کا تاریخ ہے۔ اس کے بنیادی علامات مستحکم ہیں، شوگر کنٹرول میں ہے اور جنین مستحکم ہے۔ نیچے دیے گئے میں سے سب سے مناسب انتظام کیا ہوگا؟
+  SNIP: میں فل ٹرم فیٹل ڈیماز کا تاریخ ہے۔ => میں فل ٹرم جنین کی موت کا تاریخ ہے۔ || ہے۔ اس کے وٹلز مستحکم ہیں، شوگر => ہے۔ اس کے بنیادی علامات مستحکم ہیں، شوگر || میں ہے اور فیٹس مستحکم ہے۔ نیچے => میں ہے اور جنین مستحکم ہے۔ نیچے
+  FIX: میں فل ٹرم جنین کی موت کی تاریخ ہے۔؛ ہے۔ اس کی بنیادی علامات مستحکم ہیں، شوگر
+
+## medqa-0620|RU yes high | Dawa is feminine.
+  EDIT: Ek 70 saal ka mard jo daimi dil ki nakami ka mareez hai, saans lene mein mushkil ki wajah se hangami shoba mein aaya hai. Mareez 20 saal se mashhoor buland fashar e khoon ka mareez hai jo amlodipine aur telmisartan par mabni hai. Doctor ne note kiya hai ke usay ek peshab aawar dawa bhi diya ja raha hai jo cortical collecting tubule mein Na+ channels ko block karta hai. Is case mein jis dawa ka zik
+  SNIP: ka mard jo chronic dil ki nakami => ka mard jo daimi dil ki nakami || ki wajah se emergency department mein aaya hai. => ki wajah se hangami shoba mein aaya hai. || saal se mashhoor hypertensive hai jo amlodipine => saal se mashhoor buland fashar e khoon ka mareez hai jo amlodipine || ke usay ek diuretic bhi diya ja => ke usay ek peshab aawar dawa bhi diya ja
+  FIX: ke usay ek peshab aawar dawa bhi di ja
+
+## medqa-0629|RU yes high | Oblique forms and directional agreement.
+  EDIT: Ek 16 saal ka larka ambulance ke zariye hangami shoba mein laya gaya hai soccer game se. Game ke dauran, jab woh ball ko kick karne wala tha to ek doosra player uske pair se samne se takra gaya. Is takraav ke baad woh khada nahi ho saka aur usne tez ghutne ka dard mehsoos kiya. Presentation par, uske ghutne mein halka sa seyaal ka ijtema paaya gaya. Physical imtehan mein pata chala ke uska ghutna 
+  SNIP: ambulance ke zariye emergency department mein laya gaya => ambulance ke zariye hangami shoba mein laya gaya || mein halka sa effusion paaya gaya. Physical => mein halka sa seyaal ka ijtema paaya gaya. Physical || ghutna 90 degree flexion par posterior ki => ghutna 90 degree morna par pichla ki || degree flexion par posterior ki taraf dhakela => degree morna par pichla ki taraf dhakela || usi position mein anterior ki taraf nahi => usi position mein agla hissa ki taraf nahi || zyada mumkin zakhmi anatomic structure ke in mein => zyada mumkin zakhmi jismani saakht ke in mein
+  FIX: ghutna 90 degree morne par pichhli taraf dhakela; usi position mein aglay hissay ki taraf nahi
+
+## medqa-0630|RU yes high | Plural daure; feminine miqdar; singular kharkharahat.
+  EDIT: Ek 64 saal ka mard jis ke maazi mein do dil ka daura hain, shoba-e-haadsaat mein saans ki takleef ke saath aaya hai. Wo batata hai ke usne apni furosemide do haftay pehle rok di thi kyun ke uske paas dawa khatam ho gayi thi. Imtehan par, uska oxygen ki miqdar 78% hai, uske phaphray mein har jagah phephron ki kharkharahat hain, aur gardan ki rag ka dhadakna earlobe par maujood hai. EKG aur troponin
+  SNIP: maazi mein do myocardial infarctions hain, emergency room => maazi mein do dil ka daura hain, shoba-e-haadsaat mein || myocardial infarctions hain, emergency room mein saans ki => ka daura hain, shoba-e-haadsaat mein saans ki || par, uska oxygen saturation 78% hai, uske => par, uska oxygen ki miqdar 78% hai, uske || mein har jagah crackles hain, aur jugular => mein har jagah phephron ki kharkharahat hain, aur gardan || crackles hain, aur jugular venous pulsation earlobe par maujood => kharkharahat hain, aur gardan ki rag ka dhadakna earlobe par maujood
+  FIX: maazi mein dil ke do daure hain, shoba-e-haadsaat mein; par, uski oxygen ki miqdar 78% hai, uske; mein har jagah phephron ki kharkharahat hai, aur gardan
+
+## medqa-0834|RU yes high | Duplicated noun, oblique forms and feminine dawa.
+  EDIT: Jab Uruguay mein taleemi chhutti par, ek pathologist ne 18 saal ki sehatmand larki ka katwaya hua jigar ka jaiza liya jo ke raan ki haddi ke haddi ka tootna ki marammat ke liye mukammal behoshi ke baad 5 din mein massive jigar ke khaliyon ka mar jana ki wajah se wafat pa gayi. In mein se kaun sa mukammal behosh karne wali dawa uski maut ka sab se zyada zimmedar ho sakta hai?
+  SNIP: liya jo ke femur ke fracture ki => liya jo ke raan ki haddi ke haddi ka || ke femur ke fracture ki marammat ke => ki haddi ke haddi ka tootna ki marammat ke || marammat ke liye general anesthesia ke baad 5 => marammat ke liye mukammal behoshi ke baad 5 || din mein massive hepatic necrosis ki wajah se => din mein massive jigar ke khaliyon ka mar jana ki wajah se || se kaun sa general anesthetic uski maut ka => se kaun sa mukammal behosh karne wali dawa uski maut ka
+  FIX: liya jo ke raan ki haddi ke tootne ki marammat ke liye mukammal behoshi ke baad 5; din mein jigar ke khaliyon ke massive marne ki wajah se; se kaun si mukammal behosh karne wali dawa uski maut ka
+
+## medqa-0845|RU yes high | Fracture phrase and grafting agreement.
+  EDIT: Ek tahqiqi karne wala college ke khilariyon mein traumatic ghutne ke jod ke zakhamat ka mutala kar raha hai. Tasaveer aur baaft ke samples 4 khilariyon se liye gaye jin mein kurkuri haddi ka zakham tha aur 4 khilariyon se jin mein haddiyon ke haddi ka tootna thay. 8 hafton ke baad, haddiyon ke haddi ka tootna wale khilariyon mein taqreeban mukammal shifa nazar aayi, jabke kurkuri haddi ke zakham w
+  SNIP: traumatic ghutne ke joint ke zakhamat ka => traumatic ghutne ke jod ke zakhamat ka || hai. Tasaveer aur tissue ke samples 4 => hai. Tasaveer aur baaft ke samples 4 || gaye jin mein cartilage ka zakham tha => gaye jin mein kurkuri haddi ka zakham tha || mein haddiyon ke fracture thay. 8 hafton => mein haddiyon ke haddi ka tootna thay. 8 hafton || baad, haddiyon ke fracture wale khilariyon mein => baad, haddiyon ke haddi ka tootna wale khilariyon mein || nazar aayi, jabke cartilage ke zakham wale => nazar aayi, jabke kurkuri haddi ke zakham wale || se hai. Kin tissues ka transplant sab => se hai. Kin baaft ka paivand kari || Kin tissues ka transplant sab se zyada => Kin baaft ka paivand kari sab se zyada || mumkin hai ke cartilage ke zakham wale => mumkin hai ke kurkuri haddi ke zakham wale
+  FIX: mein haddiyon ke tootne ke zakham thay. 8 hafton; baad, haddiyon ke tootne wale khilariyon mein; Kin baafton ki paivand kari sab se zyada
+
+## medqa-0864|RU yes high | Feminine alamat; oblique verbal noun.
+  EDIT: Ek 26 saal ka mard jiska koi khaas tibbī tareekh nahi hai, motor gadi ke haadsay ke baad hangami shoba mein paish hota hai. Paishgi par uske buniadi alamat hain T 99.0 F, BP 100/60 mmHg, HR 125 bpm, RR 16/min, SpO2 98% room air par. Wo shikayat karta hai shadid pait dard ki jo ke baen upper quadrant mein zyada hai aur pichlay 30 minutes mein badh gaya hai. Imtehan mein pait ki deewar sakht, be ikh
+  SNIP: haadsay ke baad ED mein paish hota => haadsay ke baad hangami shoba mein paish hota || Paishgi par uske vital signs hain T 99.0 => Paishgi par uske buniadi alamat hain T 99.0 || Bedside sonography mein hemoperitoneum ka saboot milta => Bedside sonography mein pet mein khoon ka jama hona ka saboot milta || milta hai. Mazeed intravenous fluids dene ke bawajood, => milta hai. Mazeed wareedi sayaal dene ke bawajood, || ke bawajood, dobara vital signs hain T 98.9 => ke bawajood, dobara buniadi alamat hain T 98.9
+  FIX: Paishgi par uski buniadi alamat hain T 99.0; Bedside sonography mein pet mein khoon ke jama hone ka saboot milta; ke bawajood, dobara buniadi alamat hain T 98.9
+
+## medqa-0900|RU yes high | Agreement and duplicated expanded abbreviations.
+  EDIT: Ek 38 saal ka mard progressive thakan aur mushaqqat par saans ki tangi ke saath paish hota hai. Uski medical history mein 2 saal pehle maiday ka ulcer tashkhis hui thi jiske liye wo apni dawaiyon ka paaband nahi hai. Wo 10-pack saal ki smoking history aur kabhi kabhi sharab istemal karta hai. Uske buniadi alamat yeh hain: temperature 37.1°C (98.7°F), khoon ka dabao 142/91 mm Hg, nabz 98/min. Jisma
+  SNIP: progressive thakan aur exertion par saans ki => progressive thakan aur mushaqqat par saans ki || 2 saal pehle peptic ulcer disease tashkhis => 2 saal pehle maiday ka ulcer tashkhis hui || pehle peptic ulcer disease tashkhis hui thi => maiday ka ulcer tashkhis hui thi || karta hai. Uske vital signs yeh hain: temperature => karta hai. Uske buniadi alamat yeh hain: temperature || temperature 37.1°C (98.7°F), blood pressure 142/91 mm Hg, => temperature 37.1°C (98.7°F), khoon ka dabao 142/91 mm Hg, || 142/91 mm Hg, pulse 98/min. Jismani imtehan => 142/91 mm Hg, nabz 98/min. Jismani imtehan || g/dL Hematocrit 29.1% Red cell count 3.7 million/mm3 Mean => g/dL Hematocrit 29.1% surkh khaliyon ki tadaad 3.7 million/mm3 khoon || count 3.7 million/mm3 Mean corpuscular volume (MCV) 71 μm3 Mean => tadaad 3.7 million/mm3 khoon ke surkh khaliyon ka ausat hajm (khoon ke surkh khaliyon ka ausat hajm) 71 μm3 Mean || 17.8 (ref: 11.5–14.5%) White blood cell count 8100/mm3 Platelet count => 17.8 (ref: 11.5–14.5%) safed khaliyon ki tadaad 8100/mm3 Platelet count || Platelet count 420,000/mm3 Iron studies yeh dikhate hain: => Platelet count 420,000/mm3 iron ke test yeh dikhate hain: || yeh dikhate hain: Total iron binding capacity => yeh dikhate hain: iron ko jorne || hain: Total iron binding capacity (TIBC) 620 μg/dL Transferrin => dikhate hain: iron ko jorne ki kul salahiyat (iron ko jorne ki kul salahiyat) 620 μg/dL Transferrin || Is mareez ke bone marrow biopsy mein sab => Is mareez ke haddi kay goday ki biopsy mein sab
+  FIX: 2 saal pehle maiday ka ulcer tashkhis hua tha; karta hai. Uski buniadi alamat yeh hain: temperature; tadaad 3.7 million/mm3 khoon ke surkh khaliyon ka ausat hajm (MCV) 71 μm3 Mean; dikhate hain: iron ko jorne ki kul salahiyat (TIBC) 620 μg/dL Transferrin
+
+## medqa-0909|RU yes high | Oblique kamre after ke.
+  EDIT: Ek 36 saal ki G3P2 aurat jiska koi khaas tibbī tareekh nahi hai, ek 3.7 kg (8 lb, 3 oz) wazan ka larka bacha paida karti hai jo ke ek asan haml ke baad hai. zichgi ka kamra mein jis waqt jismani jaiza liya jata hai, bachon ka doctor note karta hai ke bache ke palpebral fissures upar ki taraf jhuke hue hain, epicanthal folds hain, chehre ka profile flat hai, chhote kaan hain, ek hi hatheli ki lakee
+  SNIP: ke baad hai. Delivery room mein jis waqt => ke baad hai. zichgi ka kamra mein jis waqt || liya jata hai, pediatrician note karta hai => liya jata hai, bachon ka doctor note karta hai || hain, ek hi palmar crease hai, aur hypotonia => hain, ek hi hatheli ki lakeer hai, aur patthon || crease hai, aur hypotonia hai. Jab walidain => lakeer hai, aur patthon ka dheela pan hai. Jab walidain
+  FIX: ke baad hai. zichgi ke kamre mein jis waqt
+
+## medqa-0939|RU yes medium | Mixed nouns require plural agreement.
+  EDIT: Ek 32 saal ki aurat thakan aur joron ke dard ke liye doctor ke paas aayi hai jo ke pichlay 4 mahino se hai. Jaanch mein dono gaal par jild ki surkh rangat aur jild par chhilke banna nazar aati hai jo naak aur hont ke darmiyan ki lakeer ko bachata hai aur mooh ke andar do 1-cm ke zakhm hain. Is mareez ki mazeed jaanch se sab se zyada imkaan hai ke in mein se kaun si nishaniyan samne aayengi?
+  SNIP: dono gaal par erythema aur scaling nazar => dono gaal par jild ki surkh rangat aur jild par || par erythema aur scaling nazar aati hai => surkh rangat aur jild par chhilke banna nazar aati hai || aati hai jo nasolabial folds ko bachata hai => aati hai jo naak aur hont ke darmiyan ki lakeer ko bachata hai
+  FIX: dono gaal par jild ki surkh rangat aur jild par chhilke nazar aate hain jo naak aur hont ke darmiyan ki lakeer ko bachate hain
+
+## medqa-0962|RU yes high | Feminine plural alamat; inappropriate modifier.
+  EDIT: Ek 19 saal ki khatoon shoba-e-haadsaat mein 6 din se neeche pait ke dard ke saath aayi hai. Wo kehti hai ke uske alamat barhte ja rahe hain aur ab wo bukhar bhi mehsoos kar rahi hai. Wo 2 din pehle ek episode nonbloody dast ka bhi zikar karti hai aur usay barhti hui matli mehsoos ho rahi hai. Emergency room mein jaach ke dauran, wo teen martaba ulti karti hai. Mareez ki koi aham tibbi tareekh nahi
+  SNIP: saal ki khatoon emergency room mein 6 din => saal ki khatoon shoba-e-haadsaat mein 6 din || hai ke uske symptoms barhte ja rahe => hai ke uske alamat barhte ja rahe || ki koi aham medical history nahi hai magar => ki koi aham tibbi tareekh nahi hai magar || mein uska asaan urinary tract infection ke liye => mein uska asaan peshab ki nali ki infection ke liye || temperature 100.5°F (38.1°C), blood pressure 102/68 mmHg, pulse => temperature 100.5°F (38.1°C), khoon ka dabao 102/68 mmHg, nabz || pressure 102/68 mmHg, pulse 97/min, aur saanson => dabao 102/68 mmHg, nabz 97/min, aur saanson || zyada dard hai, voluntary guarding hai magar rebound => zyada dard hai, iradi tor par pet ka sakht karna hai magar dabao || guarding hai magar rebound nahi hai. Pelvic => karna hai magar dabao hataane par dard nahi hai. Pelvic || vault mein moderate purulent discharge, cervical motion tenderness, => vault mein moderate peep dar ikhraj, cervical motion tenderness,
+  FIX: hai ke uski alamat barhti ja rahi; mein uska saada peshab ki nali ki infection ke liye
+
+## medqa-0963|RU yes high | Oblique form before mein.
+  EDIT: Ek 72 saal ka mard jo ke buland fashar-e-khoon aur type 2 diabetes mellitus ka mareez hai, saans phoolnay aur thakan ki tashkhis ke liye shifa khana mein dakhil hua hai. Uski nabz 100/min hai, aur khoon ka dabao 90/60 mm Hg hai. Mazeed jaiza lene par systemic vascular resistance 35 mm Hg × min/L aur end-systolic volume 80 mL paya gaya hai. In mein se kaun si cheez is mareez ke ejection fraction ko
+  SNIP: mard jo ke hypertension aur type 2 => mard jo ke buland fashar-e-khoon aur type 2 || tashkhis ke liye hospital mein dakhil hua => tashkhis ke liye shifa khana mein dakhil hua || hua hai. Uski pulse 100/min hai, aur => hua hai. Uski nabz 100/min hai, aur || 100/min hai, aur blood pressure 90/60 mm Hg => 100/min hai, aur khoon ka dabao 90/60 mm Hg
+  FIX: tashkhis ke liye shifa khane mein dakhil hua
+
+## medqa-1032|RU yes high | Oblique forms, duplicated disease and abbreviation.
+  EDIT: Ek 80 saal ka mard apne daahine neechele jisam ke hisson mein shadid dard ke saath pesh aaya hai. Wo kehta hai ke uske alamaat achanak shuru huay jab wo intehai nigahdasht ka shoba mein tha COPD ke beemari ki shiddat mein izaafa ke liye jo ke ek haali oopri nizam-e-tanaffus ki infection ki wajah se tha, jiska ilaaj nebulized albuterol aur ipratropium bromide, musalsal oxygen, IV methylprednisolone
+  SNIP: huay jab wo ICU mein tha COPD => huay jab wo intehai nigahdasht ka shoba mein tha COPD || tha COPD ke exacerbation ke liye jo => tha COPD ke beemari ki shiddat mein izaafa ke liye jo || ke ek haali upper respiratory infection ki wajah => ke ek haali oopri nizam-e-tanaffus ki infection ki wajah || saal wo COPD exacerbations ki wajah se => saal wo COPD beemari ki shiddat mein izaafa ki wajah se || se 3 martaba hospital mein admit hua => se 3 martaba shifa khana mein admit hua || mein left main coronary artery myocardial infarction hai jo coronary => mein left main dil ki sharyan dil ka daura hai jo bypass || infarction hai jo coronary artery bypass graft (CABG) => daura hai jo bypass (bypass) ke || coronary artery bypass graft (CABG) ke 2 mahine => hai jo bypass (bypass) ke 2 mahine || 39.0°C (102.5°F) hai; blood pressure 100/75 mm Hg; => 39.0°C (102.5°F) hai; khoon ka dabao 100/75 mm Hg; || 100/75 mm Hg; pulse 122/min; saans ki => 100/75 mm Hg; nabz 122/min; saans ki || 20/min, aur oxygen saturation room air par => 20/min, aur oxygen ki miqdar room air par || wahan garmahat aur crepitus hai. Ek badboo => wahan garmahat aur charcharahat hai. Ek badboo
+  FIX: huay jab wo intehai nigahdasht ke shobe mein tha COPD; tha COPD ki shiddat mein izafe ke liye jo; saal wo COPD ki shiddat mein izafe ki wajah se; se 3 martaba shifa khane mein admit hua; mein left main dil ki sharyan mein dil ka daura hai jo bypass ke 2 mahine
+
+## medqa-1051|RU yes high | Oblique and feminine agreement; duplicate modifier.
+  EDIT: Ek 62 saal ka mareez jiska gehri gahri ragon mein khoon jamna ka tareekh hai, ek naye oral khoon patla karne wali dawa ke clinical trial mein shamil hai. Yeh naya dawa aisi khasiyat rakhta hai ke iska clearance mareez ke demographic data ke mutabiq taqreeban paishgoi kiya ja sakta hai aur dusre data se asani se extrapolate kiya ja sakta hai. Iska istehali nizam aur volume of distribution bhi maree
+  SNIP: mareez jiska gehri venous thrombosis ka tareekh hai, => mareez jiska gehri gahri ragon mein khoon jamna ka tareekh hai, || ek naye oral anticoagulant ke clinical trial => ek naye oral khoon patla karne wali dawa ke clinical trial || sakta hai. Iska metabolism aur volume of => sakta hai. Iska istehali nizam aur volume of || dawa ki plasma concentration 15 mg/L ho => dawa ki plasma ka irtekaz 15 mg/L ho || 50% Dawa ka half-life: 2 ghante Volume => 50% Dawa ka nisf hayat: 2 ghante Volume || dena chahiye jo maintenance dose ko zahir karta => dena chahiye jo barqarar rakhne wali khorak ko zahir karta
+  FIX: mareez jiski gahri ragon mein khoon jamne ki tareekh hai,; ek nayi oral khoon patla karne wali dawa ke clinical trial; dawa ki plasma mein irtekaz 15 mg/L ho; 50% Dawa ki nisf hayat: 2 ghante Volume; dena chahiye jo barqarar rakhne wali khorak ko zahir karti
+
+## medqa-1105|RU yes high | Oblique muayine before mein.
+  EDIT: Ek 55 saal ki aurat daftar mein aayi hai kyun ke woh kamzor mehsoos kar rahi hai. Pichle 2 saalon se, woh har dafa bathroom jaane par kafi miktar mein peshab kar rahi hai. Uska koi pehla tibbi tareekh nahi hai. Uski dil ki dhadkan 86/min, saans ki raftaar 15/min, temperature 37.4°C (99.3°F), aur khoon ka dabao 111/79 mm Hg hai. Lab ke mutaliq nateejon mein yeh numayan hai: Calcium 13.8 mg/dL PTH 2
+  SNIP: Uska mukammal metabolic panel baaqi sab => Uska mukammal metabolic test panel baaqi sab || sab normal hai. Imaging studies mein subperiosteal resorption => sab normal hai. tasveeri muaina mein subperiosteal resorption || subperiosteal resorption aur osteoporosis nazar aata hai. => subperiosteal resorption aur haddiyon ka bharbhara pan nazar aata hai.
+  FIX: sab normal hai. tasveeri muayine mein subperiosteal resorption
+
+## medqa-1162|RU yes high | Masculine dard and phailna; oblique raste.
+  EDIT: Ek 51 saal ki Asian aurat apne ibtedai tibbi mualij ke paas pait ke dard ki shikayat lekar aayi hai. Jaanch mein, uske pait ke neeche daayein hisse mein dabane ke baad chhorne par dard paayi gayi hai. Mazeed jaach se maloom hua ke usay baiza dani ka sartan hai, jo baad mein is haftay stage 4 mein tasdeeq hua, jismein phaphdon aur dimagh mein door daraz sartaan ka phailna bhi paaye gaye hain. Neech
+  SNIP: Asian aurat apne primary care provider ke paas pait => Asian aurat apne ibtedai tibbi mualij ke paas pait || daayein hisse mein rebound tenderness paayi gayi hai. => daayein hisse mein dabane ke baad chhorne par dard paayi gayi hai. || hua ke usay ovarian cancer hai, jo baad => hua ke usay baiza dani ka sartan hai, jo baad || mein door daraz metastases bhi paaye gaye => mein door daraz sartaan ka phailna bhi paaye gaye || ke zariye yeh malignancy dimagh tak lymphatic => ke zariye yeh sartani bemari dimagh tak lymphavi || malignancy dimagh tak lymphatic route se phaili hogi? => bemari dimagh tak lymphavi rasta se phaili hogi?
+  FIX: daayein hisse mein dabane ke baad chhorne par dard paaya gaya hai.; mein door daraz sartaan ka phailna bhi paaya gaya; bemari dimagh tak lymphavi raste se phaili hogi?
+
+## mmlu-anatomy-031|RU yes high | Oblique marhalay and masculine ke.
+  EDIT: Khuraak ko nigalne ke halaq ka marhala ke dauran halaq mein dakhil hone se rokne ke liye
+  SNIP: ko nigalne ke pharyngeal marhalay ke dauran larynx => ko nigalne ke halaq ka marhala ke dauran halaq || marhalay ke dauran larynx mein dakhil hone => marhala ke dauran halaq mein dakhil hone
+  FIX: ko nigalne ke halaq ke marhalay ke dauran halaq mein dakhil hone
+
+## mmlu-clinical_knowledge-094|RU yes high | Verb phrase and feminine miqdar.
+  EDIT: Agar koi mareez jild ka neela parna hai, to unka oxygen ki miqdar ka level kya ho sakta hai?
+  SNIP: Agar koi mareez cyanosed hai, to unka => Agar koi mareez jild ka neela parna hai, to unka || to unka oxygen saturation level kya ho => to unka oxygen ki miqdar ka level kya ho
+  FIX: Agar kisi mareez ki jild neeli par gayi hai, to unki oxygen ki miqdar kya ho
+
+## mmlu-clinical_knowledge-094|UR yes high | Finite verb and feminine miqdar.
+  EDIT: اگر کوئی مریض نیلا پڑنا ہے، تو ان کا آکسیجن کی مقدار کا لیول کیا ہو سکتا ہے؟
+  SNIP: اگر کوئی مریض سایانوسڈ ہے، تو ان => اگر کوئی مریض نیلا پڑنا ہے، تو ان || ان کا آکسیجن سیچوریشن لیول کیا ہو => ان کا آکسیجن کی مقدار کا لیول کیا ہو
+  FIX: اگر کوئی مریض نیلا پڑ گیا ہے، تو ان کی آکسیجن کی مقدار کیا ہو
+
+## mmlu-clinical_knowledge-145|RU yes high | Plural oblique cells.
+  EDIT: Azlaati khaliya mein sarcoplasmic reticulum ka kirdar hota hai:
+  SNIP: Muscle cells mein sarcoplasmic reticulum => Azlaati khaliya mein sarcoplasmic reticulum
+  FIX: Azlaati khaliyon mein sarcoplasmic reticulum
+
+## mmlu-clinical_knowledge-145|UR yes high | Plural oblique cells.
+  EDIT: عضلاتی خلیہ میں سارکوپلاسمک ریٹیکولم کا کردار ہوتا ہے:
+  SNIP: مسلسل خلیوں میں سارکوپلاسمک ریٹیکولم => عضلاتی خلیہ میں سارکوپلاسمک ریٹیکولم
+  FIX: عضلاتی خلیوں میں سارکوپلاسمک ریٹیکولم
+
+## mmlu-college_medicine-059|RU yes high | Oblique patthay before ki.
+  EDIT: Endurance training pattha ki salahiyat barhata hai ke wo:
+  SNIP: Endurance training muscle ki salahiyat barhata => Endurance training pattha ki salahiyat barhata
+  FIX: Endurance training patthay ki salahiyat barhata
+
+## mmlu-college_medicine-059|UR yes high | Oblique پٹھے; feminine training.
+  EDIT: قوت برداشت کی تربیت پٹھا کی صلاحیت بڑھاتا ہے کہ وہ:
+  SNIP: Endurance training muscle کی صلاحیت بڑھاتا => قوت برداشت کی تربیت پٹھا کی صلاحیت بڑھاتا
+  FIX: قوت برداشت کی تربیت پٹھے کی صلاحیت بڑھاتی
+
+## mmlu-college_medicine-112|RU yes high | Urooq is plural.
+  EDIT: Maan kar ke insano ka nizam e dauran e khoon Bernoulli ke fluid dynamics ke usool ki pairwi karta hai, in bayanat mein se kaun sa sab se durust tor par gardan ke urooq e sharia mein khoon ke dabao ka muqabla karta hai us urooq e sharia se jiska cross-sectional area barabar hai jo ke daahine ghutne mein hai?
+  SNIP: ke insano ka circulatory system Bernoulli ke fluid => ke insano ka nizam e dauran e khoon Bernoulli ke fluid || par gardan ke capillary mein khoon ke => par gardan ke urooq e sharia mein khoon ke || karta hai us capillary se jiska cross-sectional => karta hai us urooq e sharia se jiska cross-sectional
+  FIX: karta hai un urooq e sharia se jinka cross-sectional
+
+## mmlu-college_medicine-112|UR yes high | Genitive دباؤ and plural عروق.
+  EDIT: مان کر کہ انسانوں کا نظام دوران خون Bernoulli کے fluid dynamics کے اصول کی پیروی کرتا ہے، انبیانات میں سے کون سا سب سے درست طور پر گردن کے عروق شعریہ میں خون کا دباؤ کا مقابلہ کرتا ہے اس عروق شعریہ سے جس کا cross-sectional area برابر ہے جو کہ دائیں گھٹنے میں ہے؟
+  SNIP: کہ انسانوں کا circulatory system Bernoulli کے fluid => کہ انسانوں کا نظام دوران خون Bernoulli کے fluid || پر گردن کے capillary میں خون کے => پر گردن کے عروق شعریہ میں خون کا || capillary میں خون کے دباؤ کا مقابلہ کرتا => شعریہ میں خون کا دباؤ کا مقابلہ کرتا || کرتا ہے اس capillary سے جس کا => کرتا ہے اس عروق شعریہ سے جس کا
+  FIX: پر گردن کے عروق شعریہ میں خون کے دباؤ کا مقابلہ کرتا؛ کرتا ہے ان عروق شعریہ سے جن کا
+
+## mmlu-professional_medicine-017|RU yes high | Plural oblique forms and procedure agreement
+  EDIT: Ek technician yeh tay karna chahta hai ke kya haddi kay goday ki peewand kari recipient ke khoon mein cytomegalovirus (CMV) DNA mojood hai. Mareez ke sufaid khaliya se saaf kiya gaya DNA ek mixture mein react kiya jata hai jisme CMV DNA ke liye specific oligonucleotides, thermostable DNA polymerase, aur nucleotides shamil hain. Garam karne aur thanda karne ke dauraniye baar baar kiye jate hain, au
+  SNIP: hai ke kya bone marrow transplant recipient ke khoon => hai ke kya haddi kay goday ki peewand kari recipient ke khoon || hai. Mareez ke leukocytes se saaf kiya => hai. Mareez ke sufaid khaliya se saaf kiya || diye gaye laboratory procedures mein se kaunsa => diye gaye laboratory ka tariqakar mein se kaunsa
+  FIX: hai. Mareez ke sufaid khaliyon se saaf kiya; diye gaye laboratory ke tariqon mein se kaunsa
+
+## mmlu-professional_medicine-018|RU yes high | Gender, number and phrase structure
+  EDIT: Ek 2 saal ka larka apne babysitter ke saath hangami shoba mein laya gaya hai jise 30 minute se saans lene mein takleef ho rahi hai. Babysitter batati hai ke woh 15 saal ki hai aur pichle saal mein kai dafa is bache ki dekhbhal kar chuki hai. Bachay ki maa, jo ke single parent hai, is waqt business ke silsile mein shehar se bahar hai magar aaj raat wapas aa jayegi. Babysitter kehti hai, "Jab se mai
+  SNIP: babysitter ke saath emergency department mein laya gaya => babysitter ke saath hangami shoba mein laya gaya || saath aaramda hai. Vital signs hain: temperature 38.7°C => saath aaramda hai. buniadi alamat hain: temperature 38.7°C || temperature 38.7°C (101.7°F), pulse 110/min, saanson ki => temperature 38.7°C (101.7°F), nabz 110/min, saanson ki || mushkil hai, aur blood pressure 85/50 mm Hg. => mushkil hai, aur khoon ka dabao 85/50 mm Hg. || pulse oximetry oxygen saturation 89% dikhati hai. => pulse oximetry oxygen ki miqdar 89% dikhati hai. || imtehan mein inspiratory stridor paaya gaya hai. => imtehan mein inspiratory kharkharahat paaya gaya hai. || Gardan naram hai, tympanic membranes normal hain, aur => Gardan naram hai, kaan ka parda normal hain, aur || nikal raha hai. Pharynx ka imtehan normal => nikal raha hai. halaq ka imtehan normal || hai. Seene ki auscultation mein dono taraf => hai. Seene ki stethoscope se sunna mein dono taraf || hai aur koi crackles nahi hain. Baaki => hai aur koi phephron ki kharkharahat nahi hain. Baaki || ke zariye aur intravenous fluids shuru kiye gaye => ke zariye aur wareedi sayaal shuru kiye gaye || bachcha ab bhi tachypneic aur stridorous hai => bachcha ab bhi tez saans lena aur kharkharahat hai || bhi tachypneic aur stridorous hai jab wo => saans lena aur kharkharahat hai jab wo
+  FIX: imtehan mein inspiratory kharkharahat paayi gayi hai.; Gardan naram hai, kaan ke parde normal hain, aur; hai. Seene ko stethoscope se sunne mein dono taraf; hai aur phephron ki koi kharkharahat nahi hai. Baaki; bachcha ab bhi tez saans le raha hai aur use kharkharahat hai
+
+## mmlu-professional_medicine-034|RU yes high | Oblique forms and masculine verb agreement
+  EDIT: Ek 67 saal ka mard jise Parkinson ki bemari hai, zaat-ul-riya ke ilaaj ke liye shifa khana mein dakhil kiya gaya hai. Mareez ki beti, jo mareez se mulaqat kar rahi hai, kehti hai ke uske walid ko pichle din se zyada susti mehsoos ho rahi hai aur pichle 6 mahino mein chalne phirne mein kami aayi hai. Wo yeh bhi kehti hai ke din ke kuch waqton mein uske kampan (tremors) zyada ho jate hain, halaanke 
+  SNIP: ki bemari hai, pneumonia ke ilaaj ke => ki bemari hai, zaat-ul-riya ke ilaaj ke || ilaaj ke liye hospital mein dakhil kiya => ilaaj ke liye shifa khana mein dakhil kiya || Medical history mein hypertension bhi hai. Dawaon => Medical history mein buland fashar-e-khoon bhi hai. Dawaon || 28 kg/m2 hai. Vital signs hain: temperature 38.9°C => 28 kg/m2 hai. buniadi alamat hain: temperature 38.9°C || temperature 38.9°C (102.0°F), pulse 60/min supine aur => temperature 38.9°C (102.0°F), nabz 60/min supine aur || raftar 22/min, aur blood pressure 100/60 mm Hg => raftar 22/min, aur khoon ka dabao 100/60 mm Hg || hai. Seene ki auscultation mein daahine darmiyani => hai. Seene ki stethoscope se sunna mein daahine darmiyani || kharabi nahi mili. Neurologic jaanch mein masked => kharabi nahi mili. aasaabi jaanch mein masked || nahi ki gayi. Chest x-ray mein daahine => nahi ki gayi. seene ka x-ray mein daahine || Munasib intravenous antibiotic therapy shuru ki gayi => Munasib intravenous antibiotic ilaaj shuru ki gayi
+  FIX: hai. Seene ko stethoscope se sunne mein daahine darmiyani; nahi ki gayi. seene ke x-ray mein daahine; Munasib intravenous antibiotic ilaaj shuru kiya gaya
+
+## mmlu-professional_medicine-041|RU yes high | Missing linker, oblique form and feminine verb
+  EDIT: Ek 77 saal ki khatoon office mein ghashi waqia ke jaayze ke liye aayi hain jo chalti hui hui tha. Dil ka imtehan karne par grade 3/6 systolic murmur suna gaya jo sab se behtareen right upper seene ki haddi ka kinara par suna gaya. dil ki ghair mamooli awaz gardan tak phailta hai. Jo dil ke dareeche se mutaalliq kharabi is waqia ka sab se mumkin sabab hai wo hai
+  SNIP: khatoon office mein syncopal waqia ke jaayze => khatoon office mein ghashi waqia ke jaayze || behtareen right upper sternal border par suna gaya. => behtareen right upper seene ki haddi ka kinara par suna gaya. || par suna gaya. Murmur gardan tak phailta => par suna gaya. dil ki ghair mamooli awaz gardan tak phailta || phailta hai. Jo valvular kharabi is waqia => phailta hai. Jo dil ke dareeche se mutaalliq kharabi is waqia
+  FIX: khatoon office mein ghashi ke waqia ke jaayze; behtareen right upper seene ki haddi ke kinare par suna gaya.; par suna gaya. dil ki ghair mamooli awaz gardan tak phailti
+
+## mmlu-professional_medicine-041|UR yes high | Postpositions require oblique forms
+  EDIT: ایک ۷۷ سال کی خاتون آفس میں غشی کا واقعہ کے جائزے کے لیے آئی ہیں جو چلتی ہوئی ہوا تھا۔ دل کا امتحان کرنے پر گریڈ ۳/۶ سسٹولک مرمر سنا گیا جو سب سے بہترین رائٹ اپر سینے کی ہڈی کا کنارہ پر سنا گیا۔ مرمر گردن تک پھیلتا ہے۔ جو دل کے دریچے کی خرابی اس واقعہ کا سب سے ممکن سبب ہے وہ ہے۔
+  SNIP: خاتون آفس میں سنکوپال واقعہ کے جائزے => خاتون آفس میں غشی کا واقعہ کے جائزے || بہترین رائٹ اپر اسٹرنال بارڈر پر سنا گیا۔ => بہترین رائٹ اپر سینے کی ہڈی کا کنارہ پر سنا گیا۔ || پھیلتا ہے۔ جو ولیولر خرابی اس واقعہ => پھیلتا ہے۔ جو دل کے دریچے کی خرابی اس واقعہ
+  FIX: خاتون آفس میں غشی کے واقعہ کے جائزے; بہترین رائٹ اپر سینے کی ہڈی کے کنارے پر سنا گیا۔
+
+## mmlu-professional_medicine-118|RU yes high | Oblique forms and duplicated vein
+  EDIT: Ek 33 saal ka mard thyroid ka sartan ke liye radical thyroid nikalne ka operation se guzarta hai. Operation ke dauran, moderate khoon behne ki wajah se gardan ke baayein taraf kai naso ki rag ko bandhna karni parti hai. Operation ke baad, serum kay test mein calcium ki concentration 7.5 mg/dL, albumin ki concentration 4 g/dL, aur parathyroid hormone ki concentration 200 pg/mL paayi gayi hai. Kis n
+  SNIP: ka mard thyroid cancer ke liye radical => ka mard thyroid ka sartan ke liye radical || ke liye radical thyroidectomy se guzarta hai. => ke liye radical thyroid nikalne ka operation se guzarta hai. || kai naso ki ligation karni parti hai. => kai naso ki rag ko bandhna karni parti hai. || ke baad, serum studies mein calcium ki => ke baad, serum kay test mein calcium ki
+  FIX: ka mard thyroid ke sartan ke liye radical; ke liye radical thyroid nikalne ke operation se guzarta hai.; kai naso ko bandhna parta hai.
+
+## mmlu-professional_medicine-152|RU yes high | Oblique forms, duplication and feminine agreement
+  EDIT: Ek 29 saal ki aurat hangami shoba mein aayi hai kyun ke usay pichlay 2 din se neeche ki taraf pait mein dard aur matli barhta ja raha hai. Woh jinsani tor par faal hai aur koi hifazati tadabeer istemal nahi karti. Uska aakhri haiz 6 din pehle khatam hua tha. Hararat 38.3°C (101.0°F) hai. Jismani imtehan mein dono taraf neeche ke pait ke hisso mein dard aur pet ka sakht hona ke sath dabane ke baad 
+  SNIP: saal ki aurat emergency department mein aayi hai => saal ki aurat hangami shoba mein aayi hai || mein dard aur guarding ke sath rebound => mein dard aur pet ka sakht hona ke sath dabane || guarding ke sath rebound paaya gaya hai. => hona ke sath dabane ke baad chhorne par dard paaya gaya hai. || paaya gaya hai. Pelvic imtehan mein cervical => paaya gaya hai. peru ka muaina imtehan mein reham || Pelvic imtehan mein cervical os par leukorrhea aur => muaina imtehan mein reham ka munh par sailan-ul-rehm aur || cervical os par leukorrhea aur uterus ko => ka munh par sailan-ul-rehm aur rehem ko || par leukorrhea aur uterus ko choone par => par sailan-ul-rehm aur rehem ko choone par || hain magar koi mass mehsoos nahi hota. => hain magar koi rasoli mehsoos nahi hota.
+  FIX: mein dard aur pet ke sakht hone ke sath dabane; paaya gaya hai. peru ke muaina mein reham; muaina mein reham ke munh par sailan-ul-rehm aur; hain magar koi rasoli mehsoos nahi hoti.
+
+## mmlu-professional_medicine-205|RU yes high | Plural agreement and duplicated replacements
+  EDIT: Ek 1 saal ka mardana bacha hangami shoba mein laya gaya hai jiske haathon aur paon par stocking aur glove ki tarah fresh blistered jalne ka zakhm hain. Uski maa ne bataya ke jab wo bedroom mein telephone ka jawab de rahi thi to bacha bathtub ka garam paani chala kar galti se jal gaya. Burns ki murdah khaliyat ki safai, dard ki management, mukammal tareekh aur jismani imtihan, aur bunyadi tajziya g
+  SNIP: ka mardana bacha emergency department mein laya gaya => ka mardana bacha hangami shoba mein laya gaya || tarah fresh blistered burns hain. Uski maa => tarah fresh blistered jalne ka zakhm hain. Uski maa || gaya. Burns ki debridement, dard ki management, => gaya. Burns ki murdah khaliyat ki safai, dard ki management, || imtihan, aur bunyadi laboratory studies ke ilawa, => imtihan, aur bunyadi tajziya gah studies ke ilawa,
+  FIX: tarah fresh blistered jalne ke zakhm hain. Uski maa; gaya. murdah khaliyat ki safai, dard ki management,; imtihan, aur bunyadi laboratory studies ke ilawa,
+
+## mmlu-professional_medicine-270|RU yes high | Tasweer is feminine
+  EDIT: Ek 40 saal ka mard jo paranoid schizophrenia ka mareez hai, use uske rehaishi markaz se hangami shoba mein tabdeel kiya gaya hai 2 ghante baad jab usne ek keel nigal liya tha. Mareez kehta hai ke usay koi alamat nahi hain. Tibbi tareekh mein aur koi khaas baat nahi. Uski sirf maujooda dawa haloperidol hai. Mareez ko koi shadid takleef nahi hai. buniadi alamat normal hain. Jismani imtehan mein koi 
+  SNIP: rehaishi markaz se emergency department mein tabdeel kiya => rehaishi markaz se hangami shoba mein tabdeel kiya || takleef nahi hai. Vital signs normal hain. Jismani => takleef nahi hai. buniadi alamat normal hain. Jismani || ke imtehan mein flat affect, tawajjo mein khalal, => ke imtehan mein be-taasur chehra, tawajjo mein khalal, || hai. Peit ka X-ray liya gaya jo => hai. Peit ka shuaai tasweer liya gaya jo || aayi. Mareez ko hospital mein admit karne => aayi. Mareez ko shifa khana mein admit karne
+  FIX: hai. Peit ki shuaai tasweer li gayi jo
+
+## pubmedqa-11481172|RU yes high | Daura requires oblique form
+  EDIT: Kya bipolar disorder ke mareezon mein junoon ka daura/makhloot kaifyat ka daura ka farq waqt ke sath barqarar rehta hai?
+  SNIP: ke mareezon mein manic/mixed episode ka farq waqt => ke mareezon mein junoon ka daura/makhloot kaifyat ka daura ka farq waqt
+  FIX: ke mareezon mein junoon ke daure/makhloot kaifyat ke daure ka farq waqt
+
+## pubmedqa-11481172|UR yes high | دورہ requires oblique form
+  EDIT: کیا بائی پولر ڈس آرڈر کے مریضوں میں جنون کا دورہ/مخلوط کیفیت کا دورہ کا فرق وقت کے ساتھ برقرار رہتا ہے؟
+  SNIP: کے مریضوں میں میینک/مکسڈ ایپیسوڈ کا فرق وقت => کے مریضوں میں جنون کا دورہ/مخلوط کیفیت کا دورہ کا فرق وقت
+  FIX: کے مریضوں میں جنون کے دورے/مخلوط کیفیت کے دورے کا فرق وقت
+
+## pubmedqa-11833948|RU yes high | Oblique forms and duplicated haddi
+  EDIT: Kya buzurg afraad ke liye bahali ka shoba mein inteqal mein taakhir se raan ki haddi ka oopari hissa ke haddi ka tootna ke baad nataij par asar parta hai?
+  SNIP: afraad ke liye rehabilitation unit mein inteqal mein => afraad ke liye bahali ka shoba mein inteqal mein || mein taakhir se proximal femur ke fracture ke => mein taakhir se raan ki haddi ka oopari hissa ke haddi ka || proximal femur ke fracture ke baad nataij => oopari hissa ke haddi ka tootna ke baad nataij
+  FIX: afraad ke liye bahali ke shobay mein inteqal mein; mein taakhir se raan ki haddi ke oopari hissay ke tootne ke baad nataij
+
+## pubmedqa-11833948|UR yes high | Oblique forms and duplicated ہڈی
+  EDIT: کیا بزرگ افراد کے لیے بحالی کا شعبہ میں انتقال میں تاخیر سے ران کی ہڈی کا اوپری حصہ کے ہڈی کا ٹوٹنا کے بعد نتائج پر اثر پڑتا ہے؟
+  SNIP: افراد کے لیے ریہیبلیٹیشن یونٹ میں انتقال میں => افراد کے لیے بحالی کا شعبہ میں انتقال میں || میں تاخیر سے پروکسیمل فیمر کے فریکچر کے => میں تاخیر سے ران کی ہڈی کا اوپری حصہ کے ہڈی کا || پروکسیمل فیمر کے فریکچر کے بعد نتائج => اوپری حصہ کے ہڈی کا ٹوٹنا کے بعد نتائج
+  FIX: افراد کے لیے بحالی کے شعبے میں انتقال میں; میں تاخیر سے ران کی ہڈی کے اوپری حصے کے ٹوٹنے کے بعد نتائج
+
+## pubmedqa-14692023|RU yes high | Oblique masculine noun
+  EDIT: Kya chhati ka sartan se bachnay ki salahiyat behtar ho rahi hai?
+  SNIP: Kya breast cancer se bachnay ki => Kya chhati ka sartan se bachnay ki
+  FIX: Kya chhati ke sartan se bachnay ki
+
+## pubmedqa-14692023|UR yes high | Oblique masculine noun
+  EDIT: کیا چھاتی کا سرطان سے بچنے کی صلاحیت بہتر ہو رہی ہے؟
+  SNIP: کیا بریسٹ کینسر سے بچنے کی => کیا چھاتی کا سرطان سے بچنے کی
+  FIX: کیا چھاتی کے سرطان سے بچنے کی
+
+## pubmedqa-16418930|RU yes high | Missing conjunction between conditions
+  EDIT: Landolt C aur Snellen E nazar ki teezi: bheengapan sust aankh mein farq?
+  SNIP: aur Snellen E acuity: strabismus amblyopia mein farq? => aur Snellen E nazar ki teezi: bheengapan sust aankh mein farq?
+  FIX: aur Snellen E nazar ki teezi: bheengapan aur sust aankh mein farq?
+
+## pubmedqa-23992109|RU yes high | Gurda needs oblique form
+  EDIT: Kya urinary biomarkers ki assessment tanha gurda ke tubular lesions ke liye ek ghair-mudakhlati tareeqa hai?
+  SNIP: ki assessment tanha kidney ke tubular lesions => ki assessment tanha gurda ke tubular lesions
+  FIX: ki assessment tanha gurday ke tubular lesions
+
+## pubmedqa-24625433|RU yes high | Plural oblique phrase required
+  EDIT: Kya high flow nasal cannulae qabal az waqt paida honay wala bachcha ke liye bubble CPAP se zyada shor karte hain?
+  SNIP: flow nasal cannulae preterm infants ke liye bubble => flow nasal cannulae qabal az waqt paida honay wala bachcha ke liye bubble
+  FIX: flow nasal cannulae qabal az waqt paida honay walay bachon ke liye bubble
+
+## pubmedqa-24625433|UR yes high | Plural oblique phrase required
+  EDIT: کیا ہائی فلو نازل کنولا قبل از وقت پیدا ہونے والا بچہ کے لیے ببل سی پی اے پی سے زیادہ شور کرتے ہیں؟
+  SNIP: فلو نازل کنولا پری ٹرم انفینٹس کے لیے ببل => فلو نازل کنولا قبل از وقت پیدا ہونے والا بچہ کے لیے ببل
+  FIX: فلو نازل کنولا قبل از وقت پیدا ہونے والے بچوں کے لیے ببل
+
+## pubmedqa-25604390|RU yes high | Oblique genitives required
+  EDIT: Maiday ka sartaan mein dickkopf-3 ka ghair mamooli nuqsan: kya yeh preoperative tor par lymphatic ghadood mein cancer ka phelaw ki peshgoi kar sakta hai?
+  SNIP: Gastri cancer mein dickkopf-3 ka => Maiday ka sartaan mein dickkopf-3 ka || preoperative tor par lymph node metastasis ki peshgoi kar => preoperative tor par lymphatic ghadood mein cancer ka phelaw ki peshgoi kar
+  FIX: Maiday ke sartaan mein dickkopf-3 ka; preoperative tor par lymphatic ghadood mein cancer ke phelaw ki peshgoi kar
+
+## pubmedqa-25604390|UR yes high | Oblique genitives required
+  EDIT: معدے کا سرطان میں ڈک کوف-3 کا غیر معمولی نقصان: کیا یہ پری آپریٹو طور پر لمفی غدود میں کینسر کا پھیلاؤ کی پیش گوئی کر سکتا ہے؟
+  SNIP: گاسٹرکینسر میں ڈک کوف-3 => معدے کا سرطان میں ڈک کوف-3 || آپریٹو طور پر لمف نوڈ میٹا سٹیسس کی پیش گوئی => آپریٹو طور پر لمفی غدود میں کینسر کا پھیلاؤ کی پیش گوئی
+  FIX: معدے کے سرطان میں ڈک کوف-3; آپریٹو طور پر لمفی غدود میں کینسر کے پھیلاؤ کی پیش گوئی
+
+## pubmedqa-27044366|UR yes high | Adjectival form required
+  EDIT: بلغم اور سسٹمک سوزش کا تفصیلی تجزیہ دمہ کے فینیوٹائپس میں: کیا پوک گرینیولوسائٹک دمہ والے واقعی غیر سوزش ہیں؟
+  SNIP: سپٹم اور سسٹمک سوزش => بلغم اور سسٹمک سوزش || والے واقعی غیر سوزشی ہیں؟ => والے واقعی غیر سوزش ہیں؟
+  FIX: والے واقعی غیر سوزشی ہیں؟
+
+## pubmedqa-9100537|RU yes high | Oblique form before se
+  EDIT: Kya nonproliferative breast disease aur proliferative breast disease bina atypia ke bareek suee ke zariye khaliyat ka muaina se farq kiya ja sakta hai?
+  SNIP: bina atypia ke fine-needle aspiration cytology se farq kiya => bina atypia ke bareek suee ke zariye khaliyat ka muaina se farq kiya
+  FIX: bina atypia ke bareek suee ke zariye khaliyat ke muainay se farq kiya
+
+## pubmedqa-9100537|UR yes high | Oblique form before سے
+  EDIT: کیا نان پروولیٹریٹو بریسٹ ڈیزیز اور پروولیٹریٹو بریسٹ ڈیزیز بغیر ایٹپیا کے باریک سوئی کے ذریعے خلیات کا معائنہ سے فرق کیا جا سکتا ہے؟
+  SNIP: بغیر ایٹپیا کے فائن نیڈل اسیپریشن سائٹولوجی سے فرق کیا => بغیر ایٹپیا کے باریک سوئی کے ذریعے خلیات کا معائنہ سے فرق کیا
+  FIX: بغیر ایٹپیا کے باریک سوئی کے ذریعے خلیات کے معائنے سے فرق کیا

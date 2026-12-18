@@ -326,3 +326,23 @@ Answer-format compliance (parse failures count as wrong):
    The scorers use A-D for every model. For Llama, 55 (NF4) and 80 (bf16) replies named a letter that does not exist for the item, such as "C" on a
    yes/no question. They are (almost all) stored as unparsed but scored as wrong answers. Accuracy is identical either way; only the parse-failure count differs.
 9. **Sampling noise:** a single run per model at temperature 0.1, with no repeated seeds. The CIs cover item sampling, not decoding randomness.
+
+## 10. RQ2: code-mixing (English medical terms replaced with Urdu words)
+RQ2 asks whether Roman Urdu's lead over Urdu script comes from the English medical terms kept in the translations.
+The folder `rq2/` has the RQ2 code, glossary, edited questions (v1, v2 and final), change logs, final inputs, API results
+(edited questions and the same-day rerun of the original questions), analysis outputs, the Colab notebook for the small models,
+the Colab steps and a README (`rq2/nlp_project_rq2_README.md`).
+
+* 300 questions (seed 42): 268 with complete Urdu text (RU and UR) and 32 truncated ones (RU only), so 568 question versions.
+  Only the question stem was edited; the options are unchanged. The final set has 331 edited versions (176 RU, 155 UR).
+* Terms were proposed by Gemini 3.5 Flash, cross-checked by GPT-6.1 Terra, and all edited versions were checked again by GPT-6.2 Sol.
+  No human reviewer checked them.
+* API results (rerun control as baseline): no original-vs-edited difference is significant, and the RU-UR gap does not change significantly.
+  Small-model results are pending the Colab run.
+* To rebuild the analysis (needs this package's `results/` as the RQ1 baseline):
+```
+cd rq2
+python scripts/nlp_project_rq2_analyze.py --pkg .. --edited results_rq2_edited --inputs rq2_inputs_final --out rq2_analysis_final_rerun_baseline --original-rerun results_rq2_edited_original_rerun
+```
+
+The report with the RQ2 results is in `report/` (LaTeX source and PDF).

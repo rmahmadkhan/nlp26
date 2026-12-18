@@ -1,0 +1,789 @@
+### bioasq-5c57216e07647bbc4b000018|UR [meaning/h] The edit changes the plural clinical trials to a single trial.
+ OE: کلینیکل ٹرائلز => طبی آزمائش ;; اینtagonist => مخالف دوا ;; کگنیشن => قوتِ ادراک
+ EC: آزمائش => آزمائشوں
+### bioasq-5e3c6e15b5b409ea53000023|UR [grammar/h] The postposition میں requires the oblique form والے rather than والا.
+ OE: ڈبل اسٹرینڈڈ => دو لڑیوں والا ;; ریڈی ایشن => شعاعوں
+ EC: والا => والے
+### bioasq-5e44c59848dab47f26000021|RU [medical_term/h] The wording awkwardly links the stroke to arterial blockage, which is narrower than inadequate cerebral blood supply.
+ OE: ischemic stroke => dimaghi sharyan ki bandish ke falaj
+ EC: dimaghi sharyan => dimagh ko khoon ;; bandish ke => na-kafi rasad se hone wale
+### bioasq-5e44c59848dab47f26000021|UR [medical_term/h] The wording awkwardly links the stroke to arterial blockage, which is narrower than inadequate cerebral blood supply.
+ OE: آئسکیمک اسٹروک => دماغی شریان کی بندش کے فالج
+ EC: دماغی شریان => دماغ کو خون ;; بندش کے => ناکافی رسد سے ہونے والے
+### bioasq-601d72e61cb411341a000039|RU [medical_term/h] Barhapa alone describes premature aging rather than the disorder, and it does not agree with feminine hoti.
+ OE: progeria => qabl az waqt barhapa
+ EC: barhapa => barhape ki bimari
+### bioasq-601d72e61cb411341a000039|UR [medical_term/h] بڑھاپا alone describes premature aging rather than the disorder, and it does not agree with feminine ہوتی.
+ OE: پروجیریا => قبل از وقت بڑھاپا
+ EC: بڑھاپا => بڑھاپے کی بیماری
+### bioasq-603291f21cb411341a000146|RU [medical_term/h] ‘Moawin dawa’ means an adjunct drug, not an immunologic adjuvant.
+ OE: adjuvant => moawin dawa
+ EC:  => mudafati ;; dawa => madde
+### bioasq-603291f21cb411341a000146|UR [medical_term/h] The edit calls the adjuvant an adjunct medicine, which changes its medical role.
+ OE: ایڈجوانٹ => معاون دوا
+ EC:  => مدافعتی ;; دوا => مادے
+### bioasq-6228b3553a8413c65300008b|UR [meaning/h] The edit changes the plural ‘eye diseases’ to a singular ‘eye disease,’ narrowing the scope.
+ OE: آنکھوں => آنکھ ;; بیماریوں => بیماری
+ EC: آنکھ => آنکھوں ;; بیماری => بیماریوں
+### bioasq-627a6ef856bf9aee6f000020|RU [grammar/h] The feminine ‘barhti hui’ is misplaced and does not agree with the masculine noun ‘dabao.’
+ OE: intracranial pressure => khopri ke andar ke dabao
+ EC: barhti hui =>  ;;  => barhe hue
+### bioasq-627a6ef856bf9aee6f000020|UR [grammar/h] The pressure modifier is misplaced and uses feminine agreement, but the noun for pressure is masculine.
+ OE: انٹراکرینیل پریشر => کھوپڑی کے اندر کے دباؤ
+ EC: بڑھتی ہوئی =>  ;;  => بڑھے ہوئے
+### bioasq-643c396457b1c7a31500002d|RU [medical_term/h] COVID-19 is the disease to be prevented; coronavirus is a broader term that does not identify the specific virus or the disease.
+ OE: COVID-19 => corona virus
+ EC: corona => COVID-19 ka sabab banne wale ;; ke sampark mein aane => se wasta parne ;;  => COVID-19 ki
+### bioasq-643c396457b1c7a31500002d|UR [medical_term/h] The edit no longer specifies COVID-19 as the disease to be prevented and unnecessarily changes the plural ‘medications’ to the singular.
+ OE: COVID-19 => کورونا وائرس ;; دوائیں => دوا ;; ہیں؟ => ہے؟
+ EC: کورونا => کووڈ-19 کا سبب بننے والے ;; کے سمپرک میں آنے => سے واسطہ پڑنے ;;  => کووڈ-19 کی ;; دوا => دوائیں ;; ہے؟ => ہیں؟
+### medmcqa-018e350b-8675-4b2d-99a2-eba98fe07f31|RU [medical_term/h] ‘Water filling the head’ is too nonspecific for hydrocephalus. Option d was also changed, leaving ‘Depressed’ attached awkwardly to the replacement phrase.
+ OE: Neonate => Nauzaida bachay ;; hydrocephalus => sar mein paani bharne ;; fontanelle => bachay ke sar ka narm hissa
+ EC: sar mein paani bharne => istisqa-e-dimagh ;; bachay ke sar ka narm hissa => fontanelle
+### medmcqa-018e350b-8675-4b2d-99a2-eba98fe07f31|UR [medical_term/h] The description of water filling the head is too nonspecific for hydrocephalus. Option d was changed despite the stem-only rule, and سرمیں and سِواے have spacing or spelling errors.
+ OE: نیونیٹ => نوزائیدہ بچے ;; ہائیڈروسفیلس => سرمیں پانی بھرنے ;; ڈیپریسڈ فانٹانیل => سر کا دھنسا ہوا نرم حصہ
+ EC: سرمیں پانی بھرنے => استسقائے دماغ ;; سِواے => سوائے ;; سر کا دھنسا ہوا نرم حصہ => ڈیپریسڈ فانٹانیل
+### medmcqa-03072fac-4647-4c94-816b-41a3e44a72a1|RU [grammar/h] Calcium deposition conveys calcification in this context, but the roots take mein, and the masculine verbal noun jamna requires hota.
+ OE: calcification => calcium ka jamna
+ EC: ki => mein ;; hoti hai: => hota hai?
+### medmcqa-03072fac-4647-4c94-816b-41a3e44a72a1|UR [grammar/h] Calcium deposition conveys calcification in this context, but جڑوں takes میں, and the masculine verbal noun جمنا requires ہوتا.
+ OE: کیلسیفکیشن => کیلشیم کا جمنا
+ EC: کی => میں ;; ہوتی => ہوتا
+### medmcqa-042b726b-d9b3-45ed-99c6-840e0c215a76|RU [medical_term/h] Zakhm means a wound or sore and is too narrow for the pathological lesion meant here.
+ OE: lesion => zakhm ;; RHD => gathiyavi dil ki bimari
+ EC: Endocarditis ke zakhm ki jagah gathiyavi => Gathiyavi ;; hai: => endocarditis ke bafti bigaar ki jagah kahan hai?
+### medmcqa-042b726b-d9b3-45ed-99c6-840e0c215a76|UR [medical_term/h] زخم means a wound or sore and is too narrow for the pathological lesion meant here.
+ OE: lesion => زخم ;; RHD => گٹھیاوی دل کی بیماری
+ EC: Endocarditis کے زخم کی جگہ =>  ;; ہے: => اینڈوکارڈائٹس کے بافتی بگاڑ کی جگہ کہاں ہے؟
+### medmcqa-0778d314-486a-4af0-b2bd-cab83e7e2166|RU [medical_term/h] Giltiyon ka barhna can refer to lumps generally, not specifically enlarged lymph nodes. The findings clause also lacks clear punctuation. Jhunjhunaahat is unchanged from the original, which already mistranslates convulsions.
+ OE: CSF => dimagh aur reedge ki haddi ke siaal ;; protein => lahmiyaat ;; sugar => shakar ;; lymphadenopathy => giltiyon ka barhna
+ EC: jhunjhunaahat, => jhunjhunaahat aur ;; dimagh => Dimagh ;; reedge => reerh ;; siaal => siyaal ;; natije => natije: ;; mg, => mg aur ;; mg => mg. Is ;; giltiyon => limfi girhon ;;  => bhi paya gaya
+### medmcqa-0778d314-486a-4af0-b2bd-cab83e7e2166|UR [medical_term/h] گلٹیوں کا بڑھنا does not specifically identify lymph node enlargement. The findings clause also lacks clear punctuation. جھنجھناہٹ is inherited from the original and does not mean convulsions.
+ OE: کی سختی => کے اکڑاؤ ;; CSF => دماغ اور ریڑھ کی ہڈی کے سیال ;; پروٹین => لحمیات ;; شوگر => شکر ;; لیمف ایڈینوپیتھی => گلٹیوں کا بڑھنا
+ EC: جھنجھناہٹ، => جھنجھناہٹ اور ;; نتائج => نتائج: ;; mg، => mg اور ;; mg => mg۔ اس ;; گلٹیوں => لمفی غدود ;;  => بھی پایا گیا
+### medmcqa-086cd30e-0ed9-4b7b-9346-38529b1445b8|RU [grammar/h] The cervical dilation replacement is accurate, but the sentence awkwardly nests a second question inside a jab clause.
+ OE: midwife => daai ;; pregnancy => hamal ;; pregnancy => hamal ;; cervical dilation kitni => bachadani ke munh ka khulna kitna
+ EC: Paograph => Bachadani ka munh kitna khulne par paograph ;; kab =>  ;; chahiye jab bachadani ke munh ka khulna kitna ho? => chahiye?
+### medmcqa-086cd30e-0ed9-4b7b-9346-38529b1445b8|UR [grammar/h] The replacement accurately describes cervical dilation, but the کب … جب … کتنا construction is unnatural.
+ OE: مڈوائف => دائی ;; پریگنینسی => حمل ;; پریگنینسی => حمل ;; سروائیکل ڈائیلیشن کتنی => بچہ دانی کے منہ کا کھلنا کتنا
+ EC:  => بچہ دانی کا منہ کتنا کھلنے پر ;; کب =>  ;; چاہیے جب بچہ دانی کے منہ کا کھلنا کتنا ہو؟ => چاہیے؟
+### medmcqa-0b5c2552-58b8-43c0-a6ac-64e9cefc8720|UR [grammar/h] محلول is accurate, but the volume and concentration are not attached naturally to the noun, and فوراً is misplaced in the final clause.
+ OE: فلورائد ہَل سولیوشن => فلورائیڈ کا محلول
+ EC:  => 10% فلورائیڈ کے محلول کی ;; 10% فلورائیڈ کا محلول => مقدار ;;  => فوری طور پر ;; موثر فوراً عمل => مؤثر اقدام
+### medmcqa-10050537-157e-47df-8995-ca68cd67467e|RU [grammar/h] Aanwal means placenta. The feminine noun dawa requires kaun si and guzarti.
+ OE: placenta => aanwal
+ EC: Kaunsa => Kaun si ;; guzarta? => guzarti?
+### medmcqa-10050537-157e-47df-8995-ca68cd67467e|UR [grammar/h] The intended term for placenta is recognizable but misspelled as أنول. The feminine noun دوا also requires کون سی and گزرتی.
+ OE: دماغ کی حد => دماغی رکاوٹ ;; پلیسنٹا => أنول
+ EC: کونسا => کون سی ;; أنول => آنول ;; گزرتا؟ => گزرتی؟
+### medmcqa-10b14133-7f8a-43dd-ab66-b0cfd0c784c2|RU [grammar/h] Sojan conveys edema in this context and is feminine, so the verb must be hoti.
+ OE: edema => sojan
+ EC: hota? => hoti?
+### medmcqa-10b14133-7f8a-43dd-ab66-b0cfd0c784c2|UR [grammar/h] سوجن conveys edema in this context and is feminine, so the verb must be ہوتی.
+ OE: ایڈیما => سوجن
+ EC: ہوتا؟ => ہوتی؟
+### medmcqa-149f4170-803d-4034-acb3-776c0abd48b5|RU [medical_term/h] Sahara means general support and does not convey the technical sense of anchorage: resistance to unwanted tooth movement.
+ OE: Anchorage => Sahara
+ EC: Sahara => Anchorage
+### medmcqa-149f4170-803d-4034-acb3-776c0abd48b5|UR [medical_term/h] سہارا means general support and does not preserve the technical meaning of orthodontic anchorage.
+ OE: انکریج => سہارا
+ EC: سہارا => انکریج
+### medmcqa-174760f1-1b8a-4643-b017-813b7d123ff2|RU [medical_term/h] Syaal ki bahali means fluid restoration in general, not the administration of fluids to restore circulating volume.
+ OE: fluid resuscitation => syaal ki bahali
+ EC: sab se bharosemand tareeqa konsa hai syaal => wareedi siyaal de kar gardish karne wale khoon ke hajm ;; liye? => liye sab se bharosemand tareeqa kaun sa hai?
+### medmcqa-174760f1-1b8a-4643-b017-813b7d123ff2|UR [medical_term/h] سیال کی بحالی describes restoring fluid, not giving fluids to restore circulating volume.
+ OE: فلوئڈ ریسسیٹیشن => سیال کی بحالی
+ EC:  => وریدی سیال دے کر گردش کرنے والے خون کے حجم کی بحالی کی نگرانی کے لیے ;; کونسا ہے سیال کی بحالی کی نگرانی کے لیے؟ => کون سا ہے؟
+### medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|RU [medical_term/h] Chambal does not denote herpes zoster; aable daar daane is acceptable for blistering eruptions.
+ OE: herpes zoster => chambal ;; doosri vesiculo butlous eruptions => doosre aable daar daanon
+ EC: chambal => herpes zoster
+### medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|UR [medical_term/h] چبل does not denote herpes zoster; آبلے دار دانے is acceptable for blistering eruptions.
+ OE: ہرپیس زوسٹر => چبل ;; دوسری وسی کیولو بٹلس ایروپشنز => دوسرے آبلے دار دانوں
+ EC: چبل => ہرپیس زوسٹر
+### medmcqa-20f29076-98f9-479b-a77b-96fae28d5689|RU [grammar/h] Daura correctly means seizure here, but the symptom list takes the oblique forms daure and aane before the shared ke saath.
+ OE: seizure, => daura,
+ EC: daura, => daure, peshab mein ;; aana peshab mein => aane
+### medmcqa-22bc4a41-38a8-42cd-b629-a88bb7745260|RU [grammar/h] Baftiyat is equivalent to histology, but iska numayan karti hai leaves the possessive without a noun.
+ OE: histology => baftiyat
+ EC: iska => in ki kis khususiyaat ko ;; hai: => hai?
+### medmcqa-22bc4a41-38a8-42cd-b629-a88bb7745260|UR [grammar/h] بافتیات is equivalent to histology, but اس کا نمایاں کرتی ہے leaves the possessive without a noun.
+ OE: histology => بافتِیات
+ EC: Endometriotic lesions میں، بافتِیات اس کا => اینڈومیٹریوٹک لیزنز میں بافتیات ان کی کس خصوصیت کو ;; ہے: => ہے؟
+### medmcqa-23d97589-5dbe-4c51-b3ff-3d102f13d781|RU [spelling/h] The replacements are equivalent, but zeeli should be capitalized at the start of the second sentence.
+ OE: Sub-center => Zeeli markaz ;; Crude Birth Rate => khaam sharah e pedaish ;; Sub-center => zeeli markaz
+ EC: zeeli => Zeeli
+### medmcqa-26124571-60c3-4509-9c33-981bc3b40054|RU [medical_term/h] Surkh dane describes color, not the combination of flat spots and raised bumps; the plural dane also does not agree with dekha jata.
+ OE: Maculopapular rash => Surkh dane
+ EC: Surkh dane => Chapte dhabbon aur ubhre hue daanon wala jildi tafh
+### medmcqa-26124571-60c3-4509-9c33-981bc3b40054|UR [medical_term/h] سرخ دانے describes color, not the combination of flat spots and raised bumps; the plural دانے also does not agree with دیکھا جاتا.
+ OE: میکلوپیپولر ریش => سرخ دانے
+ EC: سرخ دانے => چپٹے دھبوں اور ابھرے ہوئے دانوں والا جلدی طفح
+### medmcqa-292be6a1-f5da-4d67-8ae1-ae4d05a5f4a4|RU [grammar/h] Asab is masculine here, so it takes 'kaun sa' and 'hua tha'.
+ OE: nerve => asab
+ EC: si => sa ;; hui thi? => hua tha?
+### medmcqa-292be6a1-f5da-4d67-8ae1-ae4d05a5f4a4|UR [grammar/h] The masculine noun عصب requires کون سا and ہوا تھا.
+ OE: نرو => عصب
+ EC: سی => سا ;; ہوئی تھی؟ => ہوا تھا؟
+### medmcqa-338105fa-a46d-440e-8d92-a1cf4b8ff075|RU [grammar/h] Dawa is feminine, so the question requires 'kaun si', not 'kaun sa'.
+ OE: intravenous => wareedi
+ EC: sa => si
+### medmcqa-357b068e-85e8-47c7-80e8-af83875a6986|RU [medical_term/h] A gap between front teeth need not be at the midline, and the passive clause needs 'is tareeqe se'.
+ OE: midline diastema => samney kay daanton kay darmiyan khala
+ EC: Orthodontically treated samney => Samney ;;  => do markazi ;; khala ko => khalay ke orthodontic ilaaj ka nateeja ;; yeh tareeqa => is tareeqe se
+### medmcqa-357b068e-85e8-47c7-80e8-af83875a6986|UR [medical_term/h] The edit loses the midline location, fails to mark the gap as already treated, and lacks the instrumental اس طریقے سے.
+ OE: Orthodontically treated midline diastema => دانتوں کو سیدھا کرنے کا علاج سامنے کے دانتوں کے درمیان خلا
+ EC: دانتوں کو سیدھا کرنے کا علاج =>  ;;  => دو مرکزی ;;  => درست کرنے کے لیے دانت سیدھے کرنے کا جو علاج کیا گیا، اس کا نتیجہ ;; یہ طریقہ => اس طریقے سے
+### medmcqa-363aca43-6b66-4640-9cfe-93057f5c50f1|RU [medical_term/h] Dard-e-dil is nonspecific and does not identify angina.
+ OE: angina => dard-e-dil
+ EC: dard-e-dil => angina
+### medmcqa-363aca43-6b66-4640-9cfe-93057f5c50f1|UR [grammar/m] The intended meaning is recoverable, but 'major' is placed before اثر rather than modifying طریقہ.
+ OE: Acute attack of angina => اینجائنا کے شدید دورے ;; mechanism of action => اثر کرنے کا طریقہ
+ EC: کا major => کے ;;  => بنیادی ;;  => یہ
+### medmcqa-36b43626-f928-486f-b724-abecea127f62|RU [medical_term/h] Cancer is broader than carcinoma, and 'cheere approach ke zariye' redundantly combines two constructions.
+ OE: surgeon => jarrah ;; carcinoma =>  ;;  => ke cancer ;; midline laparotomy => pait ke darmiyani cheere
+ EC: cancer => carcinoma ;; approach => 
+### medmcqa-36b43626-f928-486f-b724-abecea127f62|UR [medical_term/h] کینسر is broader than کارسینوما, and اپروچ is redundant after پیٹ کے درمیانی چیرے.
+ OE: سرجن => جراح ;; کارسینوما =>  ;;  => کینسر کے ;; کا آپریشن => کی جراحی ;; مڈ لائن لیپاروٹمی => پیٹ کے درمیانی چیرے ;; کے آپریشن => کی جراحی
+ EC: کینسر => کارسینوما ;; اپروچ => 
+### medmcqa-36d24064-1c75-4653-b660-a5fe2379c9b7|UR [grammar/h] ذیابیطس correctly denotes diabetes, but the pregnancy phrase has incorrect agreement and the NST should be linked to the patient.
+ OE: شکر => ذیابیطس
+ EC: کی => کے ;; میں => والی ;; مریض اور => مریضہ کا
+### medmcqa-376472be-1031-446f-abbd-f35a14669d7f|RU [medical_term/h] Markazi daant does not specify an incisor, zakham narrows a lesion to a wound, and the tooth phrase has faulty agreement.
+ OE: maxillary central incisor => uproti jabray ka markazi daant ;; Pulp => daant ke goode ;; lesion => zakham
+ EC: ka bacha apna uproti => ke bachay ke oopari ;;  => qaati' ;; fracture kar chuka hai. daant => toot gaya tha. Daant ;; zakham => lesion
+### medmcqa-376472be-1031-446f-abbd-f35a14669d7f|UR [medical_term/h] The edit omits the incisor designation, turns a tooth fracture into an ungrammatical bone-fracture phrase, and narrows lesion to wound.
+ OE: میکسلیری سینٹرل انسیزر => اوپر والے جبڑے کا مرکزی دانت ;; فریکچر => ہڈی کا ٹوٹنا ;; پلپ => دانت کے گودے ;; اپیکل لیژن => ایپیکل زخم
+ EC: کا بچہ اپنا => کے بچے کے ;;  => قاطع ;; ہڈی کا ٹوٹنا کر چکا ہے۔ => ٹوٹ گیا تھا۔ ;; زخم => لیژن
+### medmcqa-3a9f2b69-a6e9-437a-aec2-955872905eec|UR [grammar/h] The solvent paraphrase is equivalent here, but the list requires plural مائعات and the object of حل کرنے needs کو.
+ OE: سالوینٹ => حل کرنے والے مائع ;; سالوینٹ => حل کرنے والا مائع
+ EC: مائع => مائعات ;;  => گٹّا پرچا کو حل کرنے کے لیے ;; موثر گٹّا پرچا حل کرنے والا => مؤثر
+### medmcqa-3b566437-e44a-4c6a-a0e1-973042e5819c|RU [grammar/h] Resha is singular despite the plural reference, and the verbs and possessive construction need to agree with the revised wording.
+ OE: Fibers => Resha ;; cerebellum => chotay dimagh
+ EC: Resha => Reshay ;;  => chotay dimagh ke ;; of chotay dimagh =>  ;; pohanchti => pohanchte ;; nikalti => nikalte
+### medmcqa-3b566437-e44a-4c6a-a0e1-973042e5819c|UR [grammar/h] چھوٹا دماغ correctly denotes the cerebellum, but the retained آف makes the possessive phrase unnatural in Urdu.
+ OE: سیریبلم => چھوٹے دماغ
+ EC:  => چھوٹے دماغ کے ;; آف چھوٹے دماغ => 
+### medmcqa-3f5b3234-71dc-4d1e-a1fe-265407c17c5a|RU [meaning/h] Pidaishi bimari is medically appropriate but singular; the source asks about congenital diseases in the plural.
+ OE: Diabetes mellitus => Ziyabetes ;; congenital diseases => pidaishi bimari
+ EC: bimari => bimariyon
+### medmcqa-3f5b3234-71dc-4d1e-a1fe-265407c17c5a|UR [meaning/h] پیدائشی بیماری is medically appropriate but singular; the source asks about congenital diseases in the plural.
+ OE: Diabetes mellitus => ذیابیطس ;; congenital diseases => پیدائشی بیماری
+ EC: بیماری => بیماریوں
+### medmcqa-3ff2f4ae-4e85-475c-9456-223c81930e98|RU [medical_term/h] Madaniyat ki kami suggests a mineral deficiency rather than the process of mineral loss from enamel; the opening word order is also unnatural.
+ OE: ke demineralization => ki madaniyat ki kami
+ EC: Mutaabiq scientiston ke, => Scientiston ke mutaabiq, ;;  => ki roshni mein ;; ki madaniyat ki kami => se ma'dani ajza ke nikalne ;; kehti hain, sach yeh hai: => kaun si baat sahi hai?
+### medmcqa-3ff2f4ae-4e85-475c-9456-223c81930e98|UR [medical_term/h] معدنیات کی کمی suggests a deficiency rather than the process of mineral loss from enamel, and تحقیق is duplicated.
+ OE: کے ڈی منرلائزیشن => کی معدنیات کی کمی
+ EC: مطابق =>  ;; کے، => کے مطابق، ;; تحقیق => کی روشنی میں ;; کی معدنیات کی کمی => سے معدنی اجزا کے نکلنے ;; کہتی ہے، سچ یہ ہے: => کون سی بات صحیح ہے؟
+### medmcqa-40a0dd3c-a176-4669-964e-5583d3917c4d|UR [spelling/h] The medical phrase is equivalent, but سِواے is misspelled; the standard form is سوائے.
+ OE: Pyrexia of unknown origin => نا معلوم وجہ کے بخار
+ EC: سِواے: => سوائے:
+### medmcqa-44bb378d-cada-475a-88a0-1383d314bae0|RU [medical_term/h] Rasoli suggests a growth rather than a neutral radiographic mass, and daant ki nok can mean the crown tip rather than the root apex. There are also agreement errors.
+ OE: caries => daant ka sarna ;; ke apex => ki nok ;; radiopaque mass => shuaon ko rokne wali rasoli ;; mass => rasoli
+ EC: ke => ki ;; daant ka sarna => sarhan ;;  => ki jar ;; wali rasoli => wala mass ;; hai; yeh rasoli sab se zyada mumkin hai ke: => hai. Yeh mass ghaliban kya hai?
+### medmcqa-44bb378d-cada-475a-88a0-1383d314bae0|UR [medical_term/h] The tooth tip does not unambiguously identify the root apex. The caries phrase is malformed, and سطح requires کی.
+ OE: کیریز => دانت کا سڑنا ;; کے ایپیکس => کی نوک ;; ریڈیواپیک => شعاعوں کو روکنے والا
+ EC: کے => کی ;; دانت کا سڑنا => سڑن ;;  => کی جڑ ;; ہے؛ => ہے۔ ;; سب سے زیادہ ممکن ہے کہ: => غالباً کیا ہے؟
+### medmcqa-4566acfa-b637-4b16-9602-b7b88e4012d2|RU [spelling/h] The replacement correctly means precocious puberty, but Larkhiyon introduces an incorrect aspirated consonant in the word for girls.
+ OE: precocious puberty => qabal az waqt balooghat
+ EC: Larkhiyon => Larkiyon ;; qabal => qabl
+### medmcqa-460ac269-4f1c-4305-b286-b5fd124289f8|UR [medical_term/h] آگے سے پیچھے کی طرف reads as a direction of movement and does not naturally modify dysplasia in the anteroposterior dimension.
+ OE: اینٹیروپوسٹیریر => آگے سے پیچھے کی طرف
+ EC: آگے سے پیچھے => اگلے پچھلے محور میں جبڑے ;; طرف جب => 
+### medmcqa-470d2dcb-0af2-4dae-8598-208eff783a95|UR [grammar/h] مرکزی نیلاہٹ correctly conveys central cyanosis, but the opening noun phrase and relative clause have no main predicate.
+ OE: نیلا پن => نیلاہٹ
+ EC: نیا پیدا شدہ بچہ جس کو => نوزائیدہ بچے میں ;; چھوٹا => مختصر ;; ہے – => کیا ہے؟
+### medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|RU [grammar/h] Khoon behne conveys bleeding, but the construction needs se to mark the varices as the source.
+ OE: bleeding => khoon behne
+ EC:  => se ;;  => ki surat ;; konsa => kaun sa
+### medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|UR [grammar/h] خون بہنے conveys bleeding, but سے is needed to mark the varices as the source.
+ OE: بلیڈنگ => خون بہنے
+ EC:  => سے ;;  => کی صورت
+### medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|RU [medical_term/m] The wording refers generically to a neck vein rather than specifically to the jugular vein.
+ OE: JVP => Gardan ki wareed ke dabao
+ EC: Gardan ki => Wadaji
+### medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|UR [medical_term/m] The wording refers generically to a neck vein rather than specifically to the jugular vein.
+ OE: JVP => گردن کی ورید کے دباؤ
+ EC: گردن کی => وداجی
+### medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|RU [medical_term/h] Halaq denotes the throat, not specifically the larynx, and the feminine haddi does not agree with karta hai.
+ OE: Larynx ka cartilage => Halaq ki kurkuri haddi
+ EC: Halaq ki kurkuri haddi => Hanjare ka ghuzroof ;; taraqqi karta => banta
+### medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|UR [medical_term/h] حلق denotes the throat, not specifically the larynx, and the feminine ہڈی does not agree with کرتا ہے.
+ OE: Larynx کا cartilage => حلق کی کرکری ہڈی
+ EC: حلق کی کرکری ہڈی => حنجرے کا غضروف ;; ترقی کرتا => بنتا
+### medmcqa-4f2920dd-315c-4f5a-9208-80a4c443ceab|RU [grammar/m] The clinical details are preserved, and arterial fixes the evident typo aerial. The Urdu department phrase needs ke after AIIMS.
+ OE: bronchial asthma => dama ;; emergency => hungami shobay ;; wheezing => sain sain ki awaz ;; pulse => nabz ;; aerial => arterial ;; analysis => test
+ EC:  => ke
+### medmcqa-4f844d64-4b97-4a11-997c-ec1bfb5d75e4|RU [grammar/h] The wording describes malocclusion, but larke ke and daanton ka theek tarah se na milne ke liye do not form a grammatical construction.
+ OE: malocclusion => daanton ka theek tarah se na milne ;; si analysis => sa tajziya
+ EC: ke => mein ;; die => division ;;  => ki qisam ka ;; milne ke liye, kaun sa tajziya daanton ke => milna ho, to daant ;;  => ki zaroorat ;;  => kaun sa tajziya
+### medmcqa-4f844d64-4b97-4a11-997c-ec1bfb5d75e4|UR [grammar/h] The wording describes malocclusion, but لڑکے کے and دانتوں کا ٹھیک طرح سے نہ ملنے کے لیے do not form a grammatical construction.
+ OE: مال اکلوژن => دانتوں کا ٹھیک طرح سے نہ ملنے ;; دانتوں کے => دانت
+ EC: کے => میں ;; ڈائی => ڈویژن ;;  => کی قسم کا ;; ملنے کے لیے، کون سی انالیسس => ملنا ہو، تو ;;  => کی ضرورت ;;  => کون سا تجزیہ
+### medmcqa-514ac65d-87cb-47b7-b8b0-ffc36253753f|RU [grammar/h] Tariqa-e-kaar is masculine and requires kaunsa and kiya jata hai; deewar is duplicated.
+ OE: technique => tariqa-e-kaar ;; post pharyngeal => halaq ki pichhli deewar
+ EC: kaunsi => kaunsa ;; deewar =>  ;; ki jati => kiya jata
+### medmcqa-52e11926-2d45-4bbd-aa2d-f1c4cf6e4682|RU [other/m] Sartan accurately translates cancer, but zabaani sartan is not a natural anatomical expression for cancer of the mouth.
+ OE: cancer => sartan
+ EC: Zabaani => Munh ke
+### medmcqa-562c151c-3bd4-4b3d-8bb1-118503304818|RU [grammar/h] The intended comparison is identifiable, but daant is duplicated, pichla does not agree with the plural, and tootne ke liye mohtaj is unidiomatic.
+ OE: Endodontically treated posterior => Root canal shuda daant pichla
+ EC: daant pichla => pichhle ;; asani => aasani ;; tootne ke liye zyada mohtaj hote hain =>  ;; ke: => toot jaate hain?
+### medmcqa-562c151c-3bd4-4b3d-8bb1-118503304818|UR [medical_term/h] ہڈی کا ٹوٹنا refers to a bone fracture rather than a tooth fracture. The edit also duplicates دانت and loses the plural oblique form دانتوں.
+ OE: اینڈوڈونٹکلی ٹریٹڈ پوسٹیریئر => روٹ کنال شدہ دانت پچھلے ;; دانتوں => دانت ;; ٹوٹنے => ہڈی کا ٹوٹنا
+ EC: کنال => کینال ;; دانت =>  ;; دانت => دانتوں ;; ہڈی کا ٹوٹنا کے لیے زیادہ محتاج ہوتے ہیں کیونکہ: => کیوں ٹوٹ جاتے ہیں؟
+### medmcqa-5bfd1b1b-9631-4170-b708-e0504da5086e|RU [medical_term/h] The epigastrium is the upper central abdomen, not the entire upper abdomen, and guarding is abdominal muscle contraction, not generic abdominal hardness. The edit also has oblique-form and agreement errors.
+ OE: emergency => hangami shoba ;; dard-e-epigastrium => dard-e-pet ka oopri hissa ;; epigastrium => pet ka oopri hissa ;; guarding => pet ka sakht hona ;; Chest X-ray => seene ka x-ray
+ EC: shoba => shobe mein pet ke oopri darmiyani hisse ;; dard-e-pet ka oopri hissa => dard ;; upper pet ka => is hisse ke ;; hissa => bhaag ;;  => ke pathon ;; sakht hona mojood thi. seene => hifazati tanau paya gaya. Seene ;; x-ray => X-ray ;; thi. => tha.
+### medmcqa-5bfd1b1b-9631-4170-b708-e0504da5086e|UR [medical_term/h] The edit loses the central location of the epigastrium and describes guarding as nonspecific abdominal hardness. It also duplicates the upper-location wording and has case and agreement errors.
+ OE: کرونک => دائمی ;; ایپی گیسٹریم => پیٹ کا اوپری حصہ ;; ایپی گیسٹریم => پیٹ کا اوپری حصہ ;; گارڈنگ => پیٹ کا سخت ہونا ;; چیسٹ ایکس رے => سینے کا ایکسرے
+ EC:  => پیٹ کے بالائی وسطی حصے میں ;; دردِ پیٹ کا اوپری حصہ => درد ;; اپر پیٹ کا => اس حصے کے ;; حصہ => علاقے ;;  => کے عضلات ;; سخت ہونا موجود تھی۔ => حفاظتی تناؤ پایا گیا۔ ;; ایکسرے => ایکس رے ;; تھی۔ => تھا۔
+### medmcqa-60485d84-b6cd-4796-984a-9432906a4585|RU [medical_term/h] Amraz-e-qalab misspells qalb and denotes heart diseases alone, whereas CVD includes diseases of the blood vessels.
+ OE: diseases-Cancer, Diabetes, Cardiovascular diseases => diseases-sartan, ziyabetus, amraz-e-qalab ;; stroke => falaj
+ EC: diseases-sartan, => diseases—sartan, ;; amraz-e-qalab => dil aur khoon ki naliyon ki bimariyan ;; (NPCDCS) ke => (NPCDCS)—ke
+### medmcqa-60485d84-b6cd-4796-984a-9432906a4585|UR [medical_term/h] The programme covers multiple noncommunicable diseases, not a single بیماری. امراض قلب is narrower than cardiovascular diseases, and the parenthesis replaces the original سی وی ڈی abbreviation.
+ OE: نان کمیونیک ایبل ڈیزیزز-کینسر، => غیر متعدی بیماری-کینسر، ;; کارڈیو ویسکولر بیماریوں (سی وی ڈی) => امراض قلب (دل ;; سٹروک => نالیوں کی بیماریاں) اور فالج
+ EC: نیشنل پروگرام فار =>  ;; بیماری-کینسر، => بیماریوں (کینسر، ;; امراض قلب (دل => دل ;;  => خون کی ;; بیماریاں) => بیماریاں [سی وی ڈی] ;; فالج => فالج) کے قومی پروگرام
+### medmcqa-6345cacc-9150-4410-8add-3153eaed701c|RU [medical_term/h] Zakhm implies a wound or injury, whereas a lesion can be a nontraumatic abnormality of the affected structure.
+ OE: Ptosis => Palak ka jhukna ;; lesion => zakhm
+ EC: kisi zakhm => in mein se kis saakht mein marazi tabdeeli ;; hai: => hai?
+### medmcqa-6345cacc-9150-4410-8add-3153eaed701c|UR [medical_term/h] زخم narrows a lesion to a wound. The reference also asks which structure is affected.
+ OE: پٹوسس => پلک کا جھکنا ;; لیشن => زخم
+ EC: پلک کا جھکنا کسی زخم => کس ساخت میں مرضیاتی تبدیلی ;; ہو سکتا ہے: => پلک جھک سکتی ہے؟
+### medmcqa-639123bc-8fe4-40b6-966d-a564fb9c9dd7|RU [medical_term/h] Seese ke zahar mein refers to the poison rather than the condition of lead poisoning. Maddah also needs the oblique form madde before ke.
+ OE: Lead zeharat => Seese ke zahar
+ EC: ke zahar => se hone wali zehreeli kaifiyat ;; maddah => madde
+### medmcqa-639123bc-8fe4-40b6-966d-a564fb9c9dd7|UR [medical_term/h] سیسے کا زہر denotes the poison, not the condition of poisoning. کا is also incorrect before زہر میں, روکawat is a mixed-script word, and مادہ needs the oblique form مادے.
+ OE: لیڈ زہرات => سیسے کا زہر ;; biosynthetic pathway => حیاتیاتی ترکیب کے راستے
+ EC: کا زہر => سے پیدا ہونے والی زہریلی کیفیت ;;  => کی ;; روکawat ہوتی => سرگرمی دب جاتی ;; مادہ => مادے
+### medmcqa-65819e7c-73c5-4f7e-bed7-9a8d74c207ac|RU [meaning/m] House surgeon specifies a surgical house appointment that the original does not specify. The second sentence also starts with a lowercase jarrah.
+ OE: Surgery => Jarrahi ;;  => jarrah ne house ;; ne intern =>  ;; Surgeon => jarrah
+ EC: house surgeon => intern ;; jarrah => Jarrah
+### medmcqa-65819e7c-73c5-4f7e-bed7-9a8d74c207ac|UR [meaning/m] ہاؤس سرجن specifies a surgical house appointment, whereas the original says only intern.
+ OE: سرجری => جراحی ;;  => جراح نے ہاؤس ;; نے انٹرن =>  ;; سرجن => جراح
+ EC: ہاؤس سرجن => انٹرن
+### medmcqa-66092ccf-9a06-466a-a08f-8964f3091a9c|RU [medical_term/h] ASOM specifically affects the middle ear and is acute, not necessarily severe. The ending jarthuma mumkin hai also does not naturally ask which organism is likely.
+ OE: ASOM => kaan ke shadeed peep dar infection ;; organism => jarthuma
+ EC:  => Darmiyani kaan ki haad, peep daar soozish wale ;; kaan ke shadeed peep dar =>  ;; ke sath infekt karne => ka sabab banne ;; mumkin hai – => ghaliban kaun sa hai?
+### medmcqa-66092ccf-9a06-466a-a08f-8964f3091a9c|UR [grammar/h] جرثومہ is appropriate for an infecting organism, but جرثومہ ممکن ہے does not naturally introduce the likely organism.
+ OE: آرگنزم => جرثومہ
+ EC:  => ASOM والے ;; ASOM کے ساتھ =>  ;; ممکن ہے – => غالباً کون سا ہے؟
+### medmcqa-679512f7-f5af-4b3a-b7a1-851938dec9c5|RU [grammar/h] The replacement conveys cross-infection, but Mareez ki has no valid attachment and the sentence does not clearly express transmission via the sensor.
+ OE: cross-infection => aik se doosray ko infection
+ EC: Mareez ki => Digital radiography/RVG mein sensor ke zariye ;;  => mareez ;;  => mareez ;; sensor ke sath, digital radiography/RVG mein rokne ke liye => phailne se kaise roka jata hai?
+### medmcqa-679512f7-f5af-4b3a-b7a1-851938dec9c5|UR [grammar/h] The replacement conveys cross-infection, but مریض کی has no valid attachment, the stem is fragmentary, and ریڈیءوگرافی is misspelled.
+ OE: کراس => ایک سے دوسرے کو
+ EC:  => ڈیجیٹل ریڈیوگرافی/RVG میں سینسر کے ذریعے ایک ;; کی ایک =>  ;;  => مریض ;; سینسر کے ساتھ، ڈیجیٹل ریڈیءوگرافی/RVG میں روکنے کے لیے۔ => پھیلنے سے کیسے روکا جاتا ہے؟
+### medmcqa-6ab3241e-4c52-470e-8977-aeaf0f54e17a|UR [grammar/h] رکاوٹی یرقان is equivalent to obstructive jaundice. The feminine noun وجہ requires کی, and ممکنہ وجہ is the natural form.
+ OE: رکاؤٹ والی پیلیا => رکاوٹی یرقان
+ EC: ایک مریض جس میں =>  ;; ہو، => والے مریض میں ;; کا ممکن => کی ممکنہ
+### medmcqa-6e531ec3-8023-4ebd-b746-d9f8c48af9cd|RU [medical_term/h] Ghair shuaai means non-radiation-based, whereas non-radiographic specifically excludes radiographic imaging.
+ OE: radiographic => shuaai
+ EC: Ghair shuaai tareeqa baraye taayun-e-lambai-e-kaam: => X-ray ke baghair taayun-e-lambai-e-kaam ka tareeqa:
+### medmcqa-6e531ec3-8023-4ebd-b746-d9f8c48af9cd|UR [grammar/h] The intended non-X-ray meaning is recoverable, but طریقہ is duplicated and غیر ایکسرے کا is not a well-formed modifier.
+ OE: ریڈیائی گرافک => ایکسرے کا طریقہ
+ EC: غیر ایکسرے کا طریقہ طریقہ برائے => ایکس رے کے بغیر ;; کام: => کام کا طریقہ:
+### medmcqa-6eb7d429-53f8-4d51-b861-81ab063b0973|RU [grammar/h] Raal conveys resin, but ke is needed to express that the teeth are made of it.
+ OE: Resin => Raal
+ EC:  => ke
+### medmcqa-6ec2995f-3b3d-495c-8768-98368ad2b08d|RU [grammar/h] The PPE translation is accurate, but the parenthesis repeats the identical phrase.
+ OE: PPE (Personal Protective Equipment) => zaati hifazati samaan (zaati hifazati samaan)
+ EC: (zaati hifazati samaan) => 
+### medmcqa-6ec2995f-3b3d-495c-8768-98368ad2b08d|UR [grammar/h] The PPE translation is accurate, but the parenthesis repeats the identical phrase.
+ OE: PPE (Personal Protective Equipment) => ذاتی حفاظتی سامان (ذاتی حفاظتی سامان)
+ EC: (ذاتی حفاظتی سامان) => 
+### medmcqa-72d687b1-942c-421b-9ba3-e6bc9312161e|RU [medical_term/h] Kate hue hont suggests cut lips rather than a congenital cleft, and the plural phrase does not agree with hota hai.
+ OE: Cleft lip => Kate hue hont
+ EC: Kate hue hont => Hont ka paidaishi shigaf
+### medmcqa-72d687b1-942c-421b-9ba3-e6bc9312161e|UR [medical_term/h] کٹے ہوئے ہونٹ suggests cut lips rather than a congenital cleft, and the plural phrase does not agree with ہوتا ہے.
+ OE: کلیفت لپ => کٹے ہوئے ہونٹ
+ EC: کٹے ہوئے =>  ;;  => کا پیدائشی شگاف
+### medmcqa-756277e4-4420-466e-adee-3aee112a7b69|RU [medical_term/h] Moaayna means examination and does not preserve the distinction between the initial examination and the specific test being asked for. The inherited word murawwat does not express inward deviation.
+ OE: test => moaayna
+ EC: Imtehaan => Moaayne ;; aankhon mein => aankhen ;; murawwat hai, in => muri hui hain. In ;; moaayna => test
+### medmcqa-756277e4-4420-466e-adee-3aee112a7b69|UR [medical_term/h] معائنہ does not preserve the distinction between the initial examination and the specific test being asked for. The inherited form مڑوّت is also nonstandard.
+ OE: ٹیسٹ => معائنہ
+ EC: امتحان => معائنے ;; آنکھوں میں => آنکھیں ;; مڑوّت ہے، => مڑی ہوئی ہیں۔ ;; معائنہ => ٹیسٹ
+### medmcqa-78cde0de-1205-4bcb-a646-992a909fd268|RU [spelling/m] The terms and figures are preserved, but nawazaida is a malformed rendering of nauzaida in this context.
+ OE: neonatal mortality rate => nawazaida bachon ki sharah amwaat ;; Neonatal mautain => nauzaida bachon ki mauton ;; stillbirths => murda paidaish
+ EC: nawazaida => nauzaida ;; nauzaida => Nauzaida
+### medmcqa-79c95aee-a0ff-4f7a-8a3f-2228f0ca66ce|RU [medical_term/h] Khud tehleel hone wali describes self-degradation without specifying biological breakdown. Ke is also needed before amal.
+ OE: bio-degradable membrane => khud tehleel hone wali jhilli
+ EC:  => ke ;; khud => hayati amal se
+### medmcqa-79c95aee-a0ff-4f7a-8a3f-2228f0ca66ce|UR [medical_term/h] خود تحلیل ہونے والی does not specify biological breakdown. The phrase naming the procedure also needs کے before عمل.
+ OE: بایو ڈیگریڈیبل میمبرین => خود تحلیل ہونے والی جھلی
+ EC:  => کے ;; خود => حیاتیاتی طور پر
+### medmcqa-822d5c68-39fe-40e8-97ef-f50d7af91ebb|RU [grammar/h] The replacements are acceptable in context, but the inherited phrasing bina kisi jild ke daagh ke misplaces kisi and makes the skin finding read unnaturally.
+ OE: encephalitis => waram-e-dimagh ;; organism => jarthuma
+ EC: naya paida shuda bacha bina kisi => nauzaida bache ko waram-e-dimagh ho jata hai, lekin us ki ;; ke daagh ke waram-e-dimagh develop karta => par koi zakhm ya nishan nahin ;; Sab => Is ka sab ;; banne wala => kaunsa ;; hai – => hai?
+### medmcqa-822d5c68-39fe-40e8-97ef-f50d7af91ebb|UR [grammar/h] The replacements are acceptable in context, but the inherited wording بغیر کسی جلد کے داغ کے misplaces کسی and makes the skin finding read unnaturally.
+ OE: نیا پیدا شدہ => نوزائیدہ ;; اینسفالائٹس => ورم دماغ ;; آرگنزم => جرثومہ
+ EC: بچہ بغیر کسی => بچے کو ورمِ دماغ ہو جاتا ہے، لیکن اس کی ;; کے داغ کے ورم دماغ ڈیویلپ کرتا => پر کوئی زخم یا نشان نہیں ;;  => اس کا ;; بننے والا => کون سا ;; ہے – => ہے؟
+### medmcqa-96b90e71-5964-4438-8852-9bf9af38ad44|RU [medical_term/h] The descriptions do not uniquely identify the lateral incisor and canine. The BCLP expansion is duplicated, and the cleft phrase is awkward before ke sath.
+ OE: BCLP (bilateral cleft lip => donon taraf ka kata hua hont ;; palate) => taloo (donon taraf ka kata hua hont aur taloo) ;; maxillary transverse width => upri jabray ki chodai ;; lateral incisor => baghal ka samne wala daant ;; canine => nukeela daant
+ EC: donon taraf ka kata hua hont => BCLP (hont ;; (donon => ka dono ;; ka => se ;; hua hont aur taloo) => hona) ;; chodai => arzi chorai ;; baghal ka samne wala daant => lateral incisor ;; nukeela daant => canine
+### medmcqa-96b90e71-5964-4438-8852-9bf9af38ad44|UR [medical_term/h] The tooth descriptions do not identify the lateral incisor or canine precisely, and پھنسا ہوا alone does not specify dental impaction. The cleft phrase is also malformed before کے ساتھ.
+ OE: BCLP (bilateral cleft lip => دونوں طرف کا کٹا ہوا ہونٹ ;; palate) => تالو ;; میکسیلری ٹرانسورس => اوپری جبڑے کی ;; لیٹرل انسیزر => بغل کا سامنے والا دانت ;; کینائن امپیکٹڈ => نوکیلا دانت پھنسا ہوا
+ EC:  => BCLP (ہونٹ اور تالو کا ;; کا => سے ;; ہوا ہونٹ اور تالو => ہونا) ;;  => عرضی ;; بغل کا سامنے والا دانت => لیٹرل انسیزر ;; نوکیلا دانت پھنسا ہوا => دندانِ ناب امپیکٹڈ
+### medmcqa-9bb726e8-7d22-4666-979d-64ee3a2fcb40|RU [grammar/m] Qeemton ka ausat correctly means the mean of the values, but Statistics jo ... ki jati hai is not a natural construction for asking which statistical method is used.
+ OE: mean of values => qeemton ka ausat
+ EC: Statistics jo qeemton => Qeemton ;; ki jati hai wo hai: => kaunsa shumariyati tareeqa istemal kiya jata hai?
+### medmcqa-9c7e163e-d22f-43d9-8c77-fb036bc0b064|RU [medical_term/h] Dil ka daura preserves myocardial infarction, but charbi ka muaina is a generic examination of fat, not a blood lipid panel.
+ OE: myocardial infarction => dil ka daura ;; lipid profile => charbi ka muaina
+ EC: uska charbi ka muaina kiya gaya hai jisme => us ke khoon mein chiknaiyon ki satah jaanchi gayi. Nataij ye thay: ;; mg/dL hai. => mg/dL.
+### medmcqa-9c7e163e-d22f-43d9-8c77-fb036bc0b064|UR [medical_term/h] دل کا دورہ is appropriate, but چرپی کا معائنہ does not denote a blood lipid panel, and چرپی misspells چربی.
+ OE: مایوکارڈیل انفارکشن => دل کا دورہ ;; لپڈ پروفائل => چرپی کا معائنہ
+ EC: کا چرپی کا معائنہ کیا گیا ہے جس => کے خون ;;  => چکنائیوں کی سطح جانچی گئی۔ نتائج یہ تھے: ;; mg/dL ہے۔ => mg/dL۔
+### medmcqa-9f529003-8d44-442b-8dfc-f839e7f96a72|RU [medical_term/h] Massive must describe the amount of blood, not the cough. Shoba also needs the oblique form shobay before mein.
+ OE: casualty => hangami shoba ;; hemoptysis => khansi mein khoon aane ;; chest X-ray => seene ka x-ray ;; hemoptysis => khansi mein khoon aane
+ EC: shoba => shobay ;;  => aaya. Usay is se pehle khansi ke sath bohat zyada khoon ;; jis ke paas massive khansi mein khoon aane ki tareekh thi. => tha. ;;  => diye gaye aamaal
+### medmcqa-9f529003-8d44-442b-8dfc-f839e7f96a72|UR [medical_term/h] Massive refers to the amount of blood, not to the cough. Basic tests are not necessarily routine tests, and شعبہ needs the oblique form شعبے before میں.
+ OE: کیسوالیٹی => ہنگامی شعبہ ;; hemoptysis => کھانسی میں خون آنے ;; routine investigations => بنیادی ٹیسٹ ;; chest X-ray => سینے کا ایکسرے ;; hemoptysis => کھانسی میں خون آنے
+ EC: سال کا => سالہ ;; ہنگامی شعبہ میں آیا جس => کھانسی ;; پاس massive کھانسی میں => ساتھ بہت زیادہ ;; تاریخ تھی۔ => شکایت لے کر ہنگامی شعبے میں آیا۔ ;; بنیادی => معمول کے ;; نیچے => درج ذیل ;; کونسا => کون سا ;; میں => کے ساتھ
+### medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|RU [medical_term/h] Halq ke jakrao means throat tightness, not specifically a spasm of the larynx.
+ OE: laryngospasm => halq ke jakrao
+ EC: halq => hanjare ;; jakrao => tashannuj ;; hai wo hai => hai, woh hai:
+### medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|UR [medical_term/h] حلق کے جکڑاؤ means throat tightness, not specifically a spasm of the larynx.
+ OE: لارنگوسپاسم => حلق کے جکڑاؤ
+ EC: حلق => حنجرے ;; جکڑاؤ => تشنج ;; ہے => ہے، ;; ہے؟ => ہے:
+### medmcqa-a1111432-f1c4-4e04-b61b-449b435e99ad|RU [grammar/h] Alamat is singular here; a syndrome is a cluster of features. The interrogative kaun sa also belongs next to majmua.
+ OE: syndrome => alamat ka majmua ;; pinna => bairooni hisse
+ EC: Kaun => Alamaton ka kaun ;; alamat ka =>  ;; hai jo => zyada masaledar khana khane ke baad ;; paaya jata hai jab zyada masaledar khana khaya jata => mushtamil hota
+### medmcqa-a1111432-f1c4-4e04-b61b-449b435e99ad|UR [grammar/h] The replacements preserve the clinical meaning, but کون سا is misplaced; it modifies مجموعہ, not علامات.
+ OE: سنڈروم => علامات کا مجموعہ ;; چیک => رخسار ;; پِنّا => بیرونی حصے
+ EC:  => علامات کا ;; علامات کا =>  ;; ہے جو => زیادہ مسالیدار کھانا کھانے کے بعد ;; پایا جاتا ہے جب زیادہ مسالیدار کھانا کھایا جاتا => مشتمل ہوتا
+### medmcqa-a861b551-1fc4-4b04-a719-def8b4d7810e|RU [medical_term/h] Front teeth can include canines. The original specifies plural incisors, which also requires the oblique plural daanton before ko.
+ OE: incisors => samne ke daant
+ EC: neeche => nichle jabre ;; samne ke daant => kaatne wale daanton ;; hai => hai:
+### medmcqa-a861b551-1fc4-4b04-a719-def8b4d7810e|UR [medical_term/h] سامنے کے دانت can include canines. The original specifies plural incisors, which also requires the oblique plural دانتوں before کو.
+ OE: incisors => سامنے کے دانت ;; arch => دانتوں کی محراب
+ EC: نیچے => نچلے جبڑے ;; سامنے کے دانت => کاٹنے والے دانتوں ;; ہے۔ => ہے:
+### medmcqa-ac920278-1568-4a55-a4f2-114832edb868|RU [medical_term/h] Local anesthesia is broader than infiltration and includes other techniques, such as nerve blocks.
+ OE: maxillary => upri jabde ka ;; infiltration => local anesthesia ;; anaesthetize => sun
+ EC: Sab => Upri jabde ka kaun sa daant infiltration ke zariye sunn karna sab ;; upri jabde ka daant jo local anesthesia se sun karna =>  ;; hai wo hai : => hai?
+### medmcqa-ac920278-1568-4a55-a4f2-114832edb868|UR [medical_term/h] سرایت alone does not identify the infiltration anesthesia technique, and دات should be spelled دانت.
+ OE: میکسیلری => اوپری جبڑے کا ;; انفلتریشن => سرایت ;; اینستھیسائز => سن
+ EC:  => اوپری جبڑے کا کون سا دانت مقامی بے حسی کی دوا اس کے گرد موجود بافتوں میں دے کر سن کرنا ;; اوپری جبڑے کا دات جو سرایت سے سن کرنا =>  ;; ہے وہ ہے: => ہے؟
+### medmcqa-b3554a03-5d0e-42ef-8033-6b3062193ae1|RU [medical_term/h] Halaq does not specifically mean larynx. The diagnostic phrase also needs ki before tashkhees, and kai does not naturally modify papillomatosis.
+ OE: emergency => hangami shobay ;; larynx => halaq
+ EC: mild => halki ;; usay halaq ke kai => us mein hanjare ki multiple ;; tashkhis => ki tashkhees ;; hai - => hai?
+### medmcqa-b3554a03-5d0e-42ef-8033-6b3062193ae1|UR [medical_term/h] حلق means the throat, not specifically the larynx (حنجرہ). The diagnosis clause also lacks کی before تشخیص.
+ OE: ایمرجنسی => ہنگامی شعبے ;; لارینکس => حلق
+ EC: اسے حلق => اس ;; کئی => حنجرے میں متعدد زوائد والی ;;  => کی
+### medmcqa-b3c00c97-b6ca-4475-95e2-42343c8959cc|RU [grammar/h] Tateem is equivalent to immunization, but the sentence makes immunization the thing included without saying what it is included in.
+ OE: Immunization => Tateem
+ EC: Tateem jo tabahi => Tabahi ;; sakti hai => sakne wali tateem mein kya ;; hai => hai?
+### medmcqa-b3c00c97-b6ca-4475-95e2-42343c8959cc|UR [grammar/h] تطعیم is equivalent to immunization, but the sentence makes immunization the thing included without saying what it is included in.
+ OE: امونائزیشن => تطعیم
+ EC: تطعیم جو =>  ;; سکتی ہے => سکنے والی تطعیم میں کیا ;; ہے۔ => ہے؟
+### medmcqa-b4bc58aa-2cda-4903-9111-bb1517f8513b|RU [grammar/h] Calcium deposition conveys calcification here, but ki should be mein, and the verb must agree with the masculine jamna.
+ OE: calcification => calcium ka jamna
+ EC: ki => mein ;; dekhi jati => dekha jata
+### medmcqa-b4bc58aa-2cda-4903-9111-bb1517f8513b|UR [grammar/h] Calcium deposition conveys calcification here, but کی should be میں, and the verb must agree with the masculine جمنا.
+ OE: کیلسیفیکیشن => کیلشیم کا جمنا
+ EC: کی => میں ;; دیکھی جاتی => دیکھا جاتا
+### medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|RU [medical_term/h] Haddi ka infection is too broad for the named condition, and Garre ki now reads as modifying haddi rather than naming the disease.
+ OE: osteomyelitis => haddi ke infection
+ EC: haddi => osteomyelitis ;; infection ke => bare mein
+### medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|UR [medical_term/h] ہڈی کا انفیکشن is too broad for the named condition, and گرے کی now reads as modifying ہڈی rather than naming the disease.
+ OE: اوسٹیومیلیٹس => ہڈی کے انفیکشن
+ EC: ہڈی => اوسٹیومیلیٹس ;; انفیکشن کے => بارے میں
+### medmcqa-baba5fba-6965-463e-af76-ad1192248260|UR [grammar/h] The intended fracture is recognizable, but آرک ہڈی کے ٹوٹنے incorrectly strings together the anatomical name and ہڈی.
+ OE: فریکچر => ہڈی کے ٹوٹنے
+ EC: ڈپریسڈ =>  ;; ہڈی =>  ;; ٹوٹنے => ٹوٹ کر اندر کی طرف دب جانے کی صورت ;;  => کس ساخت کے امپنجمنٹ کی وجہ سے ;; پیدا =>  ;; ہے جو کہ امپنجمنٹ کی وجہ سے ہوتی ہے: => ہے؟
+### medmcqa-bba8abed-d437-429f-bb4d-fd224fc9ead8|RU [medical_term/h] Door wali does not specify the dental direction away from the midline, and deewar is duplicated.
+ OE: distal => door wali deewar
+ EC: Mesial aur door wali deewar deewar class => Class ;;  => ki mesial aur distal deewarein kis cheez ;; hai: => hain?
+### medmcqa-bba8abed-d437-429f-bb4d-fd224fc9ead8|UR [medical_term/h] دور والی loses the dental reference to the midline, and خلا denotes a generic space rather than a Class V dental cavity.
+ OE: ڈسٹل => دور والی ;; کیفٹی => خلا
+ EC:  => کلاس V کیفٹی کی ;; دور والی دیوار کلاس V خلا => ڈسٹل دیواریں کس چیز ;; ڈیپنڈ کرتی ہے۔ => منحصر ہوتی ہیں؟
+### medmcqa-bc041127-1659-41db-909f-71bc5514bc5c|RU [grammar/h] Dil ka dareecha can denote a heart valve. The symptom list is not grammatically coordinated, and masla needs the oblique form before ke sath.
+ OE: valve => dareechay
+ EC: mardana bacha coarse => larka in alamat ke sath pesh hua: ;; sath, => mote naqsh, ;; wala hissa => wale hisse ka ;;  => aur ;; masla ke sath pesh hua. => masla.
+### medmcqa-bc041127-1659-41db-909f-71bc5514bc5c|UR [meaning/h] دریچہ can denote a heart valve, but the edit changes the original Urdu plural to singular. The mixed-script کوARSE and the symptom-list construction also need correction.
+ OE: والوز => دریچے
+ EC: مردانہ بچہ کوARSE => لڑکا ان علامات کے ساتھ پیش ہوا: ;; ساتھ، => موٹے نقوش، ;; سامنے والا حصہ => اگلے حصے کا ;; دریچے => دریچوں ;;  => اور ;; مسئلہ کے ساتھ پیش ہوا۔ => مسئلہ۔ ;; ممکن => زیادہ ممکنہ
+### medmcqa-bd5b9ca9-7065-4c91-8a54-26c8d3a34501|RU [grammar/h] The low-blood-sugar wording is accurate, but the noun phrase needs 'ka' before 'pata chala'.
+ OE: high => zyada ;; diet => wali ghiza ;; hypoglycemia => khoon mein shakar ki kami
+ EC:  => ka ;; Hypoglycemia kin enzymes => Khoon mein shakar ki kami kis enzyme ;; hota => hoti
+### medmcqa-bd5b9ca9-7065-4c91-8a54-26c8d3a34501|UR [grammar/h] ہائی لحمیات غذا is malformed, کا is missing before پتا چلا, and the feminine کمی requires ہوتی ہے. روکawat also mixes scripts within a word.
+ OE: پروٹین ڈائیٹ => لحمیات غذا ;; ہائپوگلیکیمیا => خون میں شکر کی کمی ;; ہائپوگلیکیمیا => خون میں شکر کی کمی
+ EC: ہائی =>  ;;  => سے بھرپور ;; پتہ => کا پتا ;; کن انزائمز => کس انزائم ;; روکawat => سرگرمی میں رکاوٹ ;; ہوتا => ہوتی
+### medmcqa-bed477a6-5416-4f65-9859-e454fa02adbc|RU [grammar/h] 'Waba' correctly translates 'epidemic', but the inherited construction makes the epidemic the cause rather than the outcome and uses the wrong agreement.
+ OE: epidemic => waba
+ EC: waba sirf in => darj zail ;; ke => waba ka ;; sakta hai siwaye => sakte hain, siwaye:
+### medmcqa-bed477a6-5416-4f65-9859-e454fa02adbc|UR [grammar/h] وبا is equivalent to 'epidemic', but the inherited clause reverses the intended causal relationship and has incorrect verb agreement.
+ OE: ایپidemic => وباء
+ EC: پوسٹ-ڈیزاسٹر => پوسٹ ڈیزاسٹر ;; وباء صرف ان => درج ذیل ;; کے => وبا کا ;; سکتا ہے سوائے => سکتے ہیں، سوائے:
+### medmcqa-bf8d5b76-bda5-4221-95ef-d536c00c24ee|RU [grammar/m] The clinical meaning is unchanged, but 'dast matab' is a malformed noun compound, and 'jarthuma' does not reflect the usual Urdu pronunciation of جرثومہ.
+ OE: 'diarrhoea clinic' => 'dast matab' ;; dehydration => pani ki kami ;; Diarrhea => dast ;; organism => jarthuma
+ EC:  => ke ;;  => ke ;; dast => Dast ;; jarthuma => jarsooma
+### medmcqa-c0991329-cb18-490a-b032-579c7331ffad|RU [grammar/h] 'Nichlay jabray' correctly renders 'mandible', but the inherited ending 'ilaj hai by' is not grammatical Roman Urdu.
+ OE: Mandible => Nichlay jabray
+ EC: langerhans => Langerhans ;; hai by => kis tareeqay se kiya jata hai?
+### medmcqa-c0991329-cb18-490a-b032-579c7331ffad|UR [grammar/h] نچلے جبڑے correctly renders 'mandible', but the inherited ending علاج ہے بائی is not grammatical Urdu.
+ OE: منڈیبل => نچلے جبڑے
+ EC: ہے بائی => کس طریقے سے کیا جاتا ہے؟
+### medmcqa-c196913e-1147-43ad-a9f5-69199b85b03e|RU [spelling/h] 'Uprit' is a misspelling of 'oopri'. The inherited relative clause also makes the radiograph sound like the thing being viewed rather than the means of viewing the sinus.
+ OE: Maxillary => Uprit jabray ke
+ EC: Uprit => Oopri ;; ka => ko dekhne ke liye ;; jo nazar ata hai wo hai: => kaunsa hai?
+### medmcqa-c196913e-1147-43ad-a9f5-69199b85b03e|UR [grammar/h] The maxillary sinus is correctly named, but the inherited clause جو نظر آتا ہے attaches to the radiograph and fails to express that the radiograph is used to view the sinus.
+ OE: Maxillary sinus => اوپری جبڑے کے سائنَس
+ EC: کا => کو دیکھنے کے لیے ;; radiograph جو نظر آتا ہے وہ ہے: => ریڈیوگراف کون سا ہے؟
+### medmcqa-c6f6754f-21ac-49d0-b8cd-8bf25049d813|RU [medical_term/h] 'Khoon mila paani' loses the serous component, and 'surkh khaliyat' does not explicitly identify red blood cells. The aspiration phrase is duplicated, and 'jism ke raan' has incorrect agreement.
+ OE: X-ray => shuaai tasweer ;; aspirate => suction ke zariye nikala gaya mawaad ;; serosanguinous fluid => khoon mila paani ;; RBCs => surkh khaliyat
+ EC: Buzurg => Ek buzurg ;; jism ke =>  ;;  => hoti ;; shuaai => Shuaai ;; hain bina => hain, lekin ;; ke. => nazar nahin aata. ;; liya gaya suction => kheench kar nikalay gaye mawaad mein yaksaan serosanguinous ratoobat aur khoon ;; zariye nikala gaya mawaad homogenous khoon mila paani ke saath =>  ;; dikhata hai. Konsi tahqiqat => nazar aate hain. Kaunsi jaanch
+### medmcqa-c6f6754f-21ac-49d0-b8cd-8bf25049d813|UR [medical_term/h] سیکشن does not mean aspiration, خون ملا پانی is not serosanguinous fluid, and سرخ خلیات omits the blood-cell qualifier. The sample phrase is also duplicated.
+ OE: X-ray => شعاعی تصویر ;; aspirate => سیکشن کے ذریعے نکالا گیا مواد ;; serosanguinous fluid => خون ملا پانی ;; RBCs => سرخ خلیات
+ EC:  => ایک ;; جسم کے =>  ;;  => ہوتی ;; ہیں بغیر => ہیں، لیکن ;; کے۔ => نظر نہیں آتا۔ ;; لیا گیا سیکشن => کھینچ کر نکالے گئے مواد میں یکساں سیروسینگوئنس رطوبت اور خون ;; ذریعے نکالا گیا مواد homogenous خون ملا پانی کے ساتھ =>  ;; دکھاتا ہے۔ کونسی تحقیق => نظر آتے ہیں۔ کون سی جانچ
+### medmcqa-cda9b8dd-1c5b-4b7d-b08c-8e959ab72415|RU [grammar/h] 'Khorak' correctly means dose, but it is feminine and takes 'hoti hai'; the plural 'halat' also needs feminine agreement and the oblique form before 'mein'.
+ OE: dose => khorak
+ EC: Non-pulsatile khorak of =>  ;;  => ki non-pulsatile khorak neeche di gayi ;; neeche diye gaye halat => halaton ;; hota => hoti
+### medmcqa-d061fd99-52bd-470b-a2c6-09b66b66cc8b|RU [grammar/h] The replacement correctly describes interdental bone, but singular 'haddi' takes 'jati hai', and the plural after 'bina' should be oblique.
+ OE: interdental haddiyan => danton ke darmiyan ki haddi
+ EC: hain, => hai, ;; haddiyan => haddiyon
+### medmcqa-d061fd99-52bd-470b-a2c6-09b66b66cc8b|UR [grammar/h] The replacement correctly denotes interdental bone, but singular 'ہڈی' requires 'ہو جاتی ہے', not 'ہو جاتی ہیں'.
+ OE: انٹردینٹل ہڈیاں => دانتوں کے درمیان کی ہڈی
+ EC: لنگولر => لنگوئل ;; ہیں، => ہے،
+### medmcqa-d1bdce43-2f6d-47ee-9957-2bff4b27d2ce|RU [medical_term/h] 'Mani' means semen, not sperm cells; the question is about sperm formation.
+ OE: Sperm => Mani
+ EC: Mani => Sperm
+### medmcqa-d1bdce43-2f6d-47ee-9957-2bff4b27d2ce|UR [medical_term/h] 'منی' means semen, not sperm cells; the question is about sperm formation.
+ OE: اسپرم => منی
+ EC: منی => اسپرم
+### medmcqa-d3298813-ec9f-4fb0-8f6d-be5d39543480|RU [medical_term/h] 'Khala' denotes a generic void, not a cavity prepared in a tooth.
+ OE: mandibular pehle molar => nichlay jabray ki pehli daarh ;; cavity => khala
+ EC: khala => cavity
+### medmcqa-d3298813-ec9f-4fb0-8f6d-be5d39543480|UR [medical_term/h] 'خلا' denotes a generic void and does not convey the dental sense of cavity preparation.
+ OE: مینڈیبلر پہلے مولر => نچلے جبڑے کی پہلی داڑھ ;; کیویٹی => خلا
+ EC: خلا => کیویٹی
+### medmcqa-d4a07671-8036-4d23-9aed-b13b7e8b99b5|RU [medical_term/h] 'Baghli daant' does not identify a lateral incisor, and 'muqami behissi di gayi' describes giving numbness rather than administering an anesthetic. The tooth and decay clause is also malformed.
+ OE: maxillary lateral incisor => uproti jabray ke baghli daant ;; LA diya gaya, => muqami behissi di gayi,
+ EC:  => ke larke ke oopar ke jabray ;; larka jiske daant ke daahine uproti jabray ke baghli daant mein => daayen taraf wala lateral incisor ;; sadh => sarh ;; hai, muqami => hai. Muqami ;; di gayi, daahine => ki dawa dene ke baad woh daayen ;; ka ehsas, daahine => aur daayen ;; hai, is => hai. Is ;; bayan. => bayan kya hai?
+### medmcqa-d4a07671-8036-4d23-9aed-b13b7e8b99b5|UR [medical_term/h] 'بغلی دانت' does not specify a lateral incisor, and 'مقامی بے حسی دی گئی' does not idiomatically express anesthetic administration. The decay clause also lacks a grammatical subject.
+ OE: میکسلیری لیٹرل انسیزر => اوپر والے جبڑے کے بغلی دانت ;; لوکل انیس تھیزیا دیا گیا، => مقامی بے حسی دی گئی،
+ EC:  => کے لڑکے کے اوپری جبڑے ;; لڑکا جس کے دانت کے =>  ;; اوپر والے جبڑے کے بغلی دانت میں => طرف والا لیٹرل انسیزر ;; سڑھ => سڑ ;; ہے، => ہے۔ ;; دی گئی، => کی دوا دینے کے بعد وہ ;; کا احساس، => اور ;; ہے، => ہے۔ ;; کو سمجھانے => کی وضاحت ;; بیان۔ => بیان کون سا ہے؟
+### medmcqa-da529e73-61fe-4b52-81b1-8686b6a62ffd|RU [grammar/h] The cataract replacement is medically correct, but 'motia' should be oblique before 'ke', and the construction with 'tareekh' is not idiomatic for a history of surgery.
+ OE: cataract surgery ka => motia ke operation ki
+ EC: jo =>  ;; jiska => uska ;; motia => motiye ka operation hua tha. Woh achanak baghair dard ;; operation => nazar mein kami ;; tareekh hai, mareez achanak be dard nazar ki kami => shikayat ;; hua, mumkin => hua. Mumkin
+### medmcqa-da529e73-61fe-4b52-81b1-8686b6a62ffd|UR [grammar/h] موتیا کا آپریشن correctly means cataract surgery, but the relative clause is awkward, جسکا needs a space, and ممکنہ تشخیص is the natural form.
+ OE: کٹارکٹ سرجری کا => موتیا کے آپریشن کی
+ EC: جو =>  ;; جسکا =>  ;;  => اس کا ;; کے => کا ;; کی تاریخ ہے، مریض => ہوا تھا۔ وہ ;;  => بصارت میں ;; نظر => کمی ;; کمی => شکایت ;; پیش ہوا، ممکن => آیا۔ ممکنہ
+### medmcqa-da90c329-6f04-4f98-a593-097e7688c042|UR [grammar/h] Singular تناسب does not agree with ہیں. The wording for the three facial thirds is also malformed, and چھہرے is misspelled.
+ OE: فیشل پروپورشنز => چہرے کا تناسب
+ EC: چھہرے => چہرے ;; اپر، مڈل => اوپری، درمیانی ;; لوئر تیسرے کے درمیان چہرے => نچلے تہائی حصوں ;; ہیں: => کیا ہے؟
+### medmcqa-dc020962-d8a1-4790-b268-c6dadb000137|UR [grammar/h] نوزائیدہ correctly means newborn, but the stem has a malformed relative clause and awkward time phrasing. The English reference specifies a term neonate; that detail was already absent from the original Urdu.
+ OE: نیا پیدا شدہ => نوزائیدہ
+ EC: بچہ جسکا => بچے میں پیدائش کے 20ویں دن ;; 18 mg/dl ہے 20ویں دن پر۔ سب => (18 mg/dl) ہے۔ درج ذیل میں سے کون سی اس کی ;; وجوہات ہیں سوائے – => وجہ نہیں ہے؟
+### medmcqa-dccadcab-84e0-4aec-b33a-7509f61f07fe|RU [medical_term/h] Badshakli suggests unattractive appearance rather than a structural deformity. Apni also disagrees with masculine haath.
+ OE: deformity => badshakli ;; x-ray => shuaai tasweer
+ EC: apni haath ko => apne ;; gir gaya => haath ke bal gira ;;  => ke haath ki saakht ;; badshakli => bigaar ;;  => li gayi
+### medmcqa-dccadcab-84e0-4aec-b33a-7509f61f07fe|UR [medical_term/h] بدشکلی suggests unattractive appearance rather than a structural deformity. اپنی also disagrees with masculine ہاتھ.
+ OE: ڈیفارمیٹی => بدشکلی ;; ایکس رے => شعاعی تصویر
+ EC: سال کا => سالہ ;; اپنی ہاتھ کو => اپنے ;; گر گیا => ہاتھ کے بل گرا ;;  => کے ہاتھ کی ساخت ;; بدشکلی => بگاڑ ;;  => لی گئی
+### medmcqa-dea9021b-e874-4096-9195-ac758f2de19d|RU [grammar/h] The tube placement correctly describes intubation here, but the relative clause needs jis ki to link the airway to the patient.
+ OE: intensive care unit => intehai nigahdasht ke shobay ;; intubated => saans ki naali mein tube lagi hui ;; endotracheal => saans ki naali ki
+ EC: Ek mareez jo medical => Medical ;;  => ek mareez, jis ki ;; saans ki naali ki => woh ;; Agla => Is ke baad
+### medmcqa-dea9021b-e874-4096-9195-ac758f2de19d|UR [grammar/h] The tube placement correctly describes intubation here, but the relative clause needs جس کی to link the airway to the patient.
+ OE: انٹیوبیٹڈ => سانس کی نالی میں ٹیوب لگی ہوئی ;; اینڈوٹریکئیل => سانس کی نالی کی
+ EC: ایک مریض جو =>  ;;  => ایک مریض، جس کی ;; سانس کی نالی کی => وہ ;; اگلا => اس کے بعد
+### medmcqa-dfe219a6-198c-476c-9d38-195856bc9b00|UR [grammar/h] بے جان conveys nonvital in this dental context, but چوٹ لگا ہوا دانت is malformed; the tooth is what received the injury.
+ OE: ٹراماٹائزڈ => چوٹ لگا ہوا ;; نان وائیٹل => بے جان
+ EC:  => دانت جسے ;; لگا ہوا دانت => لگی ہو اور ;; اس طرح کلاسفائی کیا => کس زمرے میں رکھا ;; ہے۔ => ہے؟
+### medmcqa-e0ea5246-43ba-48c4-a316-7e93709f39ae|RU [grammar/h] Poore chehre ka trauma preserves the panfacial scope, but trauma lagi has an agreement error, bara umar is malformed, and the final se is stranded.
+ OE: panfacial chot => poore chehre ka trauma
+ EC: bara umar ka => baaligh ;; ka trauma => par chot ;;  => us ka ;;  => kahan se ;; chahiye se => chahiye?
+### medmcqa-e0ea5246-43ba-48c4-a316-7e93709f39ae|UR [grammar/h] پورے چہرے کا ٹروما preserves the panfacial scope, but ٹروما لگی has an agreement error and بڑا عمر is malformed. The correction makes the intended starting-point question explicit.
+ OE: پین فیشل چوٹ => پورے چہرے کا ٹروما
+ EC: بڑا عمر کا => بالغ ;; کا ٹروما => پر چوٹ ;;  => اس کا ;;  => کہاں سے ;; چاہیے۔ => چاہیے؟
+### medmcqa-e5b8bc30-3a2c-4d33-8b63-f01d20590f5e|RU [grammar/h] Koorh is equivalent to leprosy, but the inherited tak ke construction is malformed, and saalanaa should clearly modify the detection rate.
+ OE: leprosy => koorh
+ EC: March, => March ;; ke =>  ;; saalanaa =>  ;; karne => hone ;; raftar hai: => saalanaa sharah kya thi?
+### medmcqa-e5b8bc30-3a2c-4d33-8b63-f01d20590f5e|UR [grammar/h] کوڑھ is equivalent to leprosy, but the inherited تک کے construction is malformed, and سالانہ should clearly modify the detection rate.
+ OE: لےپرسی => کوڑھ
+ EC: مارچ، => مارچ ;; کے =>  ;; سالانہ =>  ;; کرنے => ہونے ;; رفتار ہے: => سالانہ شرح کیا تھی؟
+### medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|RU [medical_term/h] 'Daanton ke mawaad' suggests the material of teeth rather than materials used in dentistry. 'Mapha' should be 'mapa'.
+ OE: Dental materials => Daanton ke mawaad ;; setting time => jamne ka waqt
+ EC: Daanton ke => Dandani ;; mapha => mapa
+### medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|UR [medical_term/h] The replacement suggests the material of teeth rather than materials used in dentistry, and the Urdu verb is still written in Roman script.
+ OE: ڈینٹل میٹیریل => دانتوں کے مواد ;; سیٹنگ ٹائم => جمنے کا وقت
+ EC: دانتوں کے => دندانی ;; mapa => ماپا
+### medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|RU [medical_term/h] 'Thoodi kay patthay' does not specifically name the mentalis, and the verb must agree with masculine 'sankochan'.
+ OE: mentalis muscle ki => thoodi kay patthay ka
+ EC: kay => ke mentalis ;; dekhi jati: => dekha jata:
+### medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|UR [medical_term/h] The generic chin-muscle wording does not specifically name the mentalis, and the verb must agree with masculine سنکوشن.
+ OE: مینٹالیس مسلز کی => ٹھوڑی کے پٹھے کا
+ EC:  => مینٹالیس ;; دیکھی جاتی۔ => دیکھا جاتا۔
+### medmcqa-ec80b06d-855f-41f7-82cf-8aa8d8ec9571|RU [grammar/h] 'Hissi reshey' correctly means sensory fibres, but it takes masculine plural verb agreement.
+ OE: sensory fibres => hissi reshey
+ EC:  => ke ;; juri hoti => juray hotay
+### medmcqa-ec80b06d-855f-41f7-82cf-8aa8d8ec9571|UR [grammar/h] حسی ریشے correctly means sensory fibres, but it takes masculine plural verb agreement.
+ OE: سینسری فائبرز => حسی ریشے
+ EC:  => کے ;; جڑی ہوتی => جڑے ہوتے
+### medmcqa-ee615bdf-30fc-4478-9571-f6694c0a5e21|RU [medical_term/h] 'Gudood' means glands generally, not tonsils specifically.
+ OE: tonsils => gudood
+ EC: gudood => lozay
+### medmcqa-f4affb3a-0fce-423d-aaac-027d30259334|RU [grammar/h] Eesal is equivalent to conduction here, but the masculine oblique noun takes ke, not ki.
+ OE: conduction => eesal
+ EC: ki => ke
+### medmcqa-f4affb3a-0fce-423d-aaac-027d30259334|UR [grammar/h] ایصال is equivalent to conduction here, but the masculine oblique noun takes کے, not کی.
+ OE: conduction => ایصال
+ EC: کی => کے
+### medmcqa-f6bb3faa-6ccb-4838-a2d9-1ae2f2d63e7d|RU [grammar/h] The intended meaning is still oral candidiasis, but muh ka does not agree with candidiasis and is awkwardly placed after qisam ki.
+ OE: zabani => muh ka
+ EC: Kaun => Munh ki candidiasis ki kaun ;; ki muh ka candidiasis => 
+### medmcqa-f6bb3faa-6ccb-4838-a2d9-1ae2f2d63e7d|UR [grammar/h] The intended meaning is still oral candidiasis, but منہ کا does not agree with کینڈیڈیاسس and is awkwardly placed after قسم کی.
+ OE: زبانی => منہ کا
+ EC:  => منہ کی کینڈیڈیاسس کی ;; کی منہ کا کینڈیڈیاسس => 
+### medmcqa-f6cf71c5-7ca4-43a2-893a-f459548c5132|RU [medical_term/h] Khala means an empty space or void and does not convey the dental sense of cavity preparation.
+ OE: cavity => khala
+ EC: khala => daant ki cavity
+### medmcqa-f6cf71c5-7ca4-43a2-893a-f459548c5132|UR [medical_term/h] خلا means an empty space or void and does not convey the dental sense of cavity preparation.
+ OE: کیویٹی => خلا
+ EC: خلا => دانت کی کیویٹی
+### medmcqa-fab914c7-2813-4300-bddb-e6815e4e6597|RU [grammar/h] Rasoli is equivalent to tumor, but it is feminine and requires ki and wali rather than ka and wala.
+ OE: tumor: => rasoli:
+ EC: Baloogh umar ke => Baligh ;; reed => reedh ;; ka => ki ;; naso wala => khoon ki naaliyon wali
+### medmcqa-fab914c7-2813-4300-bddb-e6815e4e6597|UR [grammar/h] رسولی is equivalent to tumor, but it is feminine and requires کی and والی rather than کا and والا.
+ OE: ٹیومر: => رسولی:
+ EC: بلغ عمر کے => بالغ ;; کا => کی ;; نسی والا => خون کی نالیوں والی
+### medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|RU [grammar/h] The replacements are equivalent in context, but the inherited wala must be walay because dard is oblique before ki.
+ OE: mandibular doosre molar => nichle jabde ki doosri daarh ;; percussion => thapthapane
+ EC: wala => walay
+### medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|UR [grammar/h] The replacements are equivalent in context, but the inherited والا must be والے because درد is oblique before کی.
+ OE: مینڈیبلر دوسرے مولر => نچلے جبڑے کی دوسری داڑھ ;; پرسکشن => تھپتھپانے ;; رسپانس => ردِعمل
+ EC: والا => والے
+### medmcqa-fd5e72b2-ff85-4ad8-8457-50ae63f377db|RU [medical_term/m] Nishan dahinda suggests something that marks or points out, rather than a diagnostic marker used to identify lymphoma.
+ OE: marker => nishan dahinda
+ EC:  => tashkheesi ;; dahinda => 
+### medmcqa-ff070552-6e90-4e3b-ad82-918bed4d632c|RU [medical_term/h] “Bunyaadi alaamaat” means basic signs or symptoms, not vital signs. “Ziyabetes maa” also needs a modifier such as “wali,” and the pregnancy phrases have incorrect agreement.
+ OE: diabetic => ziyabetes ;; fetal demise ka => janeen ki maut ki ;; vitals => bunyaadi alaamaat ;; fetus => janeen
+ EC:  => wali ;; jo => ka hamal ;; ki hamal mein hai, pichli => ka hai. Pichhle ;;  => par ;; Uske bunyaadi alaamaat => Uski hayati alamat ;;  => intizamat ;; sabse => sab se ;; intizam kya => kaun sa
+### medmcqa-ff070552-6e90-4e3b-ad82-918bed4d632c|UR [medical_term/h] بنیادی علامات does not specifically mean vital signs. حمل is masculine, so the inherited forms ہفتوں کی حمل and پچھلی حمل are also incorrect.
+ OE: فیٹل ڈیماز کا => جنین کی موت کی ;; کے وٹلز => کی بنیادی علامات ;; فیٹس => جنین
+ EC: جو => کا حمل ;; کی حمل میں ہے، پچھلی => کا ہے۔ پچھلے ;;  => پر ;; بنیادی => حیاتی ;;  => انتظامات ;; انتظام کیا => کون سا
+### medqa-0620|RU [grammar/h] The medical replacements are equivalent, but feminine “dawa” requires “block karti hai.” The treatment clause also reads as though the patient is made of the two drugs.
+ OE: chronic => daimi ;; emergency department => hangami shoba ;; hypertensive => buland fashar e khoon ka mareez ;; diuretic => peshab aawar dawa ;; diya => di ;; raha => rahi
+ EC:  => ko ;; mashhoor =>  ;; fashar e khoon ka mareez hai jo => fashar-e-khoon hai, jis ke liye woh ;; par mabni => le raha ;; karta => karti
+### medqa-0629|RU [grammar/h] The clinical details are preserved, but “halka sa” should modify “ijtema,” and feminine plural “khususiyaat” requires “kaun si,” not “kaun se.”
+ OE: emergency department => hangami shoba ;; effusion => seyaal ka ijtema ;; flexion => morne ;; posterior ki => pichhli ;; anterior => aglay hissay ;; anatomic structure => jismani saakht
+ EC:  => soccer game se ;; hai soccer game se. => hai. ;;  => ghutne mein ;; ghutne ka =>  ;;  => seyaal ka ;; seyaal ka =>  ;;  => par ;; par pichhli => ke baad pichhe ki ;; hai => hai, ;; aglay hissay => aage ;; kheenchha => kheencha ;; Is => In mein se kaun si khususiyaat us jismani saakht ki hain jiske is ;;  => zakhmi hone ka ;; mumkin zakhmi jismani saakht ke in mein se kaun se khususiyaat hain? => imkaan hai?
+### medqa-0630|RU [medical_term/h] Oxygen amount is not oxygen saturation, and an unspecified neck vessel does not identify the jugular vein. The lung-sound clause also has number and verb agreement problems.
+ OE: myocardial infarctions => dil ke daure ;; emergency room => shoba-e-haadsaat ;; uska => uski ;; saturation => ki miqdar ;; crackles => phephron ki kharkharahat ;; jugular venous pulsation => gardan ki rag ka dhadakna
+ EC: uski => khoon mein ;; miqdar => sair-shudgi ;; phaphray => phaphron ;; phephron => chatakhne ;; kharkharahat => awazein sunai deti ;; rag ka dhadakna earlobe => wareed ki dharkan kaan ki lau ki satah ;; maujood => nazar aati ;; ke => ki
+### medqa-0671|RU [medical_term/h] The thigh is not the groin, “zer-e-naaf” is broader than the pubic region, and “fota” can denote a testicle rather than the scrotal sac. “Jangh ka khujli” also has incorrect agreement.
+ OE: inguinal => jangh ka ;; pubic => zer-e-naaf ;; Scrotum => fota
+ EC: pehli =>  ;;  => mein ;; ki daane ki => ke daanon ka zikar ;; zyada jangh ka => raan aur pait ke jor par barhti hui ;; Uske => Uski ;; nizam-e-jism => jism ;; dusre hison => doosre nizaamon ;; mein, uske => mein uski ;; jānib => raan par, sharmgah ;; jānib, zer-e-naaf => upar wale ;;  => poore ;; surkh, achi tarah => surkh daag hai jis ki haddein wazeh hain. Khusyon ki thaili is ;; hadbandi shuda daag hai. fota mehfooz => mutasir nahi
+### medqa-0834|RU [grammar/h] The clinical concepts are recognizable, but “massive” is misplaced, “mar jana ki wajah se” needs an oblique form, and feminine “dawa” requires “kaun si” and “ho sakti hai.”
+ OE: femur => raan ki haddi ;; fracture => tootne ;; general anesthesia => mukammal behoshi ;; hepatic necrosis => jigar ke khaliyon ka mar jana ;; general anesthetic => mukammal behosh karne wali dawa
+ EC: Jab =>  ;; par, => ke dauran, ;;  => ek ;; sehatmand =>  ;; ka katwaya hua => ke jism se nikaale gaye ;; liya jo => liya. Larki is ;;  => ilawa sehatmand thi aur ;;  => diye jane ;; baad =>  ;; mein massive => baad ;; ka mar jana => ki wasee paimane par maut ;; sa => si ;; ka => ki ;; sakta => sakti
+### medqa-0845|RU [grammar/h] The study details are preserved, but “haddiyon ke tootne thay” is not grammatical, and “Kin baaft ka paivand kari” has incorrect number and gender agreement.
+ OE: joint => jod ;; tissue => baaft ;; cartilage => kurkuri haddi ;; fracture => tootne ;; fracture => tootne ;; cartilage => kurkuri haddi ;; tissues => baaft ;; transplant => paivand kari ;; cartilage => kurkuri haddi
+ EC: tahqiqi karne wala => muhaqqiq ;; traumatic => chot se ;; ke zakhamat => ko pahunchne wale zakhmon ;;  => aise ;; mein haddiyon ke tootne thay. => ki haddiyan toot gayi thin. ;;  => tooti hui ;; ke tootne =>  ;;  => shifa ki ;; thodi si shifa ke nishan => mamooli nishaniyan ;; aaye. Tahqiqi karne wale => aayin. Muhaqqiq ;; lagaya => pesh kiya ;; yeh => is ki wajah ;; tamiir => tameer ;;  => hai. In mein se kis baaft ;; wajah se hai. Kin baaft ka =>  ;; sab =>  ;; zyada mumkin hai ke =>  ;; barhawa de? => farogh milne ka sab se zyada imkaan hai?
+### medqa-0864|RU [medical_term/h] “Buniadi alamat” does not specifically mean vital signs, and blood in the abdomen is broader than blood in the peritoneal cavity. “Alamat” also requires “uski,” not “uske.”
+ OE: ED => hangami shoba ;; vital signs => buniadi alamat ;; hemoperitoneum => pet mein khoon ke jama hone ;; intravenous fluids => wareedi sayaal ;; vital signs => buniadi alamat
+ EC: jiska => jiski ;; tibbī => tibbi ;; Paishgi => Paish hone ;; uske buniadi => uski hayati ;; hain => yeh hain: ;;  => shadeed pait dard ki ;; shadid pait dard ki =>  ;; ke =>  ;; sakht, => ki sakhti, ;; pet => pait ki peritoneal cavity ;; ke =>  ;; buniadi => li gayi hayati ;; hain => yeh hain:
+### medqa-0900|RU [medical_term/h] “Maiday ka ulcer” narrows peptic ulcer disease to gastric ulcers, and “buniadi alamat” is not specific to vital signs. The edit also duplicates the expanded MCV and TIBC labels in place of their abbreviations and introduces agreement errors.
+ OE: exertion => mushaqqat ;; peptic => maiday ka ;; disease =>  ;; vital signs => buniadi alamat ;; blood pressure => khoon ka dabao ;; pulse => nabz ;; Red cell count => surkh khaliyon ki tadaad ;; Mean corpuscular volume (MCV) => khoon ke surkh khaliyon ka ausat hajm (khoon ke surkh khaliyon ka ausat hajm) ;; White blood cell count => safed khaliyon ki tadaad ;; Iron studies => iron ke test ;; Total =>  ;; binding capacity (TIBC) => ko jorne ki kul salahiyat (iron ko jorne ki kul salahiyat) ;; bone marrow => haddi kay goday ki
+ EC: maiday ka => peptic ;; tashkhis => disease ki tashkhees ;; thi jiske => thi, jis ke ;; dawaiyon ka paaband => dawaiyan pabandi se ;; hai. => leta. ;; 10-pack saal => 10 pack-year ;;  => batata hai ;; Uske buniadi => Uski hayati ;;  => Khoon ke ;; khoon => Khoon ;; (khoon ke surkh khaliyon ka ausat hajm) => (MCV) ;;  => Khoon ke ;; iron => Iron ;; iron => Iron ;; jorne => baandhne ;; (iron ko jorne ki kul salahiyat) => (TIBC) ;;  => ki haddi ;; haddi kay goday => goode ;;  => kaun si nishani paaye jane ka ;; hai ke kaun si nishani paayi jayegi? => hai?
+### medqa-0909|RU [medical_term/h] Muscle looseness is less precise than reduced muscle tone, and the palmar finding refers to a single transverse crease. The opening also has an agreement error.
+ OE: Delivery room => zichgi ke kamre ;; pediatrician => bachon ka doctor ;; palmar crease => hatheli ki lakeer ;; hypotonia => patthon ka dheela pan
+ EC: aurat jiska => aurat, jis ki ;; tibbī => tibbi ;;  => asaan haml ke baad ;; ka larka bacha paida karti hai jo =>  ;; asan haml ke baad => larke ko janam deti ;; zichgi => Zichgi ;; jis waqt =>  ;; jaiza liya jata hai, => jaize ke dauran, ;;  => hatheli par aar-paar jane wali ;; hatheli ki =>  ;; patthon => pathon ;; dheela pan => tone kam ;; kin cheezon => in mein se kis cheez ;; hota => 
+### medqa-0928|RU [medical_term/h] The fluid phrase describes restoration of a fluid rather than rapid fluid administration for resuscitation. There are also several agreement errors.
+ OE: emergency department => hangami shoba ;; pulse => nabz ;; fluid resuscitation => syaal ki bahali
+ EC: shoba => shobay ;; sath pesh => ehsas ke saath ;; Uske alamaat => Uski alamat baen bazu par madhumakhi ke dank maarne ke ;; hue jab uske baen bazu par ek madhumakhi ne danka maara. Guzishta => hui. Uski ;; hai jiske => hai, jis ke ;; be-hoshi ki halat mein aa => ka shuoor kaafi kam ho ;; Uske ahm => Uski aham ;; raftar => raftaar ;; oxygen saturation kamra => kamray ;;  => oxygen saturation ;; imtehan => muainay ;; ke => ki ;; surkhabi => surkhi ;; gayi => jati ;; aur shadid syaal ki bahali => tezi se IV fluids diye jate hain ;; diya jata => di jati ;;  => naapne par
+### medqa-0939|RU [meaning/h] The edit reduces the paired nasolabial folds to one ill-defined line. The scaling phrase and the verb describing sparing also have agreement problems.
+ OE: erythema => jild ki surkh rangat ;; scaling => jild par chhilke banna ;; nasolabial folds => naak aur hont ke darmiyan ki lakeer
+ EC:  => pichlay 4 mahino se ;; ke liye => ki wajah se ;; hai jo ke pichlay 4 mahino se =>  ;; gaal => gaalon ;; surkh rangat => surkhi ;; jild => chhilke nazar aate hain, lekin naak ke dono taraf se munh ke kinaron tak jane wali lakeeron ;; chhilke banna nazar aati hai jo naak aur hont ke darmiyan ki lakeer ko bachata hai aur mooh => yeh tabdeeliyan nahi hain. Munh ;;  => 1 cm ke ;; 1-cm ke =>  ;; se sab se zyada imkaan hai ke => mein ;; nishaniyan => nishani ;; aayengi? => aane ka sab se zyada imkaan hai?
+### medqa-0962|RU [medical_term/h] The urinary tract is narrowed to a single tube, and “asaan” does not accurately convey “uncomplicated.” Symptom agreement and the guarding construction also need correction.
+ OE: emergency room => shoba-e-haadsaat ;; symptoms => alamat ;; medical history => tibbi tareekh ;; urinary tract => peshab ki nali ki ;; blood pressure => khoon ka dabao ;; pulse => nabz ;; voluntary guarding => iradi tor par pet ka sakht karna ;; rebound => dabao hataane par dard ;; purulent discharge, => peep dar ikhraj,
+ EC: uske => uski ;; barhte => barhti ;; rahe => rahi ;;  => batati hai ke ;;  => use ;; episode => baar ;; ka bhi zikar karti hai => hua ;; usay => ab uski matli ;; hui matli mehsoos ho => ja ;; jaach => jaanch ;; hai => hai, ;; uska asaan =>  ;; ki nali ki => ke nizam ke ek ghair pecheeda ;;  => uska ;; hai, jiska => hai; uski ;; daur => mahawari ;; tha. => hui thi. ;; hai jiske pichlay => hai. Guzishta ek ;;  => uske ;; istamal => istemal ;; mein, => mein ;; tor => taur ;; daahine neeche =>  ;;  => neeche daahine ;; chhune => dabane ;;  => hai. Mareez iradi taur par pait ke pathay sakht karti ;; iradi tor par pet ka sakht karna hai =>  ;;  => achanak ;; hai. => hota. ;; dar => wala ;; daahine => daahini ;; ke halaat => ki halat
+### medqa-1032|RU [medical_term/h] Oxygen amount is not oxygen saturation, and “bypass (bypass)” loses the specific CABG procedure. The COPD and coronary artery phrases are also malformed.
+ OE: ICU => intehai nigahdasht ke shobay ;; exacerbation => beemari ki shiddat mein izaafa ;; upper respiratory => oopri nizam-e-tanaffus ki ;; exacerbations => beemari ki shiddat mein izaafa ;; hospital => shifa khane ;; coronary artery myocardial infarction => dil ki sharyan dil ka daura ;; coronary artery =>  ;; graft (CABG) => (bypass) ;; blood pressure => khoon ka dabao ;; pulse => nabz ;; saturation => ki miqdar ;; crepitus => charcharahat
+ EC: apne daahine neechele jisam ke hisson => apni daahini taang ;; uske => uski ;; huay => huin ;;  => COPD ki shiddat mein izafay ki wajah se ;; tha => tha. ;; ke beemari =>  ;;  => haal hi ;; izaafa ke liye jo => oopri nizam-e-tanaffus ;; haali oopri nizam-e-tanaffus ki =>  ;; tha, jiska => barhi thi, aur is ka ;; wo =>  ;; beemari =>  ;; izaafa => izafay ;; 3 => wo teen aur ;; Medical => Uski tibbi ;; dil ki sharyan => coronary artery se mutalliq ;; daura hai => daura, ;;  => coronary artery ;; (bypass) => graft (CABG) ;; halka => halki ;; pack saal => pack-year ;; hai => hai, ;;  => us ne ;;  => smoking ;; 20/min, => 20/min; ;;  => kamray ki hawa mein ;; ki miqdar room air par => saturation ;; dikhaye gaye => dikhaya gaya ;; aham hain. => numayan hai. ;; shuda =>  ;; dardnak => dardnaak ;; badboo daar => badboodar ;; Intizamiyaat => Ilaaj
+### medqa-1051|RU [grammar/h] “Gehri gahri” is duplicated, and the drug and plasma phrases have agreement errors. “Istehali nizam” denotes a metabolic system rather than the drug’s metabolism.
+ OE: venous thrombosis ka => gahri ragon mein khoon jamne ki ;; anticoagulant => khoon patla karne wali dawa ;; metabolism => istehali nizam ;; concentration => ka irtekaz ;; ka half-life: => ki nisf hayat: ;; maintenance dose => barqarar rakhne wali khorak
+ EC: mareez jiska => mareez, jis ki ;; gahri =>  ;;  => munh se li jane wali ;; naye oral => nayi ;; Yeh naya => Is nayi ;; aisi => ki ;; rakhta => yeh ;; iska clearance =>  ;;  => ki bunyad par is ;; mutabiq taqreeban => clearance ki nisbatan qabil-e-bharosa ;; kiya => ki ;; sakta => sakti ;; asani => aasani ;; extrapolate kiya => is ka andaza lagaya ;; Iska istehali nizam => Dawa ke istehal ;;  => mein ;;  => ek ;;  => dusre ;;  => tak ;; karta. => hota. ;;  => ke plasma ;; ki plasma =>  ;; ho aur wo neeche diye gaye => ho. Usay ;; ke khasoosiyat janta hai. => ki darj zail khasusiyat maloom hain: ;;  => di gayi khorakon ;; kaunsa dose => kaun si khorak dawa ka irtekaz barqarar rakhne ke liye ;; mein dena chahiye jo barqarar rakhne wali khorak ko zahir karta hai? => deni chahiye?
+### medqa-1105|RU [medical_term/h] Bone brittleness is a feature of osteoporosis, not an equivalent clinical term. The stem also has agreement and sentence-capitalization errors.
+ OE:  => test ;; Imaging studies => tasveeri muainay ;; osteoporosis => haddiyon ka bharbhara pan
+ EC: daftar => doctor ke clinic ;; se, => se ;; kafi miktar => kaafi miqdaar ;; kar rahi => karti ;; Uska => Uski ;; pehla => guzishta ;; Uski => Uske ;;  => ki raftaar ;; mutaliq =>  ;;  => qadrain ;; hai: => hain: ;; Uska => Uske ;;  => ke ;; sab => nateeje ;; hai. tasveeri muainay => hain. Tasveeri muainon ;; haddiyon ka bharbhara pan => osteoporosis ;; aata hai. => aate hain. ;;  => mareez ki tashkhees se mutalliq ;; dikhata hai jo mareez ki tashkhees se mutaliq => dikhati ;;  => is mareez ki ;; hai is mareez mein? => hai?
+### medqa-1162|RU [grammar/h] The clinical replacements are recognizable and retain the findings, but “dard” takes masculine agreement and “phailna” does not agree with “paaye gaye hain.”
+ OE: primary care provider => ibtedai tibbi mualij ;; rebound tenderness => dabane ke baad chhorne par dard ;; ovarian cancer => baiza dani ka sartan ;; metastases => sartaan ka phailna ;; malignancy => sartani bemari ;; lymphatic route => lymphavi raste
+ EC: mein, => mein ;; dabane ke baad chhorne => dabao hataane ;; paayi gayi hai. => paya gaya. ;; jaach => jaanch ;; maloom hua ke usay =>  ;;  => ke sartan ;;  => ishara mila. Baad mein isi haftay tasdeeq hui ke ;; hai, jo baad mein is haftay =>  ;; mein tasdeeq hua, jismein => ka hai aur door ke aza, yani ;; dimagh mein door daraz sartaan ka phailna bhi paaye gaye hain. => dimagh, tak phail chuka hai. ;;  => lymphavi ;; kaunsa raasta => kis raaste ke zariye is sartani bemari ke dimagh tak phailne ka ;; mumkin hai jis ke zariye yeh sartani bemari dimagh tak lymphavi raste se phaili hogi? => zyada imkaan hai?
+### medqa-1213|RU [meaning/h] “Buniadi alamat” does not clearly denote vital signs. The edit also retains the original’s forehead-strength error and an awkward tremor clause.
+ OE: Vital signs => buniadi alamat ;;  => patthon ka
+ EC:  => rozmarra ke ;; rozana ke =>  ;;  => zyada ;; jo => jis ka ilaaj ;; theek hui thi. => kiya gaya tha. ;; buniadi alamat => Hayati alamaat ;; mein => mein, bazu phailane par ;; bazuon mein kam shiddat ka kampan => taraf halki larzish ;; aata => aati ;; jab bazuein phailai jati hain =>  ;;  => ke liye haath barhane ;; barhta => barh jati ;; Peshani => Pathon ;; patthon ka =>  ;; Gehri => Deep ;; raftar => ki raftaar ;; lehje mein => lay ;; hai. Intizami amal => hain. Is mareez ke ilaaj
+### mmlu-anatomy-022|RU [meaning/h] The stem no longer asks where lymph from the left side of the tongue tip drains, and the possessive construction around “nok” is malformed.
+ OE: nikalnay => nizam ;; rasta => bahao
+ EC:  => ki nok ;; taraf ke nok ke => hisse se ;; lymphatic nizam ka => limfi ;; hai => kahan jata hai?
+### mmlu-anatomy-022|UR [meaning/h] The edit describes nonspecific flow in the lymphatic system instead of asking for the drainage destination. The possessive construction around نوک is also incorrect.
+ OE: لمفیٹک نکلنے => لمفی نظام ;; راستہ => بہاؤ
+ EC:  => کی نوک ;; طرف کے نوک کے => حصے سے ;; نظام کا =>  ;; ہے۔ => کہاں جاتا ہے؟
+### mmlu-anatomy-031|RU [medical_term/h] Halaq denotes the throat or pharynx, not the larynx. The adjective halqi also avoids the awkward construction 'nigalne ke halaq ke marhalay'.
+ OE: pharyngeal => halaq ke ;; larynx => halaq
+ EC: halaq ke => halqi ;; halaq => hanjaray
+### mmlu-anatomy-031|UR [medical_term/h] حلق is not the larynx; حنجرہ is. The English reference also specifies one pharyngeal phase.
+ OE: لارینکس => حلق
+ EC: مراحل => مرحلے ;; حلق => حنجرے
+### mmlu-anatomy-123|RU [grammar/h] Rukhsaar ki haddi correctly denotes the zygomatic bone. The subject should be singular to agree with 'aisi hai' and 'jis ka'.
+ OE: zygomatic haddiyan => rukhsaar ki haddi
+ EC: haddiyan => haddi ;; jiska => jis ka
+### mmlu-anatomy-131|RU [medical_term/h] Ghudad naqla does not identify the endocrine glands. The opening 'Neeche mein se' is also awkward.
+ OE: endocrine =>  ;;  => e ghudad naqla
+ EC: Neeche => In ;; nizam e ghudad naqla => nizam-e-ghudad-e-samma
+### mmlu-anatomy-131|UR [medical_term/h] غددِ صمّاء is the term for endocrine glands; غدد ناقلہ does not convey that meaning. The opening نیچے میں سے is also awkward.
+ OE: اینڈوکرائن =>  ;;  => غدد ناقلہ
+ EC: نیچے => ان ;; نظام غدد ناقلہ => نظامِ غددِ صمّاء
+### mmlu-clinical_knowledge-094|RU [medical_term/h] Oxygen quantity is not oxygen saturation, and 'jild ka neela parna hai' does not grammatically describe the patient's condition.
+ OE: cyanosed => jild ka neela parna ;; saturation => ki miqdar ka
+ EC: koi => kisi ;; jild ka neela parna hai, => mein neelahat ho, ;; unka => unki ;; miqdar ka level => sair-shudgi ki satah ;; sakta => sakti
+### mmlu-clinical_knowledge-094|UR [medical_term/h] آکسیجن کی مقدار is not oxygen saturation, and نیلا پڑنا ہے is not the right verb form for describing the patient's condition in this clause.
+ OE: سایانوسڈ => نیلا پڑنا ;;  => کی آکسیجن کی مقدار ;; آکسیجن سیچوریشن => 
+ EC: کوئی => کسی ;; نیلا پڑنا ہے، => میں نیلاہٹ ہو، ;; مقدار کا لیول => سیرشدگی کی سطح ;; سکتا => سکتی
+### mmlu-college_biology-088|RU [grammar/h] Baaft and ziyai taleef are equivalent terms, but baaft is feminine and requires 'kaun si' and 'karegi'.
+ OE: tissue => baaft ;; photosynthesis => ziyai taleef
+ EC: sa => si ;; fa'aliyat se => fa'aal taur par ;; karega? => karegi?
+### mmlu-college_biology-088|UR [grammar/h] بافت and ضیائی تالیف are equivalent terms, but بافت is feminine and requires کون سی and کرے گی.
+ OE: ٹِشُو => بافت ;; فوٹوسِنْتھیسِس => ضیائی تالیف
+ EC: سا => سی ;; فَعّالِیَت سے => فعال طور پر ;; گا؟ => گی؟
+### mmlu-college_medicine-005|RU [medical_term/h] The replacement is singular despite the plural subject, and the inherited 'munhband' wording does not convey transport while bound to something.
+ OE: Fatty acids => Charbeela tezaab
+ EC: Charbeela => Charbeelay ;;  => kis cheez se bandhay huay ;; mein munhband hotay hain: => ke andar muntaqil kiye jatay hain?
+### mmlu-college_medicine-005|UR [medical_term/h] چربیلا تیزاب is singular despite the plural subject, and منہ بند does not express binding to a carrier during transport.
+ OE: فیٹی ایسڈز => چربیلا تیزاب
+ EC: چربیلا => چربیلے ;;  => کس چیز سے بندھے ہوئے ;; میں منہ بند ہوتے ہیں: => کے اندر منتقل کیے جاتے ہیں؟
+### mmlu-college_medicine-054|RU [grammar/h] Lahmiyaat preserves the technical meaning of protein, but the inherited opening omits the noun for the listed processes.
+ OE: protein => lahmiyaat
+ EC:  => aamaal ;;  => tarjuma ho chukne ke baad ;; hota jab tarjuma ho chuka ho? => hota?
+### mmlu-college_medicine-054|UR [grammar/h] لحمیات is equivalent to protein here, but the inherited opening omits the noun for the listed processes.
+ OE: پروٹین => لحمیات
+ EC:  => اعمال ;;  => ترجمہ ہو چکنے کے بعد ;; ہوتا جب ترجمہ ہو چکا ہو؟ => ہوتا؟
+### mmlu-college_medicine-059|RU [grammar/h] Patthay ki is the correct oblique form for 'the muscle's,' but training takes the feminine verb barhati hai.
+ OE: muscle => patthay
+ EC: barhata => barhati ;; wo: => woh:
+### mmlu-college_medicine-059|UR [grammar/h] Both replacements preserve the meaning, but feminine تربیت requires بڑھاتی ہے.
+ OE: Endurance training muscle => قوت برداشت کی تربیت پٹھے
+ EC: قوت => قوتِ ;; بڑھاتا => بڑھاتی
+### mmlu-college_medicine-112|RU [medical_term/h] Urooq e sharia is plural and does not clearly denote a single capillary; the relative clauses also obscure which vessel is in the knee.
+ OE: circulatory system => nizam e dauran e khoon ;; capillary => urooq e sharia ;; capillary => urooq e sharia
+ EC: Maan kar => Agar maan liya jaye ;; nizam e dauran e khoon => nizam-e-dauran-e-khoon ;;  => to ;; sab se durust tor par =>  ;; ke urooq e sharia => ki ek sha'ri rag ;;  => daahine ghutne ki ek aisi sha'ri rag mein khoon ke dabao se sab se durust tor par ;; us urooq e sharia se jiska => jis ka ;;  => gardan ki rag ke ;; hai jo ke daahine ghutne mein => 
+### mmlu-college_medicine-112|UR [medical_term/h] عروق شعریہ denotes capillaries in the plural, but the question compares one vessel at each site. انبیانات is also incorrectly joined.
+ OE: circulatory system => نظام دوران خون ;; capillary => عروق شعریہ ;; دباؤ => دباؤ ;; capillary => عروق شعریہ
+ EC:  => اگر ;; کر => لیا جائے ;; نظام دوران => نظامِ دورانِ ;; انبیانات => تو ان بیانات ;;  => گردن کی ایک شعری رگ میں خون کے دباؤ کا موازنہ دائیں گھٹنے کی ایک ایسی شعری رگ میں خون کے دباؤ سے ;; گردن کے عروق شعریہ میں خون کے دباؤ کا مقابلہ =>  ;; اس عروق شعریہ سے =>  ;;  => گردن کی رگ کے ;; ہے جو کہ دائیں گھٹنے میں => 
+### mmlu-college_medicine-153|RU [grammar/m] Lahmiyaat preserves the meaning of proteins, but standard feminine plural agreement calls for sakti hain.
+ OE: proteins => lahmiyaat
+ EC: sakte => sakti
+### mmlu-college_medicine-153|UR [grammar/m] لحمیات preserves the meaning of proteins, but standard feminine plural agreement calls for سکتی ہیں.
+ OE: پروٹینز => لحمیات
+ EC: سکتے => سکتی
+### mmlu-medical_genetics-019|RU [meaning/h] The disease wording is equivalent, but the inherited asar-pazeer makes the gene itself susceptible rather than asking which gene increases susceptibility to the disease.
+ OE: bemari => ki bimaari
+ EC: ke liye asar-pazeer => ka imkaan barhata
+### mmlu-medical_genetics-019|UR [meaning/h] The disease wording is equivalent, but the inherited اثرپذیر makes the gene itself susceptible rather than asking which gene increases susceptibility to the disease.
+ OE:  => کی
+ EC: کے لیے اثرپذیر => کا امکان بڑھاتا
+### mmlu-professional_medicine-017|RU [grammar/h] The transplant recipient is identifiable, but the construction with 'recipient' is malformed, and 'mein se' requires a plural oblique form for the procedures.
+ OE: bone marrow transplant => haddi kay goday ki peewand kari ;; leukocytes => sufaid khaliyon ;; procedures => ka tariqakar
+ EC: kay => ke ;; recipient => karwane wale mareez ;; karne =>  ;; dauraniye => daur ;; kiye => dohraye ;; Technician => Sab se zyada imkaan hai ke technician ;; sab se zyada imkaan hai ke =>  ;; ka tariqakar => ke tareeqon
+### mmlu-professional_medicine-018|RU [medical_term/h] 'Kharkharahat' does not distinguish stridor from crackles, and oxygen amount is not oxygen saturation. The edit also changes plural eardrums to singular and introduces several agreement errors.
+ OE: emergency department => hangami shoba ;; Vital signs => buniadi alamat ;; pulse => nabz ;; blood pressure => khoon ka dabao ;; saturation => ki miqdar ;; stridor => kharkharahat ;; tympanic membranes => kaan ka parda ;; Pharynx => halaq ;; auscultation => stethoscope se sunne ;; crackles => phephron ki kharkharahat ;; intravenous fluids => wareedi sayaal ;; tachypneic => tez saans lena ;; stridorous => kharkharahat
+ EC: larka apne babysitter ke saath hangami shoba mein laya gaya hai => larka, ;;  => hai, apni babysitter ke zariye hangami shobe mein laya gaya ;; uska => uski ;; bah raha => beh rahi ;;  => jab ;; uth kar => utha to ;; ki => jaisi ;; wale => wali ;; aaramda => aaram se ;; buniadi alamat => Buniadi jismani paimaishen yeh ;; lena mushkil hai, => lene mein takleef, ;; ki miqdar => saturation ;; Physical imtehan => Jismani muainay ;; inspiratory kharkharahat paaya => saans andar lete waqt stridor suna ;; naram => lachkeeli ;; kaan ka parda => kaanon ke parday ;;  => bohat ;;  => ratoobat ;; raha => rahi ;; halaq => Halaq ;; Seene ki stethoscope => Stethoscope ;;  => seena ;; mein => par ;;  => hawa ;; hawa ki =>  ;;  => sunai deti ;; koi phephron ki kharkharahat => crackles ;; hain. => sunai dete. ;; 40% oxygen venturi => Venturi ;;  => 40% oxygen ;;  => dena ;; kiye gaye hain. Zyada => kiya gaya hai. Izafi ;;  => jaari rehne ;; ab => aaram ki halat mein ;; lena => le raha hai ;; kharkharahat hai jab wo aaram mein => stridor ab bhi sunai de raha
+### mmlu-professional_medicine-034|RU [grammar/h] The replacements preserve the clinical details, but 'shifa khana' needs the oblique form, the auscultation phrase is malformed, and masculine 'ilaaj' requires 'kiya gaya'.
+ OE: pneumonia => zaat-ul-riya ;; hospital => shifa khana ;; hypertension => buland fashar-e-khoon ;; Vital signs => buniadi alamat ;; pulse => nabz ;; blood pressure => khoon ka dabao ;; auscultation => stethoscope se sunne ;; Neurologic => aasaabi ;; Chest => seene ke ;; therapy => ilaaj
+ EC: khana => khane ;; buniadi => Buniadi ;;  => Stethoscope se seena sunne par daahine phaphre ke darmiyani ilaqe mein rhonchi sunai dete hain. ;; Seene ki stethoscope se sunne mein daahine darmiyani phaphre ke ilaqe mein rhonchi sunai deti hai. =>  ;; aasaabi => Aasaabi ;; seene => Seene ;; ki gayi => kiya gaya
+### mmlu-professional_medicine-037|RU [grammar/h] The replacements for pulse and blood pressure are accurate, but the edited stem retains the incorrect agreement in 'barhti hui dast' and the unnatural 'wazan kam hone ki tareekh' construction.
+ OE: pulse => nabz ;; blood pressure => khoon ka dabao
+ EC: barhti hui =>  ;;  => ho rahe hain jo barhte ja rahe hain, ;;  => uska wazan ;; wazan =>  ;; hone ki tareekh => ho gaya ;; mein, => se ;; (98.6°F), => (98.6°F) hai, ;; 88/min, => 88/min hai, ;; abnormalities => kharabi
+### mmlu-professional_medicine-041|RU [grammar/h] The findings are still recognizable, but the fainting phrase lacks a possessive linker, the sternal-border phrase uses the wrong case, and feminine 'awaz' requires 'phailti'.
+ OE: syncopal => ghashi ;; sternal border => seene ki haddi ka kinare ;; Murmur => dil ki ghair mamooli awaz ;; valvular => dil ke dareeche se mutaalliq
+ EC: waqia => ke waqie ;; hain jo chalti hui hui tha. => hain. Yeh waqia us waqt hua jab woh chal rahi thin. ;; ka imtehan karne par => ke muainay mein ;; gaya => gaya, ;; sab se behtareen right upper =>  ;; ka => ke oopri daahine ;;  => sab se wazeh ;; dil => Dil ;; phailta => phailti ;; Jo dil => Dil ;; se mutaalliq => ki jo ;; waqia => waqie ;; hai => hai, ;; hai => hai:
+### mmlu-professional_medicine-041|UR [grammar/h] The anatomical site remains identifiable, but the phrase before پر requires کے کنارے rather than کا کنارہ. واقعے also takes the oblique form before کے and کا.
+ OE: سنکوپال => غشی کے ;; اسٹرنال بارڈر => سینے کی ہڈی کا کنارہ ;; ولیولر => دل کے دریچے کی
+ EC: واقعہ => واقعے ;; ہیں جو چلتی ہوئی ہوا تھا۔ => ہیں۔ یہ واقعہ اس وقت پیش آیا جب وہ چل رہی تھیں۔ ;; کا امتحان کرنے پر => کے معائنے میں ;; گیا => گیا، ;; سب سے بہترین رائٹ اپر =>  ;; کا کنارہ => کے اوپری دائیں کنارے ;;  => سب سے واضح ;; جو =>  ;;  => جو ;; واقعہ => واقعے ;; ہے => ہے، ;; ہے۔ => ہے:
+### mmlu-professional_medicine-118|RU [medical_term/h] 'Kai naso ki rag' fails to describe ligation of several blood vessels, and 'radical' is misplaced so that it appears to modify the thyroid rather than the operation.
+ OE: cancer => ke sartan ;; thyroidectomy => thyroid nikalne ke operation ;; ligation => rag ko bandhna ;; studies => kay test
+ EC: radical =>  ;;  => radical ;; moderate => darmiyani miqdar mein ;; ke => ki ;;  => khoon ki ;; naso ki rag => naliyon ;; bandhna karni parti => baandhna parta ;; kay test => ke teston ;; Kis nas => In mein se khoon ;;  => kis nali ko ;; ne => pahunchne se ;; kiye? => hue?
+### mmlu-professional_medicine-125|RU [medical_term/h] Genu varum is a bowing of the legs at the knees, not a foot deformity or an unspecified outward turn. 'Laye gayi' and 'halki si tedhi' are also ungrammatical here.
+ OE: genu varum) => bahar ki taraf muri hui taangen)
+ EC: laye => lai ;; Bachay ko => Bachi ka doodh ;; doodh chhorwaya => chhurwaya ;;  => us ne ;; imtihan mein, uske paon => muainay ;; halki si tedhi (10-degree => uski taangon mein ghutnon ke maqam par ;; muri hui taangen) => halka sa kham (10 degree) ;; aati => aata ;; ilaaj => tadbeer ;; kiya => ki
+### mmlu-professional_medicine-152|RU [medical_term/h] General abdominal hardness is less specific than guarding, and 'rasoli' narrows a palpable mass to a growth. 'Muaina imtehan' is also redundant.
+ OE: emergency department => hangami shoba ;; guarding => pet ke sakht hone ;; rebound => dabane ke baad chhorne par dard ;; Pelvic => peru ke muaina ;; cervical os => reham ke munh ;; leukorrhea => sailan-ul-rehm ;; uterus => rehem ;; mass => rasoli
+ EC: shoba => shobe ;; neeche ki taraf =>  ;;  => ke nichlay hissay ;;  => ho rahi hai, aur dard ;; jinsani => jinsi ;;  => hamal rokne ka ;; hifazati tadabeer => tareeqa ;; imtehan => muainay mein pait ke nichlay hisson ;; neeche ke => dabane par dard, ;; hisso mein dard => pathon ka difaai tanaao, ;; pet ke sakht hone ke sath dabane ke baad => daba kar ;; peru => Peroo ;; muaina imtehan => muainay ;;  => ki gardan ;;  => nazar aaya ;; rehem => reham ;; choone => daba kar dekhne ;;  => dabane par ;; rasoli => ghanth ;; hota. => hoti.
+### mmlu-professional_medicine-205|RU [medical_term/h] Debridement is removal of dead or nonviable tissue, not simply cleaning dead cells. The emergency department phrase also needs the oblique 'shobe'.
+ OE: emergency department => hangami shoba ;; burns => jalne ke zakhm ;; debridement, => murdah khaliyat ki safai, ;; laboratory => tajziya gah
+ EC: mardana bacha => larka ;; shoba => shobe ;; Burns ki murdah khaliyat ki safai, => Jalne ke zakhmon se murda ya na-qabil-e-baqa baaft hatane, ;; ki management, => ko qaboo mein rakhne, ;;  => tibbi ;;  => lene ;; imtihan, => muaina karne, ;; bunyadi =>  ;; studies => ke bunyadi teston ;; ke => ke:
+### mmlu-professional_medicine-270|RU [medical_term/h] Vital signs are not simply basic signs, and flat affect concerns overall emotional expression, not just the face. The edit also has oblique-form and gender-agreement errors.
+ OE: emergency department => hangami shoba ;; Vital signs => buniadi alamat ;; flat affect, => be-taasur chehra, ;; ka X-ray liya gaya => ki shuaai tasweer li gayi ;; hospital => shifa khana
+ EC: use uske => ek keel nigalne ke 2 ghante baad apne ;; shoba => shobay ;; tabdeel => muntaqil ;; gaya hai 2 ghante baad jab usne ek keel nigal liya tha. => gaya. ;; buniadi => Hayati ;; be-taasur chehra, => jazbaat ka izhar na hone ke barabar tha, aur ;; khalal, => khalal ;; gaya hai. => gaya. ;; jo ke => jis mein ;; ka => ki ;; dikhata hai. => nazar aayi. ;; khana => khanay
+### pubmedqa-10223070|RU [medical_term/h] The wording says 'the appendix's hole' rather than specifying that the appendix has perforated.
+ OE: appendix => zaida-e-aawor ;; perforation tubal infertility => soorakh fallopian tube ke nuqs ki waja se baanjh pan ;; ectopic pregnancy => rehem se bahar hamal
+ EC: zaida-e-aawor ka => zaida-e-awar mein ;;  => ho jana ;; waja => wajah
+### pubmedqa-10223070|UR [medical_term/h] The wording refers to a hole of the appendix without clearly conveying that the appendix has perforated.
+ OE: ایپینڈکس => زائدہ اعور ;; پرفوریشن ٹیوبل انفیرٹیلٹی => سوراخ فالوپین ٹیوب کے نقص کی وجہ سے بانجھ پن ;; ایکٹوپک پریگننسی => رحم سے باہر حمل ;; رسک فیکٹر => خطرہ بڑھانے والا عامل
+ EC: زائدہ => زائدۂ ;; کا => میں ;;  => ہو جانا
+### pubmedqa-11481172|RU [medical_term/m] An episode of an unspecified mixed state does not clearly denote the bipolar episode with both manic and depressive features.
+ OE: manic/mixed episode => junoon ke daure/makhloot kaifyat ke daure
+ EC: junoon => junooni daure aur junoon-o-afsurdagi ;; daure/makhloot kaifyat => makhloot daure ;; daure ka => darmiyan
+### pubmedqa-11481172|UR [medical_term/m] An episode of an unspecified mixed state does not clearly denote the bipolar episode with both manic and depressive features.
+ OE: میینک/مکسڈ ایپیسوڈ => جنون کے دورے/مخلوط کیفیت کے دورے
+ EC:  => جنونی دورے اور ;;  => و افسردگی ;; دورے/مخلوط کیفیت => مخلوط دورے ;; دورے کا => درمیان
+### pubmedqa-11833948|RU [grammar/h] The fracture site is identifiable, but the extra 'ke haddi ke' breaks the possessive construction.
+ OE: rehabilitation unit => bahali ke shobay ;; proximal femur => raan ki haddi ;; fracture => oopari hisse ke haddi ke tootne
+ EC: ke liye => ko ;; inteqal => muntaqil karne ;; haddi ke => 
+### pubmedqa-11833948|UR [grammar/h] The fracture site is identifiable, but the duplicated ہڈی and extra کے make the phrase ungrammatical.
+ OE: ریہیبلیٹیشن یونٹ => بحالی کے شعبے ;; پروکسیمل فیمر => ران کی ہڈی ;; فریکچر => اوپری حصے کے ہڈی کے ٹوٹنے
+ EC: کے لیے => کو ;; انتقال => منتقل کرنے ;; ہڈی کے => 
+### pubmedqa-11970923|RU [grammar/h] The retina is correctly identified, but bleeding in the retina calls for the locative construction and the oblique form 'shabkiye'.
+ OE: retinal => shabkiya ka
+ EC: shabkiya ka => shabkiye mein
+### pubmedqa-11970923|UR [grammar/h] آنکھ کا پردہ is an acceptable term for the retina here, but میں rather than کا marks the site of bleeding naturally.
+ OE: ریٹائینل => آنکھ کے پردے کا
+ EC: کا => میں
+### pubmedqa-16418930|RU [medical_term/h] The juxtaposition of squint and lazy eye does not express amblyopia caused by strabismus, and the edit does not grammatically link the tests to the acuity measurement.
+ OE: acuity: strabismus amblyopia => nazar ki teezi: bheengapan sust aankh
+ EC:  => Bheengay pan se hone wali amblyopia mein ;;  => se maapi gayi ;; teezi: bheengapan sust aankh => teezi ;; farq? => kya farq hai?
+### pubmedqa-16418930|UR [meaning/h] The reference compares acuity measurements in strabismic amblyopia, not strabismus with amblyopia. سست آنکھ is imprecise, and the wording does not grammatically link the tests to the measurements.
+ OE: اکویٹی: اسٹریبزمس => بصارت کی تیزی: بھینگا پن ;; ایمبلیوپیا => سست آنکھ
+ EC:  => بھینگے پن سے وابستہ ایمبلیوپیا میں کیا ;;  => سے ناپی گئی ;; تیزی: بھینگا پن اور سست آنکھ => تیزی ;; فرق؟ => فرق ہے؟
+### pubmedqa-16735905|RU [meaning/h] Insidadi is equivalent to obstructive, but the inherited taqaza karti hai means 'calls for,' not 'predicts.'
+ OE: obstructive => insidadi
+ EC: un => se yeh andaza lagaya ja sakta hai ke kin ;; ka taqaza karti hai jo => ko ;; rakhte hain? => hogi?
+### pubmedqa-16735905|UR [meaning/h] انسدادی is equivalent to obstructive, but the inherited تقاضا کرتی ہے means 'calls for,' not 'predicts.'
+ OE: اوبزٹرکٹو => انسدادی
+ EC: اُن => سے یہ اندازہ لگایا جا سکتا ہے کہ کن ;; کا تقاضا کرتی ہے جو => کو ;; رکھتے ہیں؟ => ہوگی؟
+### pubmedqa-17565137|RU [grammar/h] Tambaku noshi fits the context, but the inherited wali and dalegi do not agree with the masculine ishtihar.
+ OE: smoking => tambaku noshi ;; smoking => tambaku noshi
+ EC: wali => wala ;; dalegi? => dalega?
+### pubmedqa-17565137|UR [grammar/h] تمباکو نوشی fits the context, but the inherited والی and ڈالے گی do not agree with the masculine اشتہار.
+ OE: سموکنگ => تمباکو نوشی ;; سموکنگ => تمباکو نوشی
+ EC: والی => والا ;; گی؟ => گا؟
+### pubmedqa-19419587|UR [grammar/h] سینے کی ہڈی correctly denotes the sternum, but the closure and stability phrases need the genitive markers کے and کا.
+ OE: سٹرنل پلیٹنگ => سینے کی ہڈی میں پلیٹ لگانا ;; سٹرنل => سینے کی ہڈی ;; سٹرنل => سینے کی ہڈی
+ EC:  => سینے کی ہڈی کے پرائمری اور سیکنڈری کلوزر کے لیے ;; لگانا برائے پرائمری اور سیکنڈری سینے کی ہڈی کلوزر؛ => لگانا؛ ;;  => کا
+### pubmedqa-23621776|RU [meaning/h] Nasbandi is correct for contraceptive sterilization, but the inherited hamla can mean 'attack' rather than 'pregnancy,' and nasbandi wapsi is not a natural construction for reversal.
+ OE: sterilization => nasbandi
+ EC:  => pehle ;; hamla hone ki tareekh => hamal thehrne se ;; wapsi => khatam karwane ;; ke => ka ;; ko =>  ;; karti => ho jata
+### pubmedqa-23621776|UR [spelling/h] نستبندی misspells نس بندی, the inherited حملہ means 'attack' rather than 'pregnancy,' and نس بندی واپسی is not a natural construction for reversal.
+ OE: سٹریلائزیشن => نستبندی
+ EC:  => ماضی میں ;; حملہ ہونے کی تاریخ نستبندی واپسی => حمل ٹھہرنے سے نس بندی ختم کروانے ;; کے => کا ;; کو =>  ;; کرتی => ہو جاتا
+### pubmedqa-23992109|UR [grammar/h] معائنہ is masculine and takes کا, not کی. The spelling of بایومارکرز also mixes scripts within a word.
+ OE: assessment => معائنہ
+ EC: بایومیarkers کی => بایومارکرز کا
+### pubmedqa-24666444|RU [grammar/h] Bade appears to modify the cancer rather than the surgery. Feminine jarrahi takes bari, and ki links it to sartan.
+ OE: cancer surgery => sartan jarrahi
+ EC: bade =>  ;;  => ki bari
+### pubmedqa-24666444|UR [grammar/h] بڑے appears to modify سرطان, but 'major' modifies the surgery. Feminine جراحی takes بڑی, and کی links it to سرطان.
+ OE: کینسر سرجری => سرطان جراحی
+ EC: بڑے =>  ;;  => کی بڑی
+### pubmedqa-27044366|UR [grammar/h] بلغم is an appropriate replacement, but غیر سوزش drops the adjectival ending required in غیر سوزشی.
+ OE: سپٹم => بلغم ;; سوزشی => سوزش
+ EC: سوزش => سوزشی
+### pubmedqa-8165771|RU [medical_term/h] Tibbi darja bandi is too general to distinguish clinical staging from other forms of staging, and unqualified uzw-e-tanasul is less specific than penis.
+ OE: Penis => Uzw-e-tanasul ;; carcinoma => cancer ;; clinical staging => beemari ke marhale ki tibbi darja bandi
+ EC: Uzw-e-tanasul => Mardana uzw-e-tanasul ;; beemari ke marhale ki tibbi darja => kliniki marhala
+### pubmedqa-9100537|RU [medical_term/h] The replacement omits aspiration, the step of drawing cells through the needle. The two diseases also need 'mein' to mark what is being distinguished.
+ OE: fine-needle aspiration cytology => bareek suee ke zariye khaliyat ke muainay
+ EC:  => bina atypia wali ;; bina atypia ke => mein ;; ke zariye => se khainch kar liye gaye
+### pubmedqa-9100537|UR [medical_term/h] The replacement omits aspiration, the step of drawing cells through the needle. The two diseases also need 'میں' to mark what is being distinguished.
+ OE: فائن نیڈل اسیپریشن سائٹولوجی => باریک سوئی کے ذریعے خلیات کے معائنے
+ EC:  => بغیر ایٹپیا والی ;; بغیر ایٹپیا کے => میں ;; کے ذریعے => سے کھینچ کر لیے گئے

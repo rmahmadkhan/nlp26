@@ -1,0 +1,768 @@
+### bioasq-5c57216e07647bbc4b000018|UR [meaning]
+ OR: کلینیکل ٹرائلز میں، H3 R اینtagonist CEP-26401 کا کگنیشن پر مثبت اثر ہوتا ہے، ہاں یا نہیں؟
+ ED: طبی آزمائش میں، H3 R مخالف دوا CEP-26401 کا قوتِ ادراک پر مثبت اثر ہوتا ہے، ہاں یا نہیں؟
+ OE: کلینیکل ٹرائلز => طبی آزمائش ;; اینtagonist => مخالف دوا ;; کگنیشن => قوتِ ادراک
+ EC: آزمائش => آزمائشوں
+ EN: In clinical trials, the H3 R antagonist CEP-26401 has a positive effect on cognition, yes or no?
+### bioasq-5e3c6e15b5b409ea53000023|UR [grammar]
+ OR: کیا ڈبل اسٹرینڈڈ ڈی این اے میں بریکس آئنائزنگ ریڈی ایشن سے متعلق ہیں؟
+ ED: کیا دو لڑیوں والا ڈی این اے میں بریکس آئنائزنگ شعاعوں سے متعلق ہیں؟
+ OE: ڈبل اسٹرینڈڈ => دو لڑیوں والا ;; ریڈی ایشن => شعاعوں
+ EC: والا => والے
+ EN: Are breaks in double stranded DNA associated with ionizing radiation?
+### bioasq-5e44c59848dab47f26000021|RU [medical_term]
+ OR: Kya tirilazad ko ischemic stroke ke ilaj ke liye istemal karna chahiye?
+ ED: Kya tirilazad ko dimaghi sharyan ki bandish ke falaj ke ilaj ke liye istemal karna chahiye?
+ OE: ischemic stroke => dimaghi sharyan ki bandish ke falaj
+ EC: dimaghi sharyan => dimagh ko khoon ;; bandish ke => na-kafi rasad se hone wale
+ EN: Should tirilazad be used for treatment of ischemic stroke?
+### bioasq-5e44c59848dab47f26000021|UR [medical_term]
+ OR: کیا ٹیریلازاد کو آئسکیمک اسٹروک کے علاج کے لیے استعمال کرنا چاہیے؟
+ ED: کیا ٹیریلازاد کو دماغی شریان کی بندش کے فالج کے علاج کے لیے استعمال کرنا چاہیے؟
+ OE: آئسکیمک اسٹروک => دماغی شریان کی بندش کے فالج
+ EC: دماغی شریان => دماغ کو خون ;; بندش کے => ناکافی رسد سے ہونے والے
+ EN: Should tirilazad be used for treatment of ischemic stroke?
+### bioasq-601d72e61cb411341a000039|RU [medical_term]
+ OR: Kya progeria aik autosomal recessive gene ki wajah se hoti hai?
+ ED: Kya qabl az waqt barhapa aik autosomal recessive gene ki wajah se hoti hai?
+ OE: progeria => qabl az waqt barhapa
+ EC: barhapa => barhape ki bimari
+ EN: Is progeria caused by an autosomal recessive gene?
+### bioasq-601d72e61cb411341a000039|UR [medical_term]
+ OR: کیا پروجیریا ایک آٹوسومل ریسسیسو جین کی وجہ سے ہوتی ہے؟
+ ED: کیا قبل از وقت بڑھاپا ایک آٹوسومل ریسسیسو جین کی وجہ سے ہوتی ہے؟
+ OE: پروجیریا => قبل از وقت بڑھاپا
+ EC: بڑھاپا => بڑھاپے کی بیماری
+ EN: Is progeria caused by an autosomal recessive gene?
+### bioasq-603291f21cb411341a000146|RU [medical_term]
+ OR: Kya saponins ko adjuvant ke tor par istemal kiya ja sakta hai?
+ ED: Kya saponins ko moawin dawa ke tor par istemal kiya ja sakta hai?
+ OE: adjuvant => moawin dawa
+ EC:  => mudafati ;; dawa => madde
+ EN: Can saponins be used as adjuvant?
+### bioasq-603291f21cb411341a000146|UR [medical_term]
+ OR: کیا ساپونینز کو ایڈجوانٹ کے طور پر استعمال کیا جا سکتا ہے؟
+ ED: کیا ساپونینز کو معاون دوا کے طور پر استعمال کیا جا سکتا ہے؟
+ OE: ایڈجوانٹ => معاون دوا
+ EC:  => مدافعتی ;; دوا => مادے
+ EN: Can saponins be used as adjuvant?
+### bioasq-6228b3553a8413c65300008b|UR [meaning]
+ OR: کیا سرکلر آر این اے آنکھوں کی بیماریوں میں شامل ہیں؟
+ ED: کیا سرکلر آر این اے آنکھ کی بیماری میں شامل ہیں؟
+ OE: آنکھوں => آنکھ ;; بیماریوں => بیماری
+ EC: آنکھ => آنکھوں ;; بیماری => بیماریوں
+ EN: Are circular RNAs implicated in diseases of the eye?
+### bioasq-627a6ef856bf9aee6f000020|RU [grammar]
+ OR: Kya lumbar puncture pehla test hai jo barhti hui intracranial pressure wale mareez par kiya jana chahiye?
+ ED: Kya lumbar puncture pehla test hai jo barhti hui khopri ke andar ke dabao wale mareez par kiya jana chahiye?
+ OE: intracranial pressure => khopri ke andar ke dabao
+ EC: barhti hui =>  ;;  => barhe hue
+ EN: Is lumbar puncture the first test that should be performed on a patient with increased intracranial pressure?
+### bioasq-627a6ef856bf9aee6f000020|UR [grammar]
+ OR: کیا لمبر پنکچر پہلا ٹیسٹ ہے جو بڑھتی ہوئی انٹراکرینیل پریشر والے مریض پر کیا جانا چاہئے؟
+ ED: کیا لمبر پنکچر پہلا ٹیسٹ ہے جو بڑھتی ہوئی کھوپڑی کے اندر کے دباؤ والے مریض پر کیا جانا چاہئے؟
+ OE: انٹراکرینیل پریشر => کھوپڑی کے اندر کے دباؤ
+ EC: بڑھتی ہوئی =>  ;;  => بڑھے ہوئے
+ EN: Is lumbar puncture the first test that should be performed on a patient with increased intracranial pressure?
+### medmcqa-03072fac-4647-4c94-816b-41a3e44a72a1|RU [grammar]
+ OR: Dastani daanton ki jadon ki calcification kab mukammal hoti hai:
+ ED: Dastani daanton ki jadon ki calcium ka jamna kab mukammal hoti hai:
+ OE: calcification => calcium ka jamna
+ EC: ki => mein ;; hoti hai: => hota hai?
+ EN: Calcification of roots of deciduous teeth is completed by:
+### medmcqa-03072fac-4647-4c94-816b-41a3e44a72a1|UR [grammar]
+ OR: دستانی دانتوں کی جڑوں کی کیلسیفکیشن کب مکمل ہوتی ہے؟
+ ED: دستانی دانتوں کی جڑوں کی کیلشیم کا جمنا کب مکمل ہوتی ہے؟
+ OE: کیلسیفکیشن => کیلشیم کا جمنا
+ EC: کی => میں ;; ہوتی => ہوتا
+ EN: Calcification of roots of deciduous teeth is completed by:
+### medmcqa-10050537-157e-47df-8995-ca68cd67467e|RU [grammar]
+ OR: Kaunsa anti-cholinergic dawa khoon dimagh ki had aur placenta se nahi guzarta?
+ ED: Kaunsa anti-cholinergic dawa khoon dimagh ki had aur aanwal se nahi guzarta?
+ OE: placenta => aanwal
+ EC: Kaunsa => Kaun si ;; guzarta? => guzarti?
+ EN: Which anti-cholinergic drug doesn't cross the blood brain barrier and placenta?
+### medmcqa-10050537-157e-47df-8995-ca68cd67467e|UR [grammar]
+ OR: کونسا اینٹی کولینرجک دوا خون دماغ کی حد اور پلیسنٹا سے نہیں گزرتا؟
+ ED: کونسا اینٹی کولینرجک دوا خون دماغی رکاوٹ اور أنول سے نہیں گزرتا؟
+ OE: دماغ کی حد => دماغی رکاوٹ ;; پلیسنٹا => أنول
+ EC: کونسا => کون سی ;; أنول => آنول ;; گزرتا؟ => گزرتی؟
+ EN: Which anti-cholinergic drug doesn't cross the blood brain barrier and placenta?
+### medmcqa-10b14133-7f8a-43dd-ab66-b0cfd0c784c2|RU [grammar]
+ OR: Neurocysticercosis ke kis marhalay mein koi edema nahi hota?
+ ED: Neurocysticercosis ke kis marhalay mein koi sojan nahi hota?
+ OE: edema => sojan
+ EC: hota? => hoti?
+ EN: In which stage of neurocysticercosis, there is no edema?
+### medmcqa-10b14133-7f8a-43dd-ab66-b0cfd0c784c2|UR [grammar]
+ OR: نیورو سسٹسرکوسس کے کس مرحلے میں کوئی ایڈیما نہیں ہوتا؟
+ ED: نیورو سسٹسرکوسس کے کس مرحلے میں کوئی سوجن نہیں ہوتا؟
+ OE: ایڈیما => سوجن
+ EC: ہوتا؟ => ہوتی؟
+ EN: In which stage of neurocysticercosis, there is no edema?
+### medmcqa-149f4170-803d-4034-acb3-776c0abd48b5|RU [medical_term]
+ OR: Anchorage yahan apply nahi ho raha:
+ ED: Sahara yahan apply nahi ho raha:
+ OE: Anchorage => Sahara
+ EC: Sahara => Anchorage
+ EN: Anchorage not being applied here:
+### medmcqa-149f4170-803d-4034-acb3-776c0abd48b5|UR [medical_term]
+ OR: انکریج یہاں اپلائی نہیں ہو رہا۔
+ ED: سہارا یہاں اپلائی نہیں ہو رہا۔
+ OE: انکریج => سہارا
+ EC: سہارا => انکریج
+ EN: Anchorage not being applied here:
+### medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|RU [medical_term]
+ OR: Woh khubi jo herpes zoster ko doosri vesiculo butlous eruptions se mukhtalif karti hai woh hai
+ ED: Woh khubi jo chambal ko doosre aable daar daanon se mukhtalif karti hai woh hai
+ OE: herpes zoster => chambal ;; doosri vesiculo butlous eruptions => doosre aable daar daanon
+ EC: chambal => herpes zoster
+ EN: The feature that distinguishes herpes zoster from other 
+vesiculo butlous eruptions is
+### medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|UR [medical_term]
+ OR: وہ خوبی جو ہرپیس زوسٹر کو دوسری وسی کیولو بٹلس ایروپشنز سے مختلف کرتی ہے وہ ہے
+ ED: وہ خوبی جو چبل کو دوسرے آبلے دار دانوں سے مختلف کرتی ہے وہ ہے
+ OE: ہرپیس زوسٹر => چبل ;; دوسری وسی کیولو بٹلس ایروپشنز => دوسرے آبلے دار دانوں
+ EC: چبل => ہرپیس زوسٹر
+ EN: The feature that distinguishes herpes zoster from other 
+vesiculo butlous eruptions is
+### medmcqa-20f29076-98f9-479b-a77b-96fae28d5689|RU [grammar]
+ OR: Ek 48 saal ki khatoon seizure, baar baar khoon aana peshab mein aur baen taraf pait ke dard ke saath paish hoti hai. Pait ka CT scan dikhata hai baen taraf perinephric hematoma ke saath 3 cm ka angiomyolipoma aur kai right kidney ke angiomyolipoma jo 1.5 se 6.5 cm ke darmiyan hain. Sab se mumkin tashkhees kya hogi?
+ ED: Ek 48 saal ki khatoon daura, baar baar khoon aana peshab mein aur baen taraf pait ke dard ke saath paish hoti hai. Pait ka CT scan dikhata hai baen taraf perinephric hematoma ke saath 3 cm ka angiomyolipoma aur kai right kidney ke angiomyolipoma jo 1.5 se 6.5 cm ke darmiyan hain. Sab se mumkin tashkhees kya hogi?
+ OE: seizure, => daura,
+ EC: daura, => daure, peshab mein ;; aana peshab mein => aane
+ EN: A 48 years old female presents with seizure, recurrent gross hematuria and left flank abdominal pain. Abdominal CT reveals left perinephric hematoma with 3 cm angiomyolipoma along with multiple right renal angiomyolipoma measuring 1.5 to 6.5 cm. What would be the most probable diagnosis?
+### medmcqa-22bc4a41-38a8-42cd-b629-a88bb7745260|RU [grammar]
+ OR: Endometriotic lesions mein, histology iska numayan karti hai:
+ ED: Endometriotic lesions mein, baftiyat iska numayan karti hai:
+ OE: histology => baftiyat
+ EC: iska => in ki kis khususiyaat ko ;; hai: => hai?
+ EN: In endometriotic lesions, histology represents its:
+### medmcqa-23d97589-5dbe-4c51-b3ff-3d102f13d781|RU [spelling]
+ OR: Sub-center ke liye Crude Birth Rate 20 hai. Sub-center mein kitni hamila auratain registered hain?
+ ED: Zeeli markaz ke liye khaam sharah e pedaish 20 hai. zeeli markaz mein kitni hamila auratain registered hain?
+ OE: Sub-center => Zeeli markaz ;; Crude Birth Rate => khaam sharah e pedaish ;; Sub-center => zeeli markaz
+ EC: zeeli => Zeeli
+ EN: Crude Bih rate for a sub-center is 20. What the number of pregnant woman registered in sub-center?
+### medmcqa-292be6a1-f5da-4d67-8ae1-ae4d05a5f4a4|RU [grammar]
+ OR: Post parotidectomy, mareez ko shaving karte waqt sunpan mehsoos hota hai. Kaun si nerve mutasir hui thi?
+ ED: Post parotidectomy, mareez ko shaving karte waqt sunpan mehsoos hota hai. Kaun si asab mutasir hui thi?
+ OE: nerve => asab
+ EC: si => sa ;; hui thi? => hua tha?
+ EN: Post parotidectomy, patient feels numb while shaving. Which nerve was involved ?
+### medmcqa-292be6a1-f5da-4d67-8ae1-ae4d05a5f4a4|UR [grammar]
+ OR: پوسٹ پیروٹڈیکٹومی، مریض کو شیونگ کرتے وقت سنپن محسوس ہوتا ہے۔ کون سی نرو متاثر ہوئی تھی؟
+ ED: پوسٹ پیروٹڈیکٹومی، مریض کو شیونگ کرتے وقت سنپن محسوس ہوتا ہے۔ کون سی عصب متاثر ہوئی تھی؟
+ OE: نرو => عصب
+ EC: سی => سا ;; ہوئی تھی؟ => ہوا تھا؟
+ EN: Post parotidectomy, patient feels numb while shaving. Which nerve was involved ?
+### medmcqa-338105fa-a46d-440e-8d92-a1cf4b8ff075|RU [grammar]
+ OR: Ek mareez dast ki wajah se pani ki kami ka shikar hai. Is surat mein kaun sa intravenous dawa istemal ki jati hai?
+ ED: Ek mareez dast ki wajah se pani ki kami ka shikar hai. Is surat mein kaun sa wareedi dawa istemal ki jati hai?
+ OE: intravenous => wareedi
+ EC: sa => si
+ EN: A patient is suffering from dehydration secondary to diarrhea. Which of the following intravenous agent is used in this case?
+### medmcqa-363aca43-6b66-4640-9cfe-93057f5c50f1|RU [medical_term]
+ OR: Acute attack of angina mein nitrates ka major mechanism of action hai:
+ ED: Acute attack of dard-e-dil mein nitrates ka major mechanism of action hai:
+ OE: angina => dard-e-dil
+ EC: dard-e-dil => angina
+ EN: Major mechanism of action of nitrates in acute attack of angina is:
+### medmcqa-363aca43-6b66-4640-9cfe-93057f5c50f1|UR [grammar]
+ OR: Acute attack of angina میں nitrates کا major mechanism of action ہے:
+ ED: اینجائنا کے شدید دورے میں nitrates کا major اثر کرنے کا طریقہ ہے:
+ OE: Acute attack of angina => اینجائنا کے شدید دورے ;; mechanism of action => اثر کرنے کا طریقہ
+ EC: کا major => کے ;;  => بنیادی ;;  => یہ
+ EN: Major mechanism of action of nitrates in acute attack of angina is:
+### medmcqa-36b43626-f928-486f-b724-abecea127f62|RU [medical_term]
+ OR: Ek surgeon ne carcinoma cecum ke mareez ka operation karne ka faisla kiya hai aur midline laparotomy approach ke zariye right hemicolectomy perform karni hai. Aapko mareez ke operation ke liye tayyari karne ki hidayat di gayi hai. Aap kya karenge?
+ ED: Ek jarrah ne cecum ke cancer ke mareez ka operation karne ka faisla kiya hai aur pait ke darmiyani cheere approach ke zariye right hemicolectomy perform karni hai. Aapko mareez ke operation ke liye tayyari karne ki hidayat di gayi hai. Aap kya karenge?
+ OE: surgeon => jarrah ;; carcinoma =>  ;;  => ke cancer ;; midline laparotomy => pait ke darmiyani cheere
+ EC: cancer => carcinoma ;; approach => 
+ EN: A surgeon decides to operate a patient of carcinoma cecum and perform a right hemicolectomy through a midline laparotomy approach. You have been instructed to prepare the pas of the patient for surgery. What will you do?
+### medmcqa-36b43626-f928-486f-b724-abecea127f62|UR [medical_term]
+ OR: ایک سرجن نے کارسینوما سیکم کے مریض کا آپریشن کرنے کا فیصلہ کیا ہے اور مڈ لائن لیپاروٹمی اپروچ کے ذریعے رائٹ ہیمیکولیکٹمی پرفارم کرنی ہے۔ آپ کو مریض کے آپریشن کے لیے تیاری کرنے کی ہدایت دی گئی ہے۔ آپ کیا کریں گے؟
+ ED: ایک جراح نے سیکم کے کینسر کے مریض کی جراحی کرنے کا فیصلہ کیا ہے اور پیٹ کے درمیانی چیرے اپروچ کے ذریعے رائٹ ہیمیکولیکٹمی پرفارم کرنی ہے۔ آپ کو مریض کی جراحی کے لیے تیاری کرنے کی ہدایت دی گئی ہے۔ آپ کیا کریں گے؟
+ OE: سرجن => جراح ;; کارسینوما =>  ;;  => کینسر کے ;; کا آپریشن => کی جراحی ;; مڈ لائن لیپاروٹمی => پیٹ کے درمیانی چیرے ;; کے آپریشن => کی جراحی
+ EC: کینسر => کارسینوما ;; اپروچ => 
+ EN: A surgeon decides to operate a patient of carcinoma cecum and perform a right hemicolectomy through a midline laparotomy approach. You have been instructed to prepare the pas of the patient for surgery. What will you do?
+### medmcqa-36d24064-1c75-4653-b660-a5fe2379c9b7|UR [grammar]
+ OR: ۳۲ ہفتے کی حمل میں شکر کی مریض اور NST نان ری ایکٹیو ہے۔ اگلا قدم کیا ہونا چاہیے؟
+ ED: ۳۲ ہفتے کی حمل میں ذیابیطس کی مریض اور NST نان ری ایکٹیو ہے۔ اگلا قدم کیا ہونا چاہیے؟
+ OE: شکر => ذیابیطس
+ EC: کی => کے ;; میں => والی ;; مریض اور => مریضہ کا
+ EN: A 32 weeks pregnant diabetic female with NST non reactive. What should be done next?
+### medmcqa-3b566437-e44a-4c6a-a0e1-973042e5819c|UR [grammar]
+ OR: فائبرز جو سیدھا پرکنجے سیل آف سیریبلم تک پہنچتی ہیں، وہ ان میں سے کس سے نکلتی ہیں:
+ ED: فائبرز جو سیدھا پرکنجے سیل آف چھوٹے دماغ تک پہنچتی ہیں، وہ ان میں سے کس سے نکلتی ہیں:
+ OE: سیریبلم => چھوٹے دماغ
+ EC:  => چھوٹے دماغ کے ;; آف چھوٹے دماغ => 
+ EN: Fibers reaching directly to Purkinje cell of cerebellum arise from which of the following:
+### medmcqa-3f5b3234-71dc-4d1e-a1fe-265407c17c5a|RU [meaning]
+ OR: Diabetes mellitus mein congenital diseases ke baare mein sab sahi hain siwaye:
+ ED: Ziyabetes mein pidaishi bimari ke baare mein sab sahi hain siwaye:
+ OE: Diabetes mellitus => Ziyabetes ;; congenital diseases => pidaishi bimari
+ EC: bimari => bimariyon
+ EN: True about congenital diseases in diabetes mellitus is all except:
+### medmcqa-3f5b3234-71dc-4d1e-a1fe-265407c17c5a|UR [meaning]
+ OR: Diabetes mellitus میں congenital diseases کے بارے میں سب صحیح ہیں سوائے:
+ ED: ذیابیطس میں پیدائشی بیماری کے بارے میں سب صحیح ہیں سوائے:
+ OE: Diabetes mellitus => ذیابیطس ;; congenital diseases => پیدائشی بیماری
+ EC: بیماری => بیماریوں
+ EN: True about congenital diseases in diabetes mellitus is all except:
+### medmcqa-40a0dd3c-a176-4669-964e-5583d3917c4d|UR [spelling]
+ OR: Pyrexia of unknown origin کی تعریف میں سب شامل ہیں سِواے:
+ ED: نا معلوم وجہ کے بخار کی تعریف میں سب شامل ہیں سِواے:
+ OE: Pyrexia of unknown origin => نا معلوم وجہ کے بخار
+ EC: سِواے: => سوائے:
+ EN: The definition of pyrexia of unknown origin includes all except:
+### medmcqa-4566acfa-b637-4b16-9602-b7b88e4012d2|RU [spelling]
+ OR: Larkhiyon mein precocious puberty ke liye pasandeeda dawa kya hai?
+ ED: Larkhiyon mein qabal az waqt balooghat ke liye pasandeeda dawa kya hai?
+ OE: precocious puberty => qabal az waqt balooghat
+ EC: Larkhiyon => Larkiyon ;; qabal => qabl
+ EN: What is the drug of choice for precocious pubey in girls?
+### medmcqa-460ac269-4f1c-4305-b286-b5fd124289f8|UR [medical_term]
+ OR: ان میں سے کون سی سیفالومیٹرک اینالیسز اینٹیروپوسٹیریر جب ڈس پلاسیا کی شدت کا پتہ نہیں دیتی؟
+ ED: ان میں سے کون سی سیفالومیٹرک اینالیسز آگے سے پیچھے کی طرف جب ڈس پلاسیا کی شدت کا پتہ نہیں دیتی؟
+ OE: اینٹیروپوسٹیریر => آگے سے پیچھے کی طرف
+ EC: آگے سے پیچھے => اگلے پچھلے محور میں جبڑے ;; طرف جب => 
+ EN: Which of the following cephalometric analysis does not reveal the severity of anteroposterior jaw dysplasia?
+### medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|RU [grammar]
+ OR: Esophageal varices bleeding mein, in mein se konsa istemal nahi hota?
+ ED: Esophageal varices khoon behne mein, in mein se konsa istemal nahi hota?
+ OE: bleeding => khoon behne
+ EC:  => se ;;  => ki surat ;; konsa => kaun sa
+ EN: In esophageal varices bleeding, which of the following is not used?
+### medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|UR [grammar]
+ OR: ایسوفیجیل ویرائسس بلیڈنگ میں، ان میں سے کون سا استعمال نہیں ہوتا؟
+ ED: ایسوفیجیل ویرائسس خون بہنے میں، ان میں سے کون سا استعمال نہیں ہوتا؟
+ OE: بلیڈنگ => خون بہنے
+ EC:  => سے ;;  => کی صورت
+ EN: In esophageal varices bleeding, which of the following is not used?
+### medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|RU [medical_term]
+ OR: JVP mein C wave ki wajah
+ ED: Gardan ki wareed ke dabao mein C wave ki wajah
+ OE: JVP => Gardan ki wareed ke dabao
+ EC: Gardan ki => Wadaji
+ EN: C wave in JVP due to
+### medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|UR [medical_term]
+ OR: JVP میں C wave کی وجہ
+ ED: گردن کی ورید کے دباؤ میں C wave کی وجہ
+ OE: JVP => گردن کی ورید کے دباؤ
+ EC: گردن کی => وداجی
+ EN: C wave in JVP due to
+### medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|RU [medical_term]
+ OR: Larynx ka cartilage kis cheez se taraqqi karta hai:
+ ED: Halaq ki kurkuri haddi kis cheez se taraqqi karta hai:
+ OE: Larynx ka cartilage => Halaq ki kurkuri haddi
+ EC: Halaq ki kurkuri haddi => Hanjare ka ghuzroof ;; taraqqi karta => banta
+ EN: Cartilage of larynx are developed from:
+### medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|UR [medical_term]
+ OR: Larynx کا cartilage کس چیز سے ترقی کرتا ہے:
+ ED: حلق کی کرکری ہڈی کس چیز سے ترقی کرتا ہے:
+ OE: Larynx کا cartilage => حلق کی کرکری ہڈی
+ EC: حلق کی کرکری ہڈی => حنجرے کا غضروف ;; ترقی کرتا => بنتا
+ EN: Cartilage of larynx are developed from:
+### medmcqa-4f2920dd-315c-4f5a-9208-80a4c443ceab|RU [grammar]
+ OR: Ek 50 saal ki aurat, jise bronchial asthma ki tashkhis pehle se hai, AIIMS emergency mein shiddat bhari saans ki takleef, paseena aana aur wheezing ki shikayat ke saath pesh hui. Jaanch par pata chala ke mareez hosh mein hai, saans ki raftaar 30 dafa har minute, khoon ka dabao 96/64 mm Hg aur pulse ki raftaar 144 dafa har minute hai. Ek aerial blood gas analysis mein pH 7.2, pO2 50 mm Hg aur pCO2 70 mm Hg paya gaya. Aap mareez ka ilaaj kaise karenge?
+ ED: Ek 50 saal ki aurat, jise dama ki tashkhis pehle se hai, AIIMS hungami shobay mein shiddat bhari saans ki takleef, paseena aana aur sain sain ki awaz ki shikayat ke saath pesh hui. Jaanch par pata chala ke mareez hosh mein hai, saans ki raftaar 30 dafa har minute, khoon ka dabao 96/64 mm Hg aur nabz ki raftaar 144 dafa har minute hai. Ek arterial blood gas test mein pH 7.2, pO2 50 mm Hg aur pCO2 70 mm Hg paya gaya. Aap mareez ka ilaaj kaise karenge?
+ OE: bronchial asthma => dama ;; emergency => hungami shobay ;; wheezing => sain sain ki awaz ;; pulse => nabz ;; aerial => arterial ;; analysis => test
+ EC:  => ke
+ EN: A 50 years old lady, who has a known diagnosis of bronchial asthma, presented to the AIIMS emergency with complaints of severe breathlessness, diaphoresis and wheezing. On examination, you find that the patient is conscious with a respiratory rate of 30 per minute, blood pressure of 96/64 mm Hg and a pulse rate of 144 per minute. An aerial blood gas analysis showed a pH of 7.2, p02 of 50 mm Hg and pCO, of 70 mm Hg. How will you manage the patient?
+### medmcqa-514ac65d-87cb-47b7-b8b0-ffc36253753f|RU [grammar]
+ OR: In mein se kaunsi technique zubaan ko post pharyngeal deewar se door karne ke liye istemal ki jati hai?
+ ED: In mein se kaunsi tariqa-e-kaar zubaan ko halaq ki pichhli deewar deewar se door karne ke liye istemal ki jati hai?
+ OE: technique => tariqa-e-kaar ;; post pharyngeal => halaq ki pichhli deewar
+ EC: kaunsi => kaunsa ;; deewar =>  ;; ki jati => kiya jata
+ EN: Which of the following technique is used to move tongue away from post pharyngeal wall
+### medmcqa-52e11926-2d45-4bbd-aa2d-f1c4cf6e4682|RU [other]
+ OR: Zabaani cancer ke sab se zyada khatrey wale afraad
+ ED: Zabaani sartan ke sab se zyada khatrey wale afraad
+ OE: cancer => sartan
+ EC: Zabaani => Munh ke
+ EN: Persons with the greatest risk of oral cancer
+### medmcqa-639123bc-8fe4-40b6-966d-a564fb9c9dd7|RU [medical_term]
+ OR: Lead zeharat mein, heme biosynthetic pathway ke kuch enzymes ki rokawat hoti hai. Iska asar khoon mein kis maddah ke jama hone se zahir hota hai?
+ ED: Seese ke zahar mein, heme biosynthetic pathway ke kuch enzymes ki rokawat hoti hai. Iska asar khoon mein kis maddah ke jama hone se zahir hota hai?
+ OE: Lead zeharat => Seese ke zahar
+ EC: ke zahar => se hone wali zehreeli kaifiyat ;; maddah => madde
+ EN: In lead poisoning, there is an inhibition of some of the enzymes of the heme biosynthetic pathway. This is reflected by the accumulation of what substance in blood?
+### medmcqa-65819e7c-73c5-4f7e-bed7-9a8d74c207ac|RU [meaning]
+ OR: Surgery ke baad, surgeon ne intern se kaha ke Foley catheter hata de lekin wo nahi kar saka. Surgeon ne khud Foley catheter hatane ki koshish ki lekin wo kamyab nahi hua. Agla kya karna chahiye?
+ ED: Jarrahi ke baad, jarrah ne house surgeon se kaha ke Foley catheter hata de lekin wo nahi kar saka. jarrah ne khud Foley catheter hatane ki koshish ki lekin wo kamyab nahi hua. Agla kya karna chahiye?
+ OE: Surgery => Jarrahi ;;  => jarrah ne house ;; ne intern =>  ;; Surgeon => jarrah
+ EC: house surgeon => intern ;; jarrah => Jarrah
+ EN: After a surgery, the surgeon asked the intern to remove the Foley's catheter but he could not do it. The surgeon himself tried to remove the Foley's catheter but he was unsuccessful. What should be done next?
+### medmcqa-65819e7c-73c5-4f7e-bed7-9a8d74c207ac|UR [meaning]
+ OR: سرجری کے بعد، سرجن نے انٹرن سے کہا کہ Foley کیتھیٹر ہٹا دے لیکن وہ نہیں کر سکا۔ سرجن نے خود Foley کیتھیٹر ہٹانے کی کوشش کی لیکن وہ کامیاب نہیں ہوا۔ اگلا کیا کرنا چاہیے؟
+ ED: جراحی کے بعد، جراح نے ہاؤس سرجن سے کہا کہ Foley کیتھیٹر ہٹا دے لیکن وہ نہیں کر سکا۔ جراح نے خود Foley کیتھیٹر ہٹانے کی کوشش کی لیکن وہ کامیاب نہیں ہوا۔ اگلا کیا کرنا چاہیے؟
+ OE: سرجری => جراحی ;;  => جراح نے ہاؤس ;; نے انٹرن =>  ;; سرجن => جراح
+ EC: ہاؤس سرجن => انٹرن
+ EN: After a surgery, the surgeon asked the intern to remove the Foley's catheter but he could not do it. The surgeon himself tried to remove the Foley's catheter but he was unsuccessful. What should be done next?
+### medmcqa-6e531ec3-8023-4ebd-b746-d9f8c48af9cd|RU [medical_term]
+ OR: Ghair radiographic tareeqa baraye taayun-e-lambai-e-kaam:
+ ED: Ghair shuaai tareeqa baraye taayun-e-lambai-e-kaam:
+ OE: radiographic => shuaai
+ EC: Ghair shuaai tareeqa baraye taayun-e-lambai-e-kaam: => X-ray ke baghair taayun-e-lambai-e-kaam ka tareeqa:
+ EN: Non radiographic method of working length determination:
+### medmcqa-6eb7d429-53f8-4d51-b861-81ab063b0973|RU [grammar]
+ OR: Resin daant:
+ ED: Raal daant:
+ OE: Resin => Raal
+ EC:  => ke
+ EN: Resin teeth:
+### medmcqa-6ec2995f-3b3d-495c-8768-98368ad2b08d|RU [grammar]
+ OR: In mein se konsa PPE (Personal Protective Equipment) sab se pehle utara jata hai?
+ ED: In mein se konsa zaati hifazati samaan (zaati hifazati samaan) sab se pehle utara jata hai?
+ OE: PPE (Personal Protective Equipment) => zaati hifazati samaan (zaati hifazati samaan)
+ EC: (zaati hifazati samaan) => 
+ EN: Which of the following PPE (Personal Protective Equipment) is removed first?
+### medmcqa-6ec2995f-3b3d-495c-8768-98368ad2b08d|UR [grammar]
+ OR: ان میں سے کون سا PPE (Personal Protective Equipment) سب سے پہلے اتارا جاتا ہے؟
+ ED: ان میں سے کون سا ذاتی حفاظتی سامان (ذاتی حفاظتی سامان) سب سے پہلے اتارا جاتا ہے؟
+ OE: PPE (Personal Protective Equipment) => ذاتی حفاظتی سامان (ذاتی حفاظتی سامان)
+ EC: (ذاتی حفاظتی سامان) => 
+ EN: Which of the following PPE (Personal Protective Equipment) is removed first?
+### medmcqa-72d687b1-942c-421b-9ba3-e6bc9312161e|RU [medical_term]
+ OR: Cleft lip non-union ki wajah se hota hai
+ ED: Kate hue hont non-union ki wajah se hota hai
+ OE: Cleft lip => Kate hue hont
+ EC: Kate hue hont => Hont ka paidaishi shigaf
+ EN: Cleft lip is due to non-union of
+### medmcqa-72d687b1-942c-421b-9ba3-e6bc9312161e|UR [medical_term]
+ OR: کلیفت لپ نان یونین کی وجہ سے ہوتا ہے۔
+ ED: کٹے ہوئے ہونٹ نان یونین کی وجہ سے ہوتا ہے۔
+ OE: کلیفت لپ => کٹے ہوئے ہونٹ
+ EC: کٹے ہوئے =>  ;;  => کا پیدائشی شگاف
+ EN: Cleft lip is due to non-union of
+### medmcqa-756277e4-4420-466e-adee-3aee112a7b69|RU [medical_term]
+ OR: Imtehaan mein 18 maheene ke bache ki dono aankhon mein andar ki taraf murawwat hai, in mein se kaunsa test karna chahiye?
+ ED: Imtehaan mein 18 maheene ke bache ki dono aankhon mein andar ki taraf murawwat hai, in mein se kaunsa moaayna karna chahiye?
+ OE: test => moaayna
+ EC: Imtehaan => Moaayne ;; aankhon mein => aankhen ;; murawwat hai, in => muri hui hain. In ;; moaayna => test
+ EN: on examination 18 month old child has inward detion of both eyes, which of the following test should be done?
+### medmcqa-756277e4-4420-466e-adee-3aee112a7b69|UR [medical_term]
+ OR: امتحان میں 18 مہینے کے بچے کی دونوں آنکھوں میں اندر کی طرف مڑوّت ہے، ان میں سے کون سا ٹیسٹ کرنا چاہیے؟
+ ED: امتحان میں 18 مہینے کے بچے کی دونوں آنکھوں میں اندر کی طرف مڑوّت ہے، ان میں سے کون سا معائنہ کرنا چاہیے؟
+ OE: ٹیسٹ => معائنہ
+ EC: امتحان => معائنے ;; آنکھوں میں => آنکھیں ;; مڑوّت ہے، => مڑی ہوئی ہیں۔ ;; معائنہ => ٹیسٹ
+ EN: on examination 18 month old child has inward detion of both eyes, which of the following test should be done?
+### medmcqa-78cde0de-1205-4bcb-a646-992a909fd268|RU [spelling]
+ OR: 2012 ke data ke mutabiq abadi ke liye neonatal mortality rate ka hisaab lagayen. Neonatal mautain ki tadaad- 450, stillbirths ki tadaad- 212, zinda paida honay walon ki kul tadaad- 12,450.
+ ED: 2012 ke data ke mutabiq abadi ke liye nawazaida bachon ki sharah amwaat ka hisaab lagayen. nauzaida bachon ki mauton ki tadaad- 450, murda paidaish ki tadaad- 212, zinda paida honay walon ki kul tadaad- 12,450.
+ OE: neonatal mortality rate => nawazaida bachon ki sharah amwaat ;; Neonatal mautain => nauzaida bachon ki mauton ;; stillbirths => murda paidaish
+ EC: nawazaida => nauzaida ;; nauzaida => Nauzaida
+ EN: Calculate the neonatal moality rate for a population according to the data of 2012. Number of neonatal deaths- 450, number of stillbihs-212, total number of live bihs-12,450.
+### medmcqa-79c95aee-a0ff-4f7a-8a3f-2228f0ca66ce|RU [medical_term]
+ OR: In mein se konsa "guided tissue regeneration" amal mein bio-degradable membrane ke tor par istemal hota hai?
+ ED: In mein se konsa "guided tissue regeneration" amal mein khud tehleel hone wali jhilli ke tor par istemal hota hai?
+ OE: bio-degradable membrane => khud tehleel hone wali jhilli
+ EC:  => ke ;; khud => hayati amal se
+ EN: Which of the following is used as a bio-degradable membrane in "guided tissue regeneration" process?
+### medmcqa-79c95aee-a0ff-4f7a-8a3f-2228f0ca66ce|UR [medical_term]
+ OR: ان میں سے کون سا "guided tissue regeneration" عمل میں بایو ڈیگریڈیبل میمبرین کے طور پر استعمال ہوتا ہے؟
+ ED: ان میں سے کون سا "guided tissue regeneration" عمل میں خود تحلیل ہونے والی جھلی کے طور پر استعمال ہوتا ہے؟
+ OE: بایو ڈیگریڈیبل میمبرین => خود تحلیل ہونے والی جھلی
+ EC:  => کے ;; خود => حیاتیاتی طور پر
+ EN: Which of the following is used as a bio-degradable membrane in "guided tissue regeneration" process?
+### medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|RU [medical_term]
+ OR: Woh dawa jo laryngospasm ke ilaaj ke liye istemal hoti hai wo hai
+ ED: Woh dawa jo halq ke jakrao ke ilaaj ke liye istemal hoti hai wo hai
+ OE: laryngospasm => halq ke jakrao
+ EC: halq => hanjare ;; jakrao => tashannuj ;; hai wo hai => hai, woh hai:
+ EN: The drug which is used to treat laryngospasm is
+### medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|UR [medical_term]
+ OR: وہ دوا جو لارنگوسپاسم کے علاج کے لیے استعمال ہوتی ہے وہ ہے؟
+ ED: وہ دوا جو حلق کے جکڑاؤ کے علاج کے لیے استعمال ہوتی ہے وہ ہے؟
+ OE: لارنگوسپاسم => حلق کے جکڑاؤ
+ EC: حلق => حنجرے ;; جکڑاؤ => تشنج ;; ہے => ہے، ;; ہے؟ => ہے:
+ EN: The drug which is used to treat laryngospasm is
+### medmcqa-a861b551-1fc4-4b04-a719-def8b4d7810e|RU [medical_term]
+ OR: Tweed ke mutabiq neeche ke incisors ko 1° labially jhukane se arch ki lambai mein izafa hota hai
+ ED: Tweed ke mutabiq neeche ke samne ke daant ko 1° labially jhukane se arch ki lambai mein izafa hota hai
+ OE: incisors => samne ke daant
+ EC: neeche => nichle jabre ;; samne ke daant => kaatne wale daanton ;; hai => hai:
+ EN: According to Tweed inclination of lower incisors by 1° labially increases the arch length by
+### medmcqa-a861b551-1fc4-4b04-a719-def8b4d7810e|UR [medical_term]
+ OR: Tweed کے مطابق نیچے کے incisors کو 1° labially جھکانے سے arch کی لمبائی میں اضافہ ہوتا ہے۔
+ ED: Tweed کے مطابق نیچے کے سامنے کے دانت کو 1° labially جھکانے سے دانتوں کی محراب کی لمبائی میں اضافہ ہوتا ہے۔
+ OE: incisors => سامنے کے دانت ;; arch => دانتوں کی محراب
+ EC: نیچے => نچلے جبڑے ;; سامنے کے دانت => کاٹنے والے دانتوں ;; ہے۔ => ہے:
+ EN: According to Tweed inclination of lower incisors by 1° labially increases the arch length by
+### medmcqa-b3554a03-5d0e-42ef-8033-6b3062193ae1|UR [medical_term]
+ OR: کملا ۴ سال کی عمر میں ایمرجنسی میں ہلکی سانس کی تکلیف کے ساتھ پیش ہوئی۔ لارنگوسکوپی پر اسے لارینکس کے کئی جووینائل پیپیلومیٹوسس تشخیص ہوئی۔ اگلا علاج کیا ہے؟
+ ED: کملا ۴ سال کی عمر میں ہنگامی شعبے میں ہلکی سانس کی تکلیف کے ساتھ پیش ہوئی۔ لارنگوسکوپی پر اسے حلق کے کئی جووینائل پیپیلومیٹوسس تشخیص ہوئی۔ اگلا علاج کیا ہے؟
+ OE: ایمرجنسی => ہنگامی شعبے ;; لارینکس => حلق
+ EC: اسے حلق => اس ;; کئی => حنجرے میں متعدد زوائد والی ;;  => کی
+ EN: Kamla 4 yrs of age presented in emergency with mild respiratory "stress. On laryngoscopy she was diagnosed to have multiple juvenile papilomatosis of the larynx. Next line of management is -
+### medmcqa-b3c00c97-b6ca-4475-95e2-42343c8959cc|UR [grammar]
+ OR: امونائزیشن جو تباہی کے بعد مددگار ہو سکتی ہے شامل ہے۔
+ ED: تطعیم جو تباہی کے بعد مددگار ہو سکتی ہے شامل ہے۔
+ OE: امونائزیشن => تطعیم
+ EC: تطعیم جو =>  ;; سکتی ہے => سکنے والی تطعیم میں کیا ;; ہے۔ => ہے؟
+ EN: Immunization that could help post-disaster includes
+### medmcqa-b4bc58aa-2cda-4903-9111-bb1517f8513b|RU [grammar]
+ OR: Falx cerebri ki calcification dekhi jati hai:
+ ED: Falx cerebri ki calcium ka jamna dekhi jati hai:
+ OE: calcification => calcium ka jamna
+ EC: ki => mein ;; dekhi jati => dekha jata
+ EN: Calcification of falx cerebrl is seen in:
+### medmcqa-b4bc58aa-2cda-4903-9111-bb1517f8513b|UR [grammar]
+ OR: فالکس سیریبری کی کیلسیفیکیشن دیکھی جاتی ہے:
+ ED: فالکس سیریبری کی کیلشیم کا جمنا دیکھی جاتی ہے:
+ OE: کیلسیفیکیشن => کیلشیم کا جمنا
+ EC: کی => میں ;; دیکھی جاتی => دیکھا جاتا
+ EN: Calcification of falx cerebrl is seen in:
+### medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|RU [medical_term]
+ OR: Garre ki osteomyelitis ke tamam bayanat durust hain siwaye:
+ ED: Garre ki haddi ke infection ke tamam bayanat durust hain siwaye:
+ OE: osteomyelitis => haddi ke infection
+ EC: haddi => osteomyelitis ;; infection ke => bare mein
+ EN: Garre's osteomyelitis all statements are true except:
+### medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|UR [medical_term]
+ OR: گرے کی اوسٹیومیلیٹس کے تمام بیانات درست ہیں سوائے:
+ ED: گرے کی ہڈی کے انفیکشن کے تمام بیانات درست ہیں سوائے:
+ OE: اوسٹیومیلیٹس => ہڈی کے انفیکشن
+ EC: ہڈی => اوسٹیومیلیٹس ;; انفیکشن کے => بارے میں
+ EN: Garre's osteomyelitis all statements are true except:
+### medmcqa-bed477a6-5416-4f65-9859-e454fa02adbc|RU [grammar]
+ OR: Post-disaster period mein epidemic sirf in mein se sab ke sabab ban sakta hai siwaye
+ ED: Post-disaster period mein waba sirf in mein se sab ke sabab ban sakta hai siwaye
+ OE: epidemic => waba
+ EC: waba sirf in => darj zail ;; ke => waba ka ;; sakta hai siwaye => sakte hain, siwaye:
+ EN: All of the following can cause epidemic in post-disaster period except
+### medmcqa-bf8d5b76-bda5-4221-95ef-d536c00c24ee|RU [grammar]
+ OR: Ek 6 maheenay ka bacha 'diarrhoea clinic' unit mein kuch dehydration ke saath paish hota hai. Diarrhea paida karne wala sab se mumkin organism hai –
+ ED: Ek 6 maheenay ka bacha 'dast matab' unit mein kuch pani ki kami ke saath paish hota hai. dast paida karne wala sab se mumkin jarthuma hai –
+ OE: 'diarrhoea clinic' => 'dast matab' ;; dehydration => pani ki kami ;; Diarrhea => dast ;; organism => jarthuma
+ EC:  => ke ;;  => ke ;; dast => Dast ;; jarthuma => jarsooma
+ EN: A 6–month–old infant presents to the 'diarrhoea clinic' unit with some dehydration. The most likely organism causing diarrhea is –
+### medmcqa-c0991329-cb18-490a-b032-579c7331ffad|RU [grammar]
+ OR: Mandible ke solitary langerhans histiocytoma ka ilaj hai by
+ ED: Nichlay jabray ke solitary langerhans histiocytoma ka ilaj hai by
+ OE: Mandible => Nichlay jabray
+ EC: langerhans => Langerhans ;; hai by => kis tareeqay se kiya jata hai?
+ EN: Treatment of solitary langerhans histiocytoma of mandible is by
+### medmcqa-c0991329-cb18-490a-b032-579c7331ffad|UR [grammar]
+ OR: منڈیبل کے سولیٹری لانگئرہانس ہسٹیوسائٹوما کا علاج ہے بائی
+ ED: نچلے جبڑے کے سولیٹری لانگئرہانس ہسٹیوسائٹوما کا علاج ہے بائی
+ OE: منڈیبل => نچلے جبڑے
+ EC: ہے بائی => کس طریقے سے کیا جاتا ہے؟
+ EN: Treatment of solitary langerhans histiocytoma of mandible is by
+### medmcqa-d061fd99-52bd-470b-a2c6-09b66b66cc8b|RU [grammar]
+ OR: Ek halat jahan facial aur lingual plate par interdental haddiyan kho jati hain, bina radicular haddiyan ke shamil hone ke:
+ ED: Ek halat jahan facial aur lingual plate par danton ke darmiyan ki haddi kho jati hain, bina radicular haddiyan ke shamil hone ke:
+ OE: interdental haddiyan => danton ke darmiyan ki haddi
+ EC: hain, => hai, ;; haddiyan => haddiyon
+ EN: A condition where there is loss of interdental bone on facial and lingual plate, without involvement of radicular bone is:
+### medmcqa-d061fd99-52bd-470b-a2c6-09b66b66cc8b|UR [grammar]
+ OR: ایک حالت جہاں فیشل اور لنگولر پلیٹ پر انٹردینٹل ہڈیاں ختم ہو جاتی ہیں، بغیر ریڈیکولر ہڈیوں کے شامل ہونے کے:
+ ED: ایک حالت جہاں فیشل اور لنگولر پلیٹ پر دانتوں کے درمیان کی ہڈی ختم ہو جاتی ہیں، بغیر ریڈیکولر ہڈیوں کے شامل ہونے کے:
+ OE: انٹردینٹل ہڈیاں => دانتوں کے درمیان کی ہڈی
+ EC: لنگولر => لنگوئل ;; ہیں، => ہے،
+ EN: A condition where there is loss of interdental bone on facial and lingual plate, without involvement of radicular bone is:
+### medmcqa-d1bdce43-2f6d-47ee-9957-2bff4b27d2ce|RU [medical_term]
+ OR: Sperm ki tashkeel ka silsila: Spermatogonia Spermatocyte Spermatids Spermatozoa
+ ED: Mani ki tashkeel ka silsila: Spermatogonia Spermatocyte Spermatids Spermatozoa
+ OE: Sperm => Mani
+ EC: Mani => Sperm
+ EN: Sequential order of sperm formation: Spermatogonia Spermatocyte Spermatids Spermatozoa
+### medmcqa-d1bdce43-2f6d-47ee-9957-2bff4b27d2ce|UR [medical_term]
+ OR: اسپرم کی تشکیل کا سلسلہ: اسپرماتوگونیا، اسپرماتو سائیٹ، اسپرماتڈز، اسپرماتو زوا۔
+ ED: منی کی تشکیل کا سلسلہ: اسپرماتوگونیا، اسپرماتو سائیٹ، اسپرماتڈز، اسپرماتو زوا۔
+ OE: اسپرم => منی
+ EC: منی => اسپرم
+ EN: Sequential order of sperm formation: Spermatogonia Spermatocyte Spermatids Spermatozoa
+### medmcqa-d3298813-ec9f-4fb0-8f6d-be5d39543480|RU [medical_term]
+ OR: Bachay ke mandibular pehle molar par cavity tayar karne ke liye humein dena chahiye:
+ ED: Bachay ke nichlay jabray ki pehli daarh par khala tayar karne ke liye humein dena chahiye:
+ OE: mandibular pehle molar => nichlay jabray ki pehli daarh ;; cavity => khala
+ EC: khala => cavity
+ EN: To prepare a cavity on a mandibular first molar in a child
+we should give:
+### medmcqa-d3298813-ec9f-4fb0-8f6d-be5d39543480|UR [medical_term]
+ OR: بچے کے مینڈیبلر پہلے مولر پر کیویٹی تیار کرنے کے لیے ہمیں دینا چاہئے:
+ ED: بچے کے نچلے جبڑے کی پہلی داڑھ پر خلا تیار کرنے کے لیے ہمیں دینا چاہئے:
+ OE: مینڈیبلر پہلے مولر => نچلے جبڑے کی پہلی داڑھ ;; کیویٹی => خلا
+ EC: خلا => کیویٹی
+ EN: To prepare a cavity on a mandibular first molar in a child
+we should give:
+### medmcqa-e5b8bc30-3a2c-4d33-8b63-f01d20590f5e|RU [grammar]
+ OR: 31 March, 2016 tak ke leprosy ke saalanaa naye case daryaft karne ki raftar hai:
+ ED: 31 March, 2016 tak ke koorh ke saalanaa naye case daryaft karne ki raftar hai:
+ OE: leprosy => koorh
+ EC: March, => March ;; ke =>  ;; saalanaa =>  ;; karne => hone ;; raftar hai: => saalanaa sharah kya thi?
+ EN: Annual new case detection rate of leprosy as on 31st March, 2016 is:
+### medmcqa-e5b8bc30-3a2c-4d33-8b63-f01d20590f5e|UR [grammar]
+ OR: 31 مارچ، 2016 تک کے لےپرسی کے سالانہ نئے کیس دریافت کرنے کی رفتار ہے:
+ ED: 31 مارچ، 2016 تک کے کوڑھ کے سالانہ نئے کیس دریافت کرنے کی رفتار ہے:
+ OE: لےپرسی => کوڑھ
+ EC: مارچ، => مارچ ;; کے =>  ;; سالانہ =>  ;; کرنے => ہونے ;; رفتار ہے: => سالانہ شرح کیا تھی؟
+ EN: Annual new case detection rate of leprosy as on 31st March, 2016 is:
+### medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|RU [medical_term]
+ OR: Dental materials mein setting time kis test se mapha jata hai?
+ ED: Daanton ke mawaad mein jamne ka waqt kis test se mapha jata hai?
+ OE: Dental materials => Daanton ke mawaad ;; setting time => jamne ka waqt
+ EC: Daanton ke => Dandani ;; mapha => mapa
+ EN: In dental materials setting time is measured by which test
+### medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|UR [medical_term]
+ OR: ڈینٹل میٹیریل میں سیٹنگ ٹائم کس ٹیسٹ سے mapa جاتا ہے؟
+ ED: دانتوں کے مواد میں جمنے کا وقت کس ٹیسٹ سے mapa جاتا ہے؟
+ OE: ڈینٹل میٹیریل => دانتوں کے مواد ;; سیٹنگ ٹائم => جمنے کا وقت
+ EC: دانتوں کے => دندانی ;; mapa => ماپا
+ EN: In dental materials setting time is measured by which test
+### medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|RU [medical_term]
+ OR: Honth aur mentalis muscle ki sankochan nahi dekhi jati:
+ ED: Honth aur thoodi kay patthay ka sankochan nahi dekhi jati:
+ OE: mentalis muscle ki => thoodi kay patthay ka
+ EC: kay => ke mentalis ;; dekhi jati: => dekha jata:
+ EN: Lip and mentalis muscle contraction are not seen in:
+### medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|UR [medical_term]
+ OR: ہونٹ اور مینٹالیس مسلز کی سنکوشن نہیں دیکھی جاتی۔
+ ED: ہونٹ اور ٹھوڑی کے پٹھے کا سنکوشن نہیں دیکھی جاتی۔
+ OE: مینٹالیس مسلز کی => ٹھوڑی کے پٹھے کا
+ EC:  => مینٹالیس ;; دیکھی جاتی۔ => دیکھا جاتا۔
+ EN: Lip and mentalis muscle contraction are not seen in:
+### medmcqa-ec80b06d-855f-41f7-82cf-8aa8d8ec9571|RU [grammar]
+ OR: Group 2 sensory fibres juri hoti hain:
+ ED: Group 2 hissi reshey juri hoti hain:
+ OE: sensory fibres => hissi reshey
+ EC:  => ke ;; juri hoti => juray hotay
+ EN: Group 2 sensory fibres are attached to:
+### medmcqa-ec80b06d-855f-41f7-82cf-8aa8d8ec9571|UR [grammar]
+ OR: گروپ 2 سینسری فائبرز جڑی ہوتی ہیں:
+ ED: گروپ 2 حسی ریشے جڑی ہوتی ہیں:
+ OE: سینسری فائبرز => حسی ریشے
+ EC:  => کے ;; جڑی ہوتی => جڑے ہوتے
+ EN: Group 2 sensory fibres are attached to:
+### medmcqa-ee615bdf-30fc-4478-9571-f6694c0a5e21|RU [medical_term]
+ OR: Barhay huay tonsils sirf in mein dekhe jaate hain:
+ ED: Barhay huay gudood sirf in mein dekhe jaate hain:
+ OE: tonsils => gudood
+ EC: gudood => lozay
+ EN: Enlarged tonsils are only seen in:
+### medmcqa-f4affb3a-0fce-423d-aaac-027d30259334|RU [grammar]
+ OR: A-alpha fibers ki conduction ki raftaar ------ m/s hai.
+ ED: A-alpha fibers ki eesal ki raftaar ------ m/s hai.
+ OE: conduction => eesal
+ EC: ki => ke
+ EN: A-alpha ﬁbers have a speed of conduction of  ------ m/s.
+### medmcqa-f4affb3a-0fce-423d-aaac-027d30259334|UR [grammar]
+ OR: A-alpha fibers کی conduction کی رفتار ------ m/s ہے۔
+ ED: A-alpha fibers کی ایصال کی رفتار ------ m/s ہے۔
+ OE: conduction => ایصال
+ EC: کی => کے
+ EN: A-alpha ﬁbers have a speed of conduction of  ------ m/s.
+### medmcqa-f6bb3faa-6ccb-4838-a2d9-1ae2f2d63e7d|UR [grammar]
+ OR: کون سی قسم کی زبانی کینڈیڈیاسس سفید داغ کے ساتھ پیش نہیں آتی؟
+ ED: کون سی قسم کی منہ کا کینڈیڈیاسس سفید داغ کے ساتھ پیش نہیں آتی؟
+ OE: زبانی => منہ کا
+ EC:  => منہ کی کینڈیڈیاسس کی ;; کی منہ کا کینڈیڈیاسس => 
+ EN: Which type of oral candidiasis does not presents with white patch?
+### medmcqa-f6cf71c5-7ca4-43a2-893a-f459548c5132|RU [medical_term]
+ OR: Jo odontoblasts cavity tayar karne ke dauran marte hain wo kahan se aate hain:
+ ED: Jo odontoblasts khala tayar karne ke dauran marte hain wo kahan se aate hain:
+ OE: cavity => khala
+ EC: khala => daant ki cavity
+ EN: The odontoblasts killed during cavity preparation are derived from:
+### medmcqa-f6cf71c5-7ca4-43a2-893a-f459548c5132|UR [medical_term]
+ OR: جو اوڈونٹوبلاستز کیویٹی تیار کرنے کے دوران مرتے ہیں وہ کہاں سے آتے ہیں؟
+ ED: جو اوڈونٹوبلاستز خلا تیار کرنے کے دوران مرتے ہیں وہ کہاں سے آتے ہیں؟
+ OE: کیویٹی => خلا
+ EC: خلا => دانت کی کیویٹی
+ EN: The odontoblasts killed during cavity preparation are derived from:
+### medmcqa-fab914c7-2813-4300-bddb-e6815e4e6597|UR [grammar]
+ OR: بلغ عمر کے افراد میں دماغ اور ریڑھ کی ہڈی کا بہت زیادہ نسی والا ٹیومر:
+ ED: بلغ عمر کے افراد میں دماغ اور ریڑھ کی ہڈی کا بہت زیادہ نسی والا رسولی:
+ OE: ٹیومر: => رسولی:
+ EC: بلغ عمر کے => بالغ ;; کا => کی ;; نسی والا => خون کی نالیوں والی
+ EN: Highly vascular tumor of brain and spinal cord in adults:
+### medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|RU [grammar]
+ OR: Mareez mandibular doosre molar ke talluq se shadid dhadaknay wala dard ki shikayat karta hai. Daant garam aur thandi cheezon dono ke liye hassas hai aur percussion par dardnaak response deta hai. Aapka pasandeeda ilaj kya hoga?
+ ED: Mareez nichle jabde ki doosri daarh ke talluq se shadid dhadaknay wala dard ki shikayat karta hai. Daant garam aur thandi cheezon dono ke liye hassas hai aur thapthapane par dardnaak response deta hai. Aapka pasandeeda ilaj kya hoga?
+ OE: mandibular doosre molar => nichle jabde ki doosri daarh ;; percussion => thapthapane
+ EC: wala => walay
+ EN: Patient reports with severe throbbing pain in relation
+to mandibular second molar. The tooth is sensitive to both hot and cold food and elicits a painful response on percussion. What would be your treatment of choice?
+### medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|UR [grammar]
+ OR: مریض مینڈیبلر دوسرے مولر کے تعلق سے شدید دھڑکنے والا درد کی شکایت کرتا ہے۔ دانت گرم اور ٹھنڈی چیزوں دونوں کے لیے حساس ہے اور پرسکشن پر دردناک رسپانس دیتا ہے۔ آپ کا پسندیدہ علاج کیا ہوگا؟
+ ED: مریض نچلے جبڑے کی دوسری داڑھ کے تعلق سے شدید دھڑکنے والا درد کی شکایت کرتا ہے۔ دانت گرم اور ٹھنڈی چیزوں دونوں کے لیے حساس ہے اور تھپتھپانے پر دردناک ردِعمل دیتا ہے۔ آپ کا پسندیدہ علاج کیا ہوگا؟
+ OE: مینڈیبلر دوسرے مولر => نچلے جبڑے کی دوسری داڑھ ;; پرسکشن => تھپتھپانے ;; رسپانس => ردِعمل
+ EC: والا => والے
+ EN: Patient reports with severe throbbing pain in relation
+to mandibular second molar. The tooth is sensitive to both hot and cold food and elicits a painful response on percussion. What would be your treatment of choice?
+### medmcqa-fd5e72b2-ff85-4ad8-8457-50ae63f377db|RU [medical_term]
+ OR: Mantle cell lymphoma ke liye ek naya marker jo khaas tor par Cyclin D1 manfi cases mein mufeed hai wo hai:
+ ED: Mantle cell lymphoma ke liye ek naya nishan dahinda jo khaas tor par Cyclin D1 manfi cases mein mufeed hai wo hai:
+ OE: marker => nishan dahinda
+ EC:  => tashkheesi ;; dahinda => 
+ EN: A new marker for mantle cell lymphoma especially useful in Cyclin DI negative cases is:
+### mmlu-anatomy-031|RU [medical_term]
+ OR: Khuraak ko nigalne ke pharyngeal marhalay ke dauran larynx mein dakhil hone se rokne ke liye
+ ED: Khuraak ko nigalne ke halaq ke marhalay ke dauran halaq mein dakhil hone se rokne ke liye
+ OE: pharyngeal => halaq ke ;; larynx => halaq
+ EC: halaq ke => halqi ;; halaq => hanjaray
+ EN: Food is prevented from entering the larynx during the pharyngeal phase of swallowing by
+### mmlu-anatomy-031|UR [medical_term]
+ OR: خوراک کو نگلنے کے فارنجل مراحل کے دوران لارینکس میں داخل ہونے سے روکنے کے لیے
+ ED: خوراک کو نگلنے کے فارنجل مراحل کے دوران حلق میں داخل ہونے سے روکنے کے لیے
+ OE: لارینکس => حلق
+ EC: مراحل => مرحلے ;; حلق => حنجرے
+ EN: Food is prevented from entering the larynx during the pharyngeal phase of swallowing by
+### mmlu-anatomy-123|RU [grammar]
+ OR: In mein se kaun si haddiyan aisi hai jiska aik hissa zygomatic haddiyan ke saath mil kar zygomatic arch banata hai?
+ ED: In mein se kaun si haddiyan aisi hai jiska aik hissa rukhsaar ki haddi ke saath mil kar zygomatic arch banata hai?
+ OE: zygomatic haddiyan => rukhsaar ki haddi
+ EC: haddiyan => haddi ;; jiska => jis ka
+ EN: Which of the following bones has a process that joins with the zygomatic bone to form the zygomatic arch?
+### mmlu-anatomy-131|RU [medical_term]
+ OR: Neeche mein se kaunsa endocrine nizam ka master gland hai?
+ ED: Neeche mein se kaunsa nizam e ghudad naqla ka master gland hai?
+ OE: endocrine =>  ;;  => e ghudad naqla
+ EC: Neeche => In ;; nizam e ghudad naqla => nizam-e-ghudad-e-samma
+ EN: Which of the following is the master gland of the endocrine system?
+### mmlu-anatomy-131|UR [medical_term]
+ OR: نیچے میں سے کون سا اینڈوکرائن نظام کا ماسٹر گلینڈ ہے؟
+ ED: نیچے میں سے کون سا نظام غدد ناقلہ کا ماسٹر گلینڈ ہے؟
+ OE: اینڈوکرائن =>  ;;  => غدد ناقلہ
+ EC: نیچے => ان ;; نظام غدد ناقلہ => نظامِ غددِ صمّاء
+ EN: Which of the following is the master gland of the endocrine system?
+### mmlu-clinical_knowledge-094|UR [medical_term]
+ OR: اگر کوئی مریض سایانوسڈ ہے، تو ان کا آکسیجن سیچوریشن لیول کیا ہو سکتا ہے؟
+ ED: اگر کوئی مریض نیلا پڑنا ہے، تو ان کی آکسیجن کی مقدار کا لیول کیا ہو سکتا ہے؟
+ OE: سایانوسڈ => نیلا پڑنا ;;  => کی آکسیجن کی مقدار ;; آکسیجن سیچوریشن => 
+ EC: کوئی => کسی ;; نیلا پڑنا ہے، => میں نیلاہٹ ہو، ;; مقدار کا لیول => سیرشدگی کی سطح ;; سکتا => سکتی
+ EN: If a patient is cyanosed, what might their oxygen saturation level be?
+### mmlu-college_biology-088|RU [grammar]
+ OR: Nimnalikhit mein se kaun sa tissue ek fa'aliyat se photosynthesis karne wale pauday mein sab se zyada oxygen paida karega?
+ ED: Nimnalikhit mein se kaun sa baaft ek fa'aliyat se ziyai taleef karne wale pauday mein sab se zyada oxygen paida karega?
+ OE: tissue => baaft ;; photosynthesis => ziyai taleef
+ EC: sa => si ;; fa'aliyat se => fa'aal taur par ;; karega? => karegi?
+ EN: Which of the following tissues in an actively photosynthesizing plant would have the highest rate of oxygen production?
+### mmlu-college_biology-088|UR [grammar]
+ OR: نِمْنِلِکھِت میں سے کون سا ٹِشُو ایک فَعّالِیَت سے فوٹوسِنْتھیسِس کرنے والے پودے میں سب سے زیادہ آکسیجن پیدا کرے گا؟
+ ED: نِمْنِلِکھِت میں سے کون سا بافت ایک فَعّالِیَت سے ضیائی تالیف کرنے والے پودے میں سب سے زیادہ آکسیجن پیدا کرے گا؟
+ OE: ٹِشُو => بافت ;; فوٹوسِنْتھیسِس => ضیائی تالیف
+ EC: سا => سی ;; فَعّالِیَت سے => فعال طور پر ;; گا؟ => گی؟
+ EN: Which of the following tissues in an actively photosynthesizing plant would have the highest rate of oxygen production?
+### mmlu-college_medicine-059|RU [grammar]
+ OR: Endurance training muscle ki salahiyat barhata hai ke wo:
+ ED: Endurance training patthay ki salahiyat barhata hai ke wo:
+ OE: muscle => patthay
+ EC: barhata => barhati ;; wo: => woh:
+ EN: Endurance training increases the muscle's capacity to:
+### mmlu-college_medicine-059|UR [grammar]
+ OR: Endurance training muscle کی صلاحیت بڑھاتا ہے کہ وہ:
+ ED: قوت برداشت کی تربیت پٹھے کی صلاحیت بڑھاتا ہے کہ وہ:
+ OE: Endurance training muscle => قوت برداشت کی تربیت پٹھے
+ EC: قوت => قوتِ ;; بڑھاتا => بڑھاتی
+ EN: Endurance training increases the muscle's capacity to:
+### mmlu-college_medicine-153|RU [grammar]
+ OR: Ek hi gene se kai mukhtalif proteins kaise ban sakte hain?
+ ED: Ek hi gene se kai mukhtalif lahmiyaat kaise ban sakte hain?
+ OE: proteins => lahmiyaat
+ EC: sakte => sakti
+ EN: How can several different proteins be produced from the same gene?
+### mmlu-college_medicine-153|UR [grammar]
+ OR: ایک ہی جین سے کئی مختلف پروٹینز کیسے بن سکتے ہیں؟
+ ED: ایک ہی جین سے کئی مختلف لحمیات کیسے بن سکتے ہیں؟
+ OE: پروٹینز => لحمیات
+ EC: سکتے => سکتی
+ EN: How can several different proteins be produced from the same gene?
+### mmlu-medical_genetics-019|RU [meaning]
+ OR: In mein se kaun sa gene polygenic Alzheimer bemari ke liye asar-pazeer hai?
+ ED: In mein se kaun sa gene polygenic Alzheimer ki bimaari ke liye asar-pazeer hai?
+ OE: bemari => ki bimaari
+ EC: ke liye asar-pazeer => ka imkaan barhata
+ EN: Which of the following genes conveys susceptibility for polygenic Alzheimer disease?
+### mmlu-medical_genetics-019|UR [meaning]
+ OR: ان میں سے کون سا جین پولی جینک الزائمر بیماری کے لیے اثرپذیر ہے؟
+ ED: ان میں سے کون سا جین پولی جینک الزائمر کی بیماری کے لیے اثرپذیر ہے؟
+ OE:  => کی
+ EC: کے لیے اثرپذیر => کا امکان بڑھاتا
+ EN: Which of the following genes conveys susceptibility for polygenic Alzheimer disease?
+### pubmedqa-10223070|RU [medical_term]
+ OR: Kya appendix ka perforation tubal infertility aur ectopic pregnancy ke liye risk factor hai?
+ ED: Kya zaida-e-aawor ka soorakh fallopian tube ke nuqs ki waja se baanjh pan aur rehem se bahar hamal ke liye risk factor hai?
+ OE: appendix => zaida-e-aawor ;; perforation tubal infertility => soorakh fallopian tube ke nuqs ki waja se baanjh pan ;; ectopic pregnancy => rehem se bahar hamal
+ EC: zaida-e-aawor ka => zaida-e-awar mein ;;  => ho jana ;; waja => wajah
+ EN: Is perforation of the appendix a risk factor for tubal infertility and ectopic pregnancy?
+### pubmedqa-10223070|UR [medical_term]
+ OR: کیا ایپینڈکس کا پرفوریشن ٹیوبل انفیرٹیلٹی اور ایکٹوپک پریگننسی کے لیے رسک فیکٹر ہے؟
+ ED: کیا زائدہ اعور کا سوراخ فالوپین ٹیوب کے نقص کی وجہ سے بانجھ پن اور رحم سے باہر حمل کے لیے خطرہ بڑھانے والا عامل ہے؟
+ OE: ایپینڈکس => زائدہ اعور ;; پرفوریشن ٹیوبل انفیرٹیلٹی => سوراخ فالوپین ٹیوب کے نقص کی وجہ سے بانجھ پن ;; ایکٹوپک پریگننسی => رحم سے باہر حمل ;; رسک فیکٹر => خطرہ بڑھانے والا عامل
+ EC: زائدہ => زائدۂ ;; کا => میں ;;  => ہو جانا
+ EN: Is perforation of the appendix a risk factor for tubal infertility and ectopic pregnancy?
+### pubmedqa-11481172|RU [medical_term]
+ OR: Kya bipolar disorder ke mareezon mein manic/mixed episode ka farq waqt ke sath barqarar rehta hai?
+ ED: Kya bipolar disorder ke mareezon mein junoon ke daure/makhloot kaifyat ke daure ka farq waqt ke sath barqarar rehta hai?
+ OE: manic/mixed episode => junoon ke daure/makhloot kaifyat ke daure
+ EC: junoon => junooni daure aur junoon-o-afsurdagi ;; daure/makhloot kaifyat => makhloot daure ;; daure ka => darmiyan
+ EN: Does the manic/mixed episode distinction in bipolar disorder patients run true over time?
+### pubmedqa-11833948|RU [grammar]
+ OR: Kya buzurg afraad ke liye rehabilitation unit mein inteqal mein taakhir se proximal femur ke fracture ke baad nataij par asar parta hai?
+ ED: Kya buzurg afraad ke liye bahali ke shobay mein inteqal mein taakhir se raan ki haddi ke oopari hisse ke haddi ke tootne ke baad nataij par asar parta hai?
+ OE: rehabilitation unit => bahali ke shobay ;; proximal femur => raan ki haddi ;; fracture => oopari hisse ke haddi ke tootne
+ EC: ke liye => ko ;; inteqal => muntaqil karne ;; haddi ke => 
+ EN: Does a delay in transfer to a rehabilitation unit for older people affect outcome after fracture of the proximal femur?
+### pubmedqa-11833948|UR [grammar]
+ OR: کیا بزرگ افراد کے لیے ریہیبلیٹیشن یونٹ میں انتقال میں تاخیر سے پروکسیمل فیمر کے فریکچر کے بعد نتائج پر اثر پڑتا ہے؟
+ ED: کیا بزرگ افراد کے لیے بحالی کے شعبے میں انتقال میں تاخیر سے ران کی ہڈی کے اوپری حصے کے ہڈی کے ٹوٹنے کے بعد نتائج پر اثر پڑتا ہے؟
+ OE: ریہیبلیٹیشن یونٹ => بحالی کے شعبے ;; پروکسیمل فیمر => ران کی ہڈی ;; فریکچر => اوپری حصے کے ہڈی کے ٹوٹنے
+ EC: کے لیے => کو ;; انتقال => منتقل کرنے ;; ہڈی کے => 
+ EN: Does a delay in transfer to a rehabilitation unit for older people affect outcome after fracture of the proximal femur?
+### pubmedqa-11970923|RU [grammar]
+ OR: Jhatkay aur retinal khoon behna: kya humein mazeed dekhna chahiye?
+ ED: Jhatkay aur shabkiya ka khoon behna: kya humein mazeed dekhna chahiye?
+ OE: retinal => shabkiya ka
+ EC: shabkiya ka => shabkiye mein
+ EN: Convulsions and retinal haemorrhage: should we look further?
+### pubmedqa-11970923|UR [grammar]
+ OR: جھٹکے اور ریٹائینل خون بہنا: کیا ہمیں مزید دیکھنا چاہیے؟
+ ED: جھٹکے اور آنکھ کے پردے کا خون بہنا: کیا ہمیں مزید دیکھنا چاہیے؟
+ OE: ریٹائینل => آنکھ کے پردے کا
+ EC: کا => میں
+ EN: Convulsions and retinal haemorrhage: should we look further?
+### pubmedqa-17565137|RU [grammar]
+ OR: Dhuein ke parde ke bahar II: Kya tambaku ki industry ko nishana banane wali ek ishtihar filmoun mein smoking ke hawale se jawan logon ke nazariyat aur unke smoking karne ke irade par asar dalegi?
+ ED: Dhuein ke parde ke bahar II: Kya tambaku ki industry ko nishana banane wali ek ishtihar filmoun mein tambaku noshi ke hawale se jawan logon ke nazariyat aur unke tambaku noshi karne ke irade par asar dalegi?
+ OE: smoking => tambaku noshi ;; smoking => tambaku noshi
+ EC: wali => wala ;; dalegi? => dalega?
+ EN: Out of the smokescreen II: will an advertisement targeting the tobacco industry affect young people's perception of smoking in movies and their intention to smoke?
+### pubmedqa-17565137|UR [grammar]
+ OR: دھوئیں کے پردے کے باہر II: کیا تمباکو کی انڈسٹری کو نشانہ بنانے والی ایک اشتہار فلموں میں سموکنگ کے حوالے سے جوان لوگوں کے نظریات اور ان کے سموکنگ کرنے کے ارادے پر اثر ڈالے گی؟
+ ED: دھوئیں کے پردے کے باہر II: کیا تمباکو کی انڈسٹری کو نشانہ بنانے والی ایک اشتہار فلموں میں تمباکو نوشی کے حوالے سے جوان لوگوں کے نظریات اور ان کے تمباکو نوشی کرنے کے ارادے پر اثر ڈالے گی؟
+ OE: سموکنگ => تمباکو نوشی ;; سموکنگ => تمباکو نوشی
+ EC: والی => والا ;; گی؟ => گا؟
+ EN: Out of the smokescreen II: will an advertisement targeting the tobacco industry affect young people's perception of smoking in movies and their intention to smoke?
+### pubmedqa-23992109|UR [grammar]
+ OR: کیا یورینری بایومیarkers کی assessment تنہا گردے کے ٹیوبولر lesions کے لیے ایک غیر مداخلتی طریقہ ہے؟
+ ED: کیا یورینری بایومیarkers کی معائنہ تنہا گردے کے ٹیوبولر lesions کے لیے ایک غیر مداخلتی طریقہ ہے؟
+ OE: assessment => معائنہ
+ EC: بایومیarkers کی => بایومارکرز کا
+ EN: Is the urinary biomarkers assessment a non-invasive approach to tubular lesions of the solitary kidney?
+### pubmedqa-24666444|RU [grammar]
+ OR: Kya bade cancer surgery karwane wale mareezon mein "July effect" ka koi saboot hai?
+ ED: Kya bade sartan jarrahi karwane wale mareezon mein "July effect" ka koi saboot hai?
+ OE: cancer surgery => sartan jarrahi
+ EC: bade =>  ;;  => ki bari
+ EN: Is there any evidence of a "July effect" in patients undergoing major cancer surgery?
+### pubmedqa-24666444|UR [grammar]
+ OR: کیا بڑے کینسر سرجری کروانے والے مریضوں میں "جولائی ایفیکٹ" کا کوئی ثبوت ہے؟
+ ED: کیا بڑے سرطان جراحی کروانے والے مریضوں میں "جولائی ایفیکٹ" کا کوئی ثبوت ہے؟
+ OE: کینسر سرجری => سرطان جراحی
+ EC: بڑے =>  ;;  => کی بڑی
+ EN: Is there any evidence of a "July effect" in patients undergoing major cancer surgery?
+### pubmedqa-27044366|UR [grammar]
+ OR: سپٹم اور سسٹمک سوزش کا تفصیلی تجزیہ دمہ کے فینیوٹائپس میں: کیا پوک گرینیولوسائٹک دمہ والے واقعی غیر سوزشی ہیں؟
+ ED: بلغم اور سسٹمک سوزش کا تفصیلی تجزیہ دمہ کے فینیوٹائپس میں: کیا پوک گرینیولوسائٹک دمہ والے واقعی غیر سوزش ہیں؟
+ OE: سپٹم => بلغم ;; سوزشی => سوزش
+ EC: سوزش => سوزشی
+ EN: Detailed analysis of sputum and systemic inflammation in asthma phenotypes: are paucigranulocytic asthmatics really non-inflammatory?
+### pubmedqa-8165771|RU [medical_term]
+ OR: Penis ke squamous cell carcinoma mein ultrasound; clinical staging ke liye ek mufeed izafa?
+ ED: Uzw-e-tanasul ke squamous cell cancer mein ultrasound; beemari ke marhale ki tibbi darja bandi ke liye ek mufeed izafa?
+ OE: Penis => Uzw-e-tanasul ;; carcinoma => cancer ;; clinical staging => beemari ke marhale ki tibbi darja bandi
+ EC: Uzw-e-tanasul => Mardana uzw-e-tanasul ;; beemari ke marhale ki tibbi darja => kliniki marhala
+ EN: Ultrasound in squamous cell carcinoma of the penis; a useful addition to clinical staging?

@@ -1,0 +1,29 @@
+changed rows 351; batches 30, todo 29, spent so far $0.0215
+batch 1 ok=True cost $0.0212 total $0.0427 
+batch 2 ok=True cost $0.0292 total $0.0718 
+batch 3 ok=True cost $0.0266 total $0.0984 
+batch 4 ok=True cost $0.0292 total $0.1276 
+batch 5 ok=True cost $0.0280 total $0.1556 
+batch 6 ok=True cost $0.0309 total $0.1865 
+batch 7 ok=True cost $0.0286 total $0.2151 
+batch 8 ok=True cost $0.0317 total $0.2468 
+batch 9 ok=True cost $0.0335 total $0.2803 
+batch 10 ok=True cost $0.0315 total $0.3118 
+batch 11 ok=True cost $0.0257 total $0.3376 
+batch 12 ok=True cost $0.0297 total $0.3672 
+batch 13 ok=True cost $0.0349 total $0.4022 
+batch 14 ok=True cost $0.0307 total $0.4329 
+batch 15 ok=True cost $0.0283 total $0.4612 
+batch 16 ok=True cost $0.0384 total $0.4996 
+batch 17 ok=True cost $0.0314 total $0.5310 
+batch 18 ok=True cost $0.0337 total $0.5647 
+batch 19 ok=True cost $0.0236 total $0.5883 
+batch 20 ok=True cost $0.0262 total $0.6145 
+batch 21 ok=True cost $0.0554 total $0.6699 
+batch 22 ok=True cost $0.0605 total $0.7304 
+batch 23 ok=True cost $0.0302 total $0.7606 
+batch 24 ok=True cost $0.0274 total $0.7880 
+batch 25 ok=True cost $0.0563 total $0.8443 
+batch 26 ok=True cost $0.0342 total $0.8785 
+batch 27 ok=True cost $0.0307 total $0.9092 
+cost cap reached

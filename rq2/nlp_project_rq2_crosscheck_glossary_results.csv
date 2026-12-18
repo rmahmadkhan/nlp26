@@ -1,0 +1,743 @@
+﻿english_term,frequency,v1_decision,v1_ur,v1_ru,checker_verdict,checker_action,checker_suggested_ur,checker_suggested_ru,checker_confidence,checker_reason,v2_status
+emergency department,12,replaced,ہنگامی شعبہ,hangami shoba,agree,keep_proposal,ہنگامی شعبہ,hangami shoba,high,This is a clear Urdu equivalent for an emergency department.,agree
+enzyme,12,replaced,خمیرہ,khameera,disagree,keep_english,,,high,خمیرہ does not reliably mean enzyme in ordinary Urdu.,auto_fixed
+protein,9,replaced,لحمیات,lahmiyaat,agree,keep_proposal,لحمیات,lahmiyaat,medium,لحمیات is an established Urdu term for proteins.,agree
+blood pressure,8,replaced,خون کا دباؤ,khoon ka dabao,agree,keep_proposal,خون کا دباؤ,khoon ka dabao,high,This is a clear and accurate equivalent.,agree
+fracture,8,replaced,ہڈی کا ٹوٹنا,haddi ka tootna,disagree,use_replacement,ٹوٹنا,tootna,high,"A fracture can involve a tooth as well as a bone, so the proposed wording is too narrow.",in_slim_review
+pulse,8,replaced,نبض,nabz,agree,keep_proposal,نبض,nabz,high,نبض is the common Urdu word for pulse.,agree
+vital signs,7,replaced,بنیادی علامات,buniadi alamat,disagree,use_replacement,زندگی کی بنیادی نشانیاں,zindagi ki buniadi nishaniyan,medium,بنیادی علامات alone means basic symptoms or signs and does not specify vital signs.,in_slim_review
+amino acid,6,kept,,,agree,keep_english,,,high,There is no commonly understood non-English Urdu equivalent.,agree
+cancer,6,replaced,سرطان,sartan,agree,keep_proposal,سرطان,sartan,high,سرطان is a recognized Urdu equivalent for cancer.,agree
+erythropoietin,6,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific hormone.,agree
+larynx,6,replaced,حلق,halaq,disagree,use_replacement,آواز کی ڈبیا,aawaz ki dibbiya,medium,"حلق refers to the throat or pharynx, not specifically the larynx.",in_slim_review
+muscle,6,replaced,پٹھا,pattha,agree,keep_proposal,پٹھا,pattha,high,پٹھا is the common Urdu word for muscle.,agree
+myocardial infarction,6,replaced,دل کا دورہ,dil ka daura,agree,keep_proposal,دل کا دورہ,dil ka daura,high,دل کا دورہ is the usual understandable equivalent of heart attack.,agree
+organism,6,replaced,جرثومہ,jarthuma,agree,keep_proposal,جرثومہ,jarthuma,high,"In this infectious-disease context, جرثومہ appropriately means a germ.",agree
+radiograph,6,replaced,ایکس رے,x-ray,disagree,keep_english,,,high,"ایکس رے is an English borrowing, not a non-English Urdu replacement.",auto_fixed
+stroke,6,replaced,فالج,falaj,agree,keep_proposal,فالج,falaj,medium,"فالج is the commonly understood Urdu term used for stroke, although it can also refer to paralysis.",agree
+surgeon,6,replaced,جراح,jarrah,agree,keep_proposal,جراح,jarrah,medium,جراح is an established Urdu word for surgeon.,agree
+surgery,6,replaced,جراحی,jarrahi,agree,keep_proposal,جراحی,jarrahi,medium,جراحی is an established Urdu term for surgery.,agree
+cartilage,5,replaced,کرکری ہڈی,kurkuri haddi,agree,keep_proposal,کرکری ہڈی,kurkuri haddi,high,کرکری ہڈی is a commonly understood term for cartilage.,agree
+cavity,5,replaced,خلا,khala,disagree,use_replacement,دانت میں سوراخ,daant mein suraakh,medium,"خلا is too general for a dental cavity, whereas دانت میں سوراخ identifies the site.",in_slim_review
+chest x-ray,5,replaced,سینے کا ایکسرے,seene ka x-ray,disagree,keep_english,,,high,The proposed phrase still contains the English term X-ray.,in_slim_review
+diarrhea,5,replaced,دست,dast,agree,keep_proposal,دست,dast,high,دست is a common Urdu equivalent for diarrhea.,agree
+gene,5,kept,,,agree,keep_english,,,high,There is no commonly understood non-English Urdu equivalent for gene.,agree
+x-ray,5,replaced,شعاعی تصویر,shuaai tasweer,disagree,keep_english,,,high,شعاعی تصویر is bookish and does not specifically identify an X-ray.,in_slim_review
+acidosis,4,kept,,,agree,keep_english,,,high,"A precise, commonly understood Urdu equivalent is not available.",agree
+anaphylaxis,4,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent.,agree
+bilateral cleft lip and palate,4,replaced,دونوں طرف کا کٹا ہوا ہونٹ اور تالو,donon taraf ka kata hua hont aur taloo,agree,keep_proposal,دونوں طرف کا کٹا ہوا ہونٹ اور تالو,donon taraf ka kata hua hont aur taloo,medium,The phrase conveys a bilateral cleft of the lip and palate.,agree
+bilirubin,4,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent.,agree
+calcification,4,replaced,کیلشیم کا جمنا,calcium ka jamna,agree,keep_proposal,کیلشیم کا جمنا,calcium ka jamna,high,Calcium deposition conveys calcification in this context.,agree
+capillary,4,replaced,عروق شعریہ,urooq e sharia,disagree,use_replacement,خون کی باریک نالی,khoon ki bareek naali,high,"The proposed technical term is bookish and plural, while the example uses the singular.",in_slim_review
+cerebellum,4,replaced,چھوٹا دماغ,chota dimagh,agree,keep_proposal,چھوٹا دماغ,chota dimagh,high,This is an understood Urdu equivalent for the cerebellum.,agree
+enterocyte,4,kept,,,agree,keep_english,,,high,A generic intestinal cell is not necessarily an enterocyte.,agree
+epigastrium,4,replaced,پیٹ کا اوپری حصہ,pet ka oopri hissa,disagree,use_replacement,پیٹ کے اوپری حصے کا درمیانی علاقہ,pet ke oopari hissay ka darmiyani ilaqa,high,The proposal omits the central location of the epigastrium.,in_slim_review
+hemoptysis,4,replaced,خون کی الٹی,khoon ki ulti,disagree,use_replacement,کھانسی میں خون آنا,khansi mein khoon aana,high,The proposal means vomiting blood rather than coughing it up.,auto_fixed
+hormone,4,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent.,agree
+hospital,4,replaced,شفا خانہ,shifa khana,agree,keep_proposal,شفا خانہ,shifa khana,medium,"This is an established Urdu word for a hospital, though somewhat formal.",agree
+influenza,4,replaced,زکام,zukaam,disagree,keep_english,,,high,"The proposal means the common cold, not influenza.",auto_fixed
+interferon,4,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent.,agree
+intrinsically disordered protein,4,kept,,,agree,keep_english,,,high,This specialized molecular term lacks a commonly understood Urdu equivalent.,agree
+lesion,4,replaced,زخم,zakhm,disagree,use_replacement,متاثرہ حصہ,mutasira hissa,medium,"A lesion is not necessarily a wound, especially in endocarditis.",in_slim_review
+mandible,4,replaced,نچلا جبڑا,nichla jabra,agree,keep_proposal,نچلا جبڑا,nichla jabra,high,This is the commonly understood equivalent of mandible.,agree
+mitochondrion,4,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent.,agree
+molecular recognition feature,4,kept,,,agree,keep_english,,,high,This specialized term lacks a commonly understood Urdu equivalent.,agree
+neonate,4,replaced,نوخیز بچہ,naukhez bacha,disagree,use_replacement,نوزائیدہ بچہ,nauzaida bacha,high,The proposal means a young or developing child rather than a newborn.,auto_fixed
+nerve,4,replaced,عصب,asab,disagree,use_replacement,نس,nas,medium,The proposed عصب is a technical term that many ordinary speakers may not understand.,in_slim_review
+personal protective equipment,4,replaced,حفاظتی سامان,hifazati saman,disagree,use_replacement,ذاتی حفاظتی سامان,zaati hifazati samaan,high,The proposal omits the personal aspect of the equipment.,auto_fixed
+pregnancy,4,replaced,حمل,hamal,agree,keep_proposal,حمل,hamal,high,This is the common Urdu equivalent of pregnancy.,agree
+saline breast implant,4,kept,,,agree,keep_english,,,medium,"There is no concise, commonly understood Urdu equivalent for this specific device.",agree
+smoking,4,replaced,تمباکو نوشی,tambaku noshi,agree,keep_proposal,تمباکو نوشی,tambaku noshi,high,Tobacco smoking fits the meaning in this example.,agree
+sub-center,4,replaced,ذیلی مرکز,zeeli markaz,agree,keep_proposal,ذیلی مرکز,zeeli markaz,high,This is a clear Urdu equivalent for a sub-center.,agree
+systolic murmur,4,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent preserving the timing and clinical meaning.,agree
+tissue,4,replaced,بافت,baaft,disagree,keep_english,,,high,"بافت is a technical, bookish term not commonly understood by ordinary speakers.",in_slim_review
+asthma,3,replaced,دمہ,dama,agree,keep_proposal,دمہ,dama,high,دمہ is the commonly understood Urdu word for asthma.,agree
+continuous positive airway pressure,3,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu name for this treatment.,agree
+dehydration,3,replaced,پانی کی کمی,pani ki kami,agree,keep_proposal,پانی کی کمی,pani ki kami,high,پانی کی کمی is a common way to describe dehydration.,agree
+diabetic,3,replaced,ذیابیطس,ziyabetes,disagree,use_replacement,ذیابیطس کی مریضہ,ziabetes ki mareeza,high,"ذیابیطس names the disease, not the diabetic mother described here.",in_slim_review
+dna,3,kept,,,agree,keep_english,,,high,DNA has no commonly understood non-English Urdu equivalent.,agree
+fluid resuscitation,3,replaced,سیال کی بحالی,syaal ki bahali,disagree,keep_english,,,high,سیال کی بحالی is unnatural and does not clearly convey resuscitation by administering fluids.,in_slim_review
+fluoride,3,kept,,,agree,keep_english,,,high,Fluoride has no commonly understood non-English Urdu equivalent.,agree
+guarding,3,replaced,پیٹ کا سخت ہونا,pet ka sakht hona,disagree,use_replacement,معائنے پر پیٹ کے پٹھوں کا تن جانا,muainay par pait ke pathon ka tan jana,high,The proposal omits the muscular tightening on examination that characterizes guarding.,in_slim_review
+hypoglycemia,3,replaced,خون میں شکر کی کمی,khoon mein shakar ki kami,agree,keep_proposal,خون میں شکر کی کمی,khoon mein shakar ki kami,high,The proposal commonly and accurately describes low blood sugar.,agree
+ketogenic amino acid,3,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for this biochemical term.,agree
+langerhans cell histiocytosis,3,kept,,,agree,keep_english,,,high,This specific disease has no commonly understood Urdu equivalent.,agree
+mass,3,replaced,رسولی,rasoli,disagree,use_replacement,گلٹی,gilti,medium,"رسولی suggests a tumor, whereas a mass can be a non-neoplastic lump.",in_slim_review
+oxygen,3,kept,,,agree,keep_english,,,high,"The commonly used name is oxygen, while non-English chemical alternatives are not widely understood.",agree
+oxygen saturation,3,replaced,آکسیجن کی مقدار,oxygen ki miqdar,disagree,keep_english,,,high,"The proposal means oxygen quantity, not the percentage of hemoglobin saturated with oxygen.",in_slim_review
+penicillin,3,kept,,,agree,keep_english,,,high,Penicillin is a drug name without a commonly understood non-English Urdu equivalent.,agree
+pharynx,3,replaced,حلق,halaq,agree,keep_proposal,حلق,halaq,high,حلق is an established Urdu equivalent for the pharynx.,agree
+resting membrane potential,3,kept,,,agree,keep_english,,,high,Its precise translations are technical and not commonly understood.,agree
+sensitivity,3,replaced,حساسیت,hasasiyat,agree,keep_proposal,حساسیت,hasasiyat,high,حساسیت appropriately describes sensitivity in this dental context.,agree
+zygomatic arch,3,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu anatomical name for the zygomatic arch.,agree
+a-alpha fiber,2,kept,,,agree,keep_english,,,high,This specific nerve fiber classification has no commonly understood Urdu equivalent.,agree
+acetaldehyde,2,kept,,,agree,keep_english,,,high,Acetaldehyde has no commonly understood non-English Urdu name.,agree
+activator,2,replaced,محرک,muharrik,agree,keep_proposal,محرک,muharrik,medium,محرک can naturally describe an agent that activates a biological pathway.,agree
+acute myeloid leukemia,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that specifies this leukemia subtype.,agree
+adjuvant,2,replaced,معاون دوا,moawin dawa,disagree,use_replacement,مددگار مادہ,madadgar madda,medium,"An adjuvant may be a substance that enhances a vaccine response, not necessarily a medicine.",disagree_not_adopted
+adrenaline,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific hormone and medicine.,agree
+alpha-thalassemia trait,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific carrier state.,agree
+amblyopia,2,replaced,سست آنکھ,sust aankh,agree,keep_proposal,سست آنکھ,sust aankh,high,This is a recognizable Urdu equivalent of lazy eye.,agree
+amyotrophic lateral sclerosis,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific disease.,agree
+anchorage,2,replaced,سہارا,sahara,disagree,keep_english,,,medium,Sahara is too general to reliably convey the technical dental meaning of anchorage.,disagree_not_adopted
+anesthetize,2,replaced,بے ہوش کرنا,behosh karna,disagree,use_replacement,سن کرنا,sun karna,high,"The dental context requires making the area numb, not making the patient unconscious.",auto_fixed
+angiomyolipoma,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific tumor.,agree
+anti-centromere antibody,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific antibody.,agree
+anticholinergic,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this drug class.,agree
+apex,2,replaced,نوک,nok,agree,keep_proposal,نوک,nok,high,Nok correctly denotes the tip of the tooth root in this context.,agree
+appendix,2,replaced,زائدہ اعور,zaida-e-aawor,disagree,keep_english,,,high,Zaidah-e-aawor is anatomically correct but too bookish for ordinary speakers.,in_slim_review
+aptiganel,2,kept,,,agree,keep_english,,,high,This specific drug name has no common Urdu equivalent.,agree
+aspirate,2,replaced,سیکشن کے ذریعے نکالا گیا مواد,suction ke zariye nikala gaya mawaad,disagree,use_replacement,سوئی سے کھینچا گیا مواد,sui se kheencha gaya mawaad,high,"The proposed phrase retains the English word suction, while this describes the sample in Urdu.",disagree_not_adopted
+atypia,2,kept,,,disagree,use_replacement,خلیوں کی غیر معمولی شکل و بناوٹ,khaliyon ki ghair mamooli shakal o banawat,medium,This understandable phrase describes the abnormal cellular appearance meant by atypia.,disagree_not_adopted
+auscultation,2,replaced,سٹیتھوسکوپ سے سننا,stethoscope se sunna,disagree,use_replacement,سینے کی آوازیں سن کر معائنہ,seene ki aawazein sun kar muaina,medium,"The proposal retains the English word stethoscope, whereas this describes the examination in Urdu.",disagree_not_adopted
+baloxavir,2,kept,,,agree,keep_english,,,high,This specific drug name has no common Urdu equivalent.,agree
+bergapten,2,kept,,,agree,keep_english,,,high,This specific chemical name has no common Urdu equivalent.,agree
+biodegradable membrane,2,replaced,خود تحلیل ہونے والی جھلی,khud tehleel hone wali jhilli,agree,keep_proposal,خود تحلیل ہونے والی جھلی,khud tehleel hone wali jhilli,medium,In this context the phrase understandably describes a membrane that breaks down in the body.,agree
+bipolar disorder,2,kept,,,agree,keep_english,,,medium,"There is no widely understood, precise Urdu equivalent for this diagnosis.",agree
+bleeding,2,replaced,خون بہنا,khoon behna,agree,keep_proposal,خون بہنا,khoon behna,high,This is the common Urdu equivalent for bleeding.,agree
+blood-brain barrier,2,replaced,خون دماغی رکاوٹ,khoon dimaghi rukawat,disagree,use_replacement,خون اور دماغ کے درمیان رکاوٹ,khoon aur dimagh ke darmiyan rukawat,medium,This clearer wording describes the barrier between blood and brain.,disagree_not_adopted
+breast cancer,2,replaced,چھاتی کا کینسر,chhati ka cancer,disagree,keep_english,,,high,"The proposal retains cancer in English, and there is no equally common precise Urdu equivalent for it.",auto_fixed
+btk inhibitor,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific inhibitor class.,agree
+buccopharyngeal membrane,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific embryological membrane.,agree
+c wave,2,kept,,,agree,keep_english,,,high,This named JVP waveform has no commonly understood Urdu equivalent.,agree
+caffeine,2,kept,,,agree,keep_english,,,high,Caffeine has no commonly understood non-English Urdu equivalent.,agree
+calcium,2,kept,,,agree,keep_english,,,high,Calcium is ordinarily called calcium in Urdu.,agree
+canine,2,replaced,نوکیلا دانت,nukeela daant,disagree,use_replacement,رَدَن کا دانت,radan ka daant,medium,A pointed tooth is not necessarily a canine; رَدَن specifically denotes a canine tooth.,disagree_not_adopted
+capmatinib,2,kept,,,agree,keep_english,,,high,The drug name has no common Urdu equivalent.,agree
+cardiopulmonary resuscitation,2,replaced,سی پی آر,CPR,disagree,use_replacement,دل اور سانس کی بحالی,dil aur saans ki bahali,medium,CPR is an English abbreviation rather than an Urdu replacement.,in_slim_review
+cardiovascular disease,2,replaced,امراض قلب,amraz-e-qalab,disagree,use_replacement,دل اور خون کی نالیوں کی بیماری,dil aur khoon ki naliyon ki bemari,high,The proposal refers to heart disease but omits vascular disease.,in_slim_review
+caries,2,replaced,کیڑا,keeda,disagree,use_replacement,دانت کا سڑنا,daant ka sarna,high,The proposal means a worm and is less precise than tooth decay.,auto_fixed
+cast cobalt alloy,2,kept,,,agree,keep_english,,,high,There is no commonly understood fully Urdu equivalent for this technical material.,agree
+casualty department,2,replaced,ایمرجنسی,emergency,disagree,use_replacement,شعبۂ ہنگامی حالات,shoba-e-hangami halaat,high,ایمرجنسی is a transliterated English word; the suggested phrase denotes the emergency department.,auto_fixed
+cataract surgery,2,replaced,موتیا کا آپریشن,motia ka operation,agree,keep_proposal,موتیا کا آپریشن,motia ka operation,high,This is the commonly understood Urdu expression for cataract surgery.,agree
+cavity varnish,2,kept,,,agree,keep_english,,,high,This specialized dental material lacks a commonly understood Urdu name.,agree
+cell membrane,2,replaced,خلیاتی جھلی,khaliyati jhilli,agree,keep_proposal,خلیاتی جھلی,khaliyati jhilli,high,The proposal correctly and naturally denotes the cell membrane.,agree
+cell-rich zone,2,kept,,,disagree,use_replacement,خلیات سے بھرپور حصہ,khaliyaat se bharpoor hissa,high,The suggested phrase accurately describes a cell-rich zone in understandable Urdu.,disagree_not_adopted
+cephalometric analysis,2,kept,,,agree,keep_english,,,high,A precise and commonly understood Urdu equivalent for this specialized analysis is unavailable.,agree
+cerebrospinal fluid,2,replaced,دماغ اور ریڑھ کی ہڈی کا سیال,dimagh aur reedge ki haddi ka siaal,agree,keep_proposal,دماغ اور ریڑھ کی ہڈی کا سیال,dimagh aur reedge ki haddi ka siaal,medium,The descriptive phrase conveys the fluid associated with the brain and spinal cord.,agree
+cervical dilation,2,replaced,بچہ دانی کے منہ کا کھلنا,bachadani ke munh ka khulna,agree,keep_proposal,بچہ دانی کے منہ کا کھلنا,bachadani ke munh ka khulna,high,The phrase correctly describes dilation of the cervix during labor.,agree
+chloride,2,kept,,,agree,keep_english,,,high,Chloride has no commonly understood non-English Urdu equivalent.,agree
+chronic obstructive pulmonary disease,2,kept,,,agree,keep_english,,,medium,"There is no concise, commonly understood Urdu equivalent that preserves the full diagnosis.",agree
+circular rna,2,kept,,,agree,keep_english,,,medium,This specialized molecular term lacks a commonly understood fully Urdu equivalent.,agree
+circulatory system,2,replaced,نظام دوران خون,nizam e dauran e khoon,agree,keep_proposal,نظام دوران خون,nizam e dauran e khoon,high,This is the established Urdu term for the circulatory system.,agree
+class ii light cured composite restoration,2,kept,,,agree,keep_english,,,high,The full technical dental term has no commonly understood Urdu equivalent.,agree
+cleft lip,2,replaced,کٹے ہوئے ہونٹ,kate hue hont,agree,keep_proposal,کٹے ہوئے ہونٹ,kate hue hont,high,The proposal is a commonly understood expression for cleft lip.,agree
+clinical staging,2,replaced,بیماری کے مرحلے کی طبی درجہ بندی,beemari ke marhale ki tibbi darja bandi,agree,keep_proposal,بیماری کے مرحلے کی طبی درجہ بندی,beemari ke marhale ki tibbi darja bandi,medium,The phrase conveys clinical classification of the disease stage.,agree
+cmv,2,kept,,,agree,keep_english,,,high,The virus abbreviation has no commonly understood Urdu equivalent.,agree
+cognition,2,replaced,قوتِ ادراک,qowat-e-idraak,disagree,use_replacement,سوچنے سمجھنے کی صلاحیت,sochne samajhne ki salahiyat,medium,The proposal is formal and less readily understood than this everyday equivalent.,disagree_not_adopted
+collagen,2,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for this protein.,agree
+conduction,2,replaced,ایصال,eesal,disagree,use_replacement,عصبی پیغام کی ترسیل,asabi paigham ki tarseel,medium,ایصال is bookish; the suggested phrase conveys nerve impulse conduction more clearly.,disagree_not_adopted
+condylar fracture,2,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for condylar fracture.,agree
+congenital disease,2,replaced,پیدائشی بیماری,pidaishi bimari,agree,keep_proposal,پیدائشی بیماری,pidaishi bimari,high,The proposal correctly means a disease present from birth.,agree
+cornea,2,replaced,قرنیہ,qarnia,agree,keep_proposal,قرنیہ,qarnia,high,قرنیہ is the established Urdu term for the cornea.,agree
+coronary artery bypass graft,2,replaced,بائی پاس,bypass,disagree,keep_english,,,high,بائی پاس is an English borrowing and does not specify a coronary artery graft.,in_slim_review
+covid-19,2,replaced,کورونا وائرس,corona virus,disagree,keep_english,,,high,کورونا وائرس is an English borrowing and names a virus rather than the specific disease.,in_slim_review
+crackles,2,replaced,پھیپھڑوں کی کھڑکھڑاہٹ,phephron ki kharkharahat,agree,keep_proposal,پھیپھڑوں کی کھڑکھڑاہٹ,phephron ki kharkharahat,medium,The phrase reasonably describes crackling sounds heard in the lungs.,agree
+crown fracture,2,kept,,,disagree,use_replacement,دانت کے تاج کا ٹوٹنا,daant ke taaj ka tootna,medium,The suggested phrase accurately describes a fracture of the tooth crown.,disagree_not_adopted
+crude birth rate,2,replaced,خام شرح پیدائش,khaam sharah e pedaish,agree,keep_proposal,خام شرح پیدائش,khaam sharah-e-paidaish,medium,This is the established Urdu demographic term for crude birth rate.,agree
+cyclin d1,2,kept,,,agree,keep_english,,,high,This specific protein name has no commonly understood Urdu equivalent.,agree
+cytokinesis,2,kept,,,agree,keep_english,,,high,"The proposed alternative means cell division generally, not specifically cytoplasmic division.",agree
+deflation rate,2,kept,,,disagree,use_replacement,امپلانٹ سے سیال نکلنے کی شرح,implant se sayal nikalne ki sharah,medium,In this context the rate of fluid loss from implants can be expressed clearly in Urdu.,disagree_not_adopted
+deformity,2,replaced,معذوری,mazoori,disagree,use_replacement,بدشکلی,badshakli,high,"معذوری means disability, whereas بدشکلی means deformity.",auto_fixed
+demineralization,2,replaced,معدنیات کی کمی,madaniyat ki kami,disagree,use_replacement,معدنیات کا نکلنا,madaniyat ka nikalna,medium,"Demineralization is the loss of minerals, not merely a deficiency.",disagree_not_adopted
+dental lamina,2,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for this embryological structure.,agree
+dental material,2,replaced,دانتوں کا مواد,daanton ka mawaad,disagree,use_replacement,دانتوں کے علاج میں استعمال ہونے والا مواد,daanton ke ilaaj mein istemal hone wala mawaad,high,دانتوں کا مواد can mean material making up teeth rather than material used in dentistry.,disagree_not_adopted
+dentin conditioner,2,kept,,,agree,keep_english,,,high,This specialized dental material has no commonly understood precise Urdu equivalent.,agree
+diabetes mellitus,2,replaced,ذیابیطس,ziyabetes,agree,keep_proposal,ذیابیطس,ziyabetes,high,ذیابیطس is the established Urdu term for diabetes mellitus.,agree
+digital radiography,2,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for digital radiography.,agree
+distal femur,2,kept,,,disagree,use_replacement,ران کی ہڈی کا نچلا سرا,raan ki haddi ka nichla sira,high,The lower end of the thigh bone accurately identifies the distal femur.,disagree_not_adopted
+dopamine,2,kept,,,agree,keep_english,,,high,This drug and neurotransmitter has no commonly understood Urdu equivalent.,agree
+drug,2,replaced,دوا,dawa,agree,keep_proposal,دوا,dawa,high,دوا correctly means a medication in this context.,agree
+dysarthrosis,2,kept,,,agree,keep_english,,,high,The rejected phrase is too general to capture this specific joint abnormality.,agree
+ecg,2,kept,,,agree,keep_english,,,high,ECG is the commonly understood name for this test.,agree
+ectopic pregnancy,2,replaced,رحم سے باہر حمل,rehem se bahar hamal,agree,keep_proposal,رحم سے باہر حمل,rehem se bahar hamal,high,The phrase accurately describes an ectopic pregnancy.,agree
+edema,2,replaced,سوجن,sojan,agree,keep_proposal,سوجن,sojan,high,This is a common equivalent for edema in context.,agree
+eeg,2,kept,,,agree,keep_english,,,high,EEG is more readily recognized than its technical Urdu equivalent.,agree
+efferent tract,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specialized tract.,agree
+electrocardiogram,2,kept,,,agree,keep_english,,,high,The English term or its abbreviation ECG is commonly used.,agree
+electrophoresis,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this laboratory technique.,agree
+emergency room,2,replaced,شعبہ حادثات,shoba-e-haadsaat,disagree,use_replacement,ہنگامی شعبہ,hangami shoba,medium,The proposed term is bookish and can suggest an accidents-only department.,in_slim_review
+enamel,2,replaced,دانت کی اوپری طے,daant ki oopri teh,disagree,use_replacement,دانت کی بیرونی سخت تہہ,daant ki bairuni sakht teh,high,The proposal misspells تہہ and does not specify the hard outer layer.,auto_fixed
+enamel prism,2,kept,,,agree,keep_english,,,high,This dental microscopic structure has no commonly understood Urdu equivalent.,agree
+enasidenib,2,kept,,,agree,keep_english,,,high,This drug name has no ordinary Urdu equivalent.,agree
+encephalitis,2,replaced,ورم دماغ,waram-e-dimagh,disagree,use_replacement,دماغ کی سوزش,dimagh ki sozish,high,"The proposed phrase is bookish, whereas this equivalent is clearer.",disagree_not_adopted
+endocarditis,2,kept,,,disagree,use_replacement,دل کی اندرونی جھلی کی سوزش,dil ki androoni jhilli ki sozish,medium,Inflammation of the heart's inner lining is an understandable equivalent.,disagree_not_adopted
+endocrine system,2,replaced,نظام غدد ناقلہ,nizam e ghudad naqla,disagree,use_replacement,ہارمون بنانے والے غدود کا نظام,hormone banane wale ghudood ka nizam,medium,The proposed technical term is bookish and not commonly understood.,disagree_not_adopted
+endodontically treated,2,replaced,روٹ کنال شدہ دانت,root canal shuda daant,disagree,keep_english,,,high,The proposal retains the English term root canal and adds a noun.,disagree_not_adopted
+endometriotic lesion,2,kept,,,agree,keep_english,,,high,"There is no concise, commonly understood Urdu equivalent for this specific lesion.",agree
+endotracheal tube,2,replaced,سائنس کی نالی کی ٹیوب,saans ki naali ki tube,disagree,keep_english,,,high,"The script contains a typo, and the proposed phrase retains the English word tube.",in_slim_review
+epidemic,2,replaced,وباء,waba,agree,keep_proposal,وباء,waba,high,This is a commonly understood equivalent for an epidemic.,agree
+esophageal varices,2,kept,,,disagree,use_replacement,خوراک کی نالی کی پھولی ہوئی رگیں,khurak ki naali ki phooli hui ragein,high,Dilated veins of the food pipe is an understandable and medically accurate description.,disagree_not_adopted
+ethanol,2,kept,,,agree,keep_english,,,high,Ordinary Urdu terms for alcohol do not uniquely identify ethanol in this biochemical context.,agree
+exacerbation,2,replaced,بیماری کی شدت میں اضافہ,beemari ki shiddat mein izaafa,agree,keep_proposal,بیماری کی شدت میں اضافہ,beemari ki shiddat mein izaafa,high,The phrase accurately conveys worsening of disease severity.,agree
+extracellular vesicle,2,kept,,,agree,keep_english,,,high,The technical biological structure lacks a commonly understood Urdu equivalent.,agree
+facial plate,2,kept,,,agree,keep_english,,,high,The suggested descriptive translation does not precisely identify the dental bony plate.,agree
+facial porcelain inlay,2,kept,,,agree,keep_english,,,high,This specialized dental restoration lacks a commonly understood Urdu equivalent.,agree
+factor viii,2,kept,,,agree,keep_english,,,high,The specific clotting factor is normally identified by its English name.,agree
+falx cerebri,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific anatomical structure.,agree
+fatty acid,2,replaced,چربیلا تیزاب,charbeela tezaab,disagree,keep_english,,,medium,The proposed literal translation is not commonly understood in ordinary Urdu.,disagree_not_adopted
+fetal demise,2,replaced,جنین کی موت,janeen ki maut,agree,keep_proposal,جنین کی موت,janeen ki maut,high,The proposal correctly means death of the fetus.,agree
+fetus,2,replaced,جنین,janeen,agree,keep_proposal,جنین,janeen,high,جنین is an established Urdu equivalent for fetus.,agree
+fibrinogen,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific protein.,agree
+fibroblast,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this cell type.,agree
+fine-needle aspiration cytology,2,replaced,باریک سوئی کے ذریعے خلیات کا معائنہ,bareek suee ke zariye khaliyat ka muaina,disagree,use_replacement,باریک سوئی سے کھینچے گئے خلیات کا معائنہ,bareek sui se kheenche gaye khaliyat ka muaina,high,"The proposal omits aspiration, which is essential to the procedure.",disagree_not_adopted
+fluid,2,replaced,سیال,siaal,agree,keep_proposal,سیال,siaal,high,سیال is an established Urdu equivalent for fluid.,agree
+foley catheter,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name that identifies this specific catheter.,agree
+foley's catheter,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name that identifies this specific catheter.,agree
+fructose-6-phosphate,2,kept,,,agree,keep_english,,,high,This specific biochemical compound has no commonly understood Urdu equivalent.,agree
+gastrointestinal stromal tumour,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that preserves the specific tumour type.,agree
+gastrulation,2,kept,,,agree,keep_english,,,high,This embryological process has no commonly understood Urdu equivalent.,agree
+gene expression,2,replaced,جینیاتی اظہار,jeenyati izhar,agree,keep_proposal,جینیاتی اظہار,jeenyati izhar,medium,جینیاتی اظہار is an established Urdu rendering of gene expression.,agree
+genome,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for genome.,agree
+gingival area,2,replaced,مسوڑھے کا علاقہ,masoorhe ka ilaqa,agree,keep_proposal,مسوڑھے کا علاقہ,masoorhe ka ilaqa,high,The proposal naturally means the gum area.,agree
+glioblastoma,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific tumour.,agree
+glucogenic amino acid,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this biochemical category.,agree
+gluconeogenesis,2,kept,,,agree,keep_english,,,high,This metabolic process has no commonly understood Urdu equivalent.,agree
+glucose-6-phosphate,2,kept,,,agree,keep_english,,,high,This specific biochemical compound has no commonly understood Urdu equivalent.,agree
+glycogenesis,2,kept,,,agree,keep_english,,,high,This metabolic process has no commonly understood Urdu equivalent.,agree
+glycogenolysis,2,kept,,,agree,keep_english,,,high,This metabolic process has no commonly understood Urdu equivalent.,agree
+gnrh agonist,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific drug class.,agree
+goitre,2,replaced,گھینگھا,ghengha,agree,keep_proposal,گھینگھا,ghengha,high,گھینگھا is a commonly understood Urdu term for goitre.,agree
+golimumab,2,kept,,,agree,keep_english,,,high,This drug name has no separate commonly understood Urdu equivalent.,agree
+granular dystrophy,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific corneal dystrophy.,agree
+guided tissue regeneration,2,kept,,,agree,keep_english,,,high,The proposed literal translation is too technical and unfamiliar for ordinary Urdu speakers.,agree
+guiding plane,2,kept,,,agree,keep_english,,,high,This dental prosthetic term has no commonly understood Urdu equivalent.,agree
+halofantrine,2,kept,,,agree,keep_english,,,high,Halofantrine is a drug name without a separate common Urdu equivalent.,agree
+hba2,2,kept,,,agree,keep_english,,,high,HbA2 is a specific hemoglobin designation with no common Urdu equivalent.,agree
+hdl,2,kept,,,agree,keep_english,,,high,HDL is a specific laboratory abbreviation without a common precise Urdu equivalent.,agree
+herpes zoster,2,replaced,چبل,chambal,disagree,use_replacement,ناگن,naagan,medium,"The proposed spelling and Roman form do not match, and چمبل commonly refers to eczema rather than shingles.",in_slim_review
+histology,2,replaced,بافتِیات,baftiyat,disagree,keep_english,,,high,بافتیات is a technical term unlikely to be understood by ordinary Urdu speakers.,in_slim_review
+hydrocephalus,2,replaced,سرمیں پانی بھرنا,sar mein paani bharna,agree,keep_proposal,سر میں پانی بھرنا,sar mein paani bharna,medium,"This is a commonly understood description of hydrocephalus, especially in an infant.",agree
+hydroxyapatite crystal,2,kept,,,agree,keep_english,,,high,This specific chemical crystal has no commonly understood Urdu equivalent.,agree
+hypertension,2,replaced,ہائی بلڈ پریشر,high blood pressure,disagree,use_replacement,خون کا دباؤ زیادہ ہونا,khoon ka dabao zyada hona,high,The proposal is an English phrase rather than an Urdu replacement.,auto_fixed
+idiopathic cholestasis,2,kept,,,agree,keep_english,,,medium,The literal translation uses technical vocabulary that is not commonly understood.,agree
+imatinib,2,kept,,,agree,keep_english,,,high,Imatinib is a drug name without a separate common Urdu equivalent.,agree
+immunization,2,replaced,تطعیم,tateem,disagree,use_replacement,ٹیکے لگانا,teekay lagana,high,"تطعیم is bookish, whereas the suggested phrase is commonly understood in this vaccination context.",in_slim_review
+inbreeding coefficient,2,kept,,,agree,keep_english,,,high,The proposed literal translation is not a commonly understood term for this genetic coefficient.,agree
+inflammation,2,replaced,سوزش,sozish,agree,keep_proposal,سوزش,sozish,high,سوزش is a common and accurate equivalent of inflammation.,agree
+intensive care unit,2,replaced,شعبہ نگہداشتِیدہ,shoba e nigahdasht e zeeda,disagree,use_replacement,انتہائی نگہداشت کا شعبہ,intehai nigahdasht ka shoba,high,"The proposed Urdu phrase is malformed, whereas the suggested phrase correctly describes the unit.",auto_fixed
+interdental bone,2,replaced,دانتوں کے درمیان کی ہڈی,danton ke darmiyan ki haddi,agree,keep_proposal,دانتوں کے درمیان کی ہڈی,danton ke darmiyan ki haddi,high,The proposal accurately and naturally describes the bone between teeth.,agree
+intern,2,replaced,ہاؤس سرجن,house surgeon,disagree,use_replacement,زیر تربیت ڈاکٹر,zer-e-tarbiyat doctor,medium,"House surgeon is an English title, while the suggested phrase conveys the trainee role in Urdu.",disagree_not_adopted
+intracranial pressure,2,replaced,کھوپڑی کے اندر کا دباؤ,khopri ke andar ka dabao,agree,keep_proposal,کھوپڑی کے اندر کا دباؤ,khopri ke andar ka dabao,high,The proposal accurately describes pressure inside the skull.,agree
+intravenous,2,replaced,وریدی,wareedi,disagree,use_replacement,رگ کے ذریعے,rag ke zariye,high,"وریدی is technical, while the suggested phrase clearly conveys administration through a vein.",in_slim_review
+intravenous fluid,2,replaced,وریدی سیال,wareedi sayaal,disagree,use_replacement,رگ میں چڑھایا جانے والا مائع,rag mein charhaya jane wala maya,high,"وریدی سیال is technical, whereas the suggested phrase is more readily understood.",disagree_not_adopted
+intubated,2,replaced,سانس کی نالی میں ٹیوب لگی ہوئی,saans ki naali mein tube lagi hui,agree,keep_proposal,سانس کی نالی میں ٹیوب لگی ہوئی,saans ki naali mein tube lagi hui,high,The phrase clearly describes an endotracheal tube being in place in this context.,agree
+ionizing radiation,2,replaced,آئنائزنگ شعاعیں,ionizing shuaaen,disagree,keep_english,,,high,The proposal retains the English technical qualifier and has no commonly understood precise Urdu substitute.,disagree_not_adopted
+iron,2,replaced,لوہا,loha,agree,keep_proposal,لوہا,loha,high,لوہا is the common Urdu word for the element iron.,agree
+ischemic stroke,2,replaced,دماغی شریان کی بندش کا فالج,dimaghi sharyan ki bandish ka falaj,agree,keep_proposal,دماغی شریان کی بندش کا فالج,dimaghi sharyan ki bandish ka falaj,medium,The phrase conveys a stroke caused by blockage of a brain artery.,agree
+jugular venous pressure,2,replaced,گردن کی ورید کا دباؤ,gardan ki wareed ka dabao,agree,keep_proposal,گردن کی ورید کا دباؤ,gardan ki wareed ka dabao,medium,The phrase reasonably conveys pressure in the jugular vein.,agree
+ketosis,2,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent.,agree
+kidney,2,replaced,گردہ,gurda,agree,keep_proposal,گردہ,gurda,high,This is the common Urdu word for kidney.,agree
+laryngoscopy,2,kept,,,agree,keep_english,,,medium,There is no commonly used concise Urdu term for this procedure.,agree
+laryngospasm,2,replaced,حلق کا جکڑاؤ,halq ka jakrao,disagree,use_replacement,حنجرے کے پٹھوں کا اچانک سکڑنا,hanjray ke pathon ka achanak sikurna,medium,The proposal refers broadly to the throat rather than spasm of the larynx.,disagree_not_adopted
+lateral incisor,2,replaced,بغل کا سامنے والا دانت,baghal ka samne wala daant,disagree,keep_english,,,medium,The proposed wording does not clearly identify this specific tooth.,in_slim_review
+ldl,2,kept,,,agree,keep_english,,,high,LDL is the standard label in a lipid profile and has no common precise Urdu equivalent.,agree
+lead poisoning,2,replaced,سیسے کا زہر,seese ka zahar,disagree,use_replacement,سیسے سے زہریلا پن,seesay se zahreela pan,medium,The proposal denotes lead poison rather than the condition of lead poisoning.,disagree_not_adopted
+lepromin test,2,kept,,,agree,keep_english,,,high,The specific test has no commonly understood Urdu name.,agree
+leprosy,2,replaced,کوڑھ,koorh,agree,keep_proposal,کوڑھ,koorh,high,This is a commonly understood Urdu name for leprosy.,agree
+lipid profile,2,replaced,چرپی کا معائنہ,charbi ka muaina,disagree,use_replacement,خون میں چکنائیوں کے ٹیسٹ,khoon mein chiknaiyon ke test,medium,The proposal is misspelled and does not specify the blood tests.,in_slim_review
+local anesthesia,2,replaced,مقامی بے ہوشی,muqami behoshi,disagree,use_replacement,جسم کے مخصوص حصے کو سن کرنا,jism ke makhsoos hissay ko sunn karna,high,"Local anesthesia causes numbness in an area, not loss of consciousness.",auto_fixed
+lumbar puncture,2,replaced,ریڑھ کی ہڈی سے پانی نکالنا,reedh ki haddi se paani nikalna,disagree,keep_english,,,high,The proposal incorrectly suggests fluid is removed from the spinal cord or bone and does not cover all lumbar punctures.,auto_fixed
+lymph node metastasis,2,replaced,لمفی غدود میں کینسر کا پھیلاؤ,lymphatic ghadood mein cancer ka phelaw,disagree,use_replacement,لمف کی گلٹیوں میں سرطان کا پھیلاؤ,limf ki giltiyon mein sartan ka phelao,medium,"The proposed Roman form does not match the script, and its cancer term remains English.",disagree_not_adopted
+lymphadenopathy,2,replaced,گلٹیوں کا بڑھنا,giltiyon ka barhna,disagree,use_replacement,لمف کی گلٹیوں کا بڑھنا,limf ki giltiyon ka barhna,medium,The proposal does not specify that the enlarged lumps are lymph nodes.,disagree_not_adopted
+lymphatic drainage,2,replaced,لمفی نظام کا بہاؤ,lymphatic nizam ka bahao,disagree,keep_english,,,high,Flow of the lymphatic system is not a precise description of regional lymphatic drainage.,disagree_not_adopted
+lytic lesion,2,kept,,,agree,keep_english,,,medium,There is no commonly understood concise equivalent for this specific radiological finding.,agree
+maculopapular rash,2,replaced,سرخ دانے,surkh dane,disagree,keep_english,,,high,Red bumps do not convey the combination of flat spots and raised papules.,disagree_not_adopted
+malocclusion,2,replaced,دانتوں کی بدمزاجی,daanton ki galat banawat,disagree,use_replacement,دانتوں کا ٹھیک طرح سے نہ ملنا,daanton ka theek tarah se na milna,high,The proposed Urdu means bad temper and does not match the Roman form.,auto_fixed
+mandibular,2,replaced,نچلے جبڑے کا,nichlay jabray ka,agree,keep_proposal,نچلے جبڑے کا,nichlay jabray ka,high,This is a clear equivalent of mandibular.,agree
+mandibular second premolar,2,replaced,نچلے جبڑے کی دوسری چھوٹی ڈاڑھ,nichlay jabray ki doosri choti daarh,agree,keep_proposal,نچلے جبڑے کی دوسری چھوٹی ڈاڑھ,nichlay jabray ki doosri choti daarh,medium,The phrase identifies the second premolar in the lower jaw.,agree
+manic episode,2,replaced,جنون کا دورہ,junoon ka daura,disagree,keep_english,,,high,The proposed phrase suggests a general episode of madness rather than clinical mania.,in_slim_review
+mantle cell lymphoma,2,kept,,,agree,keep_english,,,high,This specific lymphoma subtype has no commonly understood Urdu equivalent.,agree
+marker,2,replaced,نشان دہندہ,nishan dahinda,disagree,keep_english,,,medium,The proposed term is unnatural as a name for a diagnostic biological marker.,disagree_not_adopted
+master gland,2,replaced,نخامیہ غدود,nakhaamiya ghudood,disagree,keep_english,,,high,"The proposal names the pituitary gland rather than translating the question’s term, revealing the answer.",auto_fixed
+mastication,2,replaced,چبانا,chabana,agree,keep_proposal,چبانا,chabana,high,This is the ordinary Urdu word for chewing.,agree
+maxillary central incisor,2,replaced,اوپر والے جبڑے کا مرکزی دانت,uproti jabray ka markazi daant,disagree,use_replacement,اوپری جبڑے کے سامنے کے دو کاٹنے والے دانتوں میں سے ایک,oopri jabray ke samne ke do kaatne walay daanton mein se aik,medium,"The proposal does not specify an incisor, and its Roman form does not match the Urdu.",disagree_not_adopted
+maxillary lateral incisor,2,replaced,اوپر والے جبڑے کا بغلی دانت,uproti jabray ka baghli daant,disagree,use_replacement,اوپری جبڑے میں درمیانی دانت کے ساتھ والا کاٹنے کا دانت,oopri jabray mein darmiyani daant ke saath wala kaatne ka daant,medium,"The proposal omits the incisor distinction, and its Roman form does not match the Urdu.",disagree_not_adopted
+maxillary sinus,2,replaced,اوپری جبڑے کا سائنَس,uprit jabray ka sinus,disagree,use_replacement,اوپری جبڑے میں ہوا کی گہا,oopri jabray mein hawa ki gaha,medium,The proposal retains the English word sinus; the suggested phrase describes the anatomical cavity.,disagree_not_adopted
+maxillary transverse width,2,replaced,اوپری جبڑے کی چوڑائی,upri jabray ki chodai,agree,keep_proposal,اوپری جبڑے کی چوڑائی,upri jabray ki chodai,high,The upper jaw’s width expresses its transverse dimension.,agree
+mean corpuscular hemoglobin,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific blood index.,agree
+mean corpuscular hemoglobin concentration,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific blood index.,agree
+mean corpuscular volume,2,replaced,ریڈ سیل کا اوسط سائز,red cell ka ousat size,disagree,use_replacement,خون کے سرخ خلیوں کا اوسط حجم,khoon ke surkh khaliyon ka ausat hajm,high,"The proposal retains English words, while the suggested phrase specifies average red-cell volume.",auto_fixed
+mentalis muscle,2,replaced,ٹھوڑی کے پٹھے,thoodi kay patthay,disagree,keep_english,,,high,Chin muscles is broader than the specific mentalis muscle.,disagree_not_adopted
+methionine,2,kept,,,agree,keep_english,,,high,This amino acid has no commonly understood Urdu equivalent.,agree
+midazolam,2,kept,,,agree,keep_english,,,high,The drug’s generic name has no common Urdu equivalent.,agree
+midline diastema,2,replaced,سامنے کے دانتوں کے درمیان خلا,samney kay daanton kay darmiyan khala,disagree,use_replacement,سامنے کے دو درمیانی دانتوں کے درمیان خلا,samne ke do darmiyani daanton ke darmiyan khala,high,The proposal could refer to a gap between front teeth away from the midline.,in_slim_review
+midline laparotomy,2,replaced,پیٹ کا درمیانی چیرا,pait ka darmiyani cheera,agree,keep_proposal,پیٹ کا درمیانی چیرا,pait ka darmiyani cheera,high,"In this surgical approach, the phrase conveys an abdominal incision along the midline.",agree
+midwife,2,replaced,دائی,daai,agree,keep_proposal,دائی,daai,high,This is a commonly understood Urdu word for a birth attendant or midwife.,agree
+mixed episode,2,replaced,مخلوط کیفیت کا دورہ,makhloot kaifyat ka daura,disagree,keep_english,,,medium,The proposed phrase is vague and does not clearly convey a bipolar mixed episode.,disagree_not_adopted
+molar,2,replaced,داڑھ,daarh,agree,keep_proposal,داڑھ,daarh,high,This is the common Urdu word for a molar tooth.,agree
+monocyte count,2,replaced,مونو سائیٹ کی تعداد,monocyte ki tadad,disagree,keep_english,,,high,The proposal retains the English cell name and there is no commonly understood Urdu equivalent for it.,disagree_not_adopted
+muscle cell,2,replaced,عضلاتی خلیہ,azlaati khaliya,agree,keep_proposal,عضلاتی خلیہ,azlaati khaliya,medium,This is a correct Urdu expression for a muscle cell.,agree
+mutation,2,replaced,تغیر,taghayyur,disagree,use_replacement,جینیاتی تبدیلی,jiniyati tabdeeli,high,The proposal means change generally and does not specify a genetic change.,auto_fixed
+neoadjuvant,2,kept,,,agree,keep_english,,,high,"There is no concise, commonly understood Urdu equivalent for this treatment designation.",agree
+neonatal death,2,replaced,نوائیدہ بچے کی موت,nawaida bachay ki maut,disagree,use_replacement,نوزائیدہ بچے کی موت,nauzaida bachay ki maut,high,The proposed Urdu and Roman forms misspell the standard word for newborn.,auto_fixed
+neonatal mortality rate,2,replaced,نوزائیدہ بچوں کی شرح اموات,nawazaida bachon ki sharah amwaat,agree,keep_proposal,نوزائیدہ بچوں کی شرح اموات,nawazaida bachon ki sharah amwaat,high,This is a clear Urdu equivalent for the neonatal mortality rate.,agree
+neurocysticercosis,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name that precisely identifies this infection.,agree
+nf-kb,2,kept,,,agree,keep_english,,,high,This molecular designation has no common Urdu equivalent.,agree
+nitrate,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this drug class.,agree
+nonproliferative breast disease,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent preserving the pathological distinction.,agree
+obstructive sleep apnea,2,replaced,انسدادی سلیپ اپنیا,insidadi sleep apnea,disagree,use_replacement,نیند میں سانس کی نالی بند ہونے سے سانس رکنا,neend mein saans ki naali band hone se saans rukna,medium,The proposal retains sleep apnea in English; the replacement describes the obstruction and interrupted breathing.,disagree_not_adopted
+odontoblast,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific cell type.,agree
+omaveloxolone,2,kept,,,agree,keep_english,,,high,This specific drug name has no Urdu equivalent.,agree
+onlay,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific dental restoration.,agree
+optic neuritis,2,replaced,عصب بصری کی سوزش,asab-e-basri ki sozish,disagree,use_replacement,آنکھ کی بینائی کی نس کی سوزش,aankh ki beenai ki nas ki sozish,medium,The proposal is medically correct but uses a technical phrase less familiar to ordinary speakers.,disagree_not_adopted
+optogenetics,2,kept,,,agree,keep_english,,,high,This specialized technique has no commonly understood Urdu equivalent.,agree
+oral candidiasis,2,replaced,منہ کا کینڈیڈیاسس,muh ka candidiasis,disagree,keep_english,,,medium,"The proposal retains candidiasis in English, while a generic mouth fungal infection is less specific.",disagree_not_adopted
+orthostatic hypotension,2,kept,,,disagree,use_replacement,کھڑے ہونے پر بلڈ پریشر کا گرنا,khare hone par blood pressure ka girna,medium,A commonly understood phrase describes the characteristic drop in blood pressure on standing.,disagree_not_adopted
+osteomyelitis,2,replaced,ہڈی کا انفیکشن,haddi ka infection,disagree,use_replacement,ہڈی کا جرثومی انفیکشن,haddi ka jarseemi infection,medium,"The proposal uses the English word infection, while this phrase clarifies the infectious bone disease.",disagree_not_adopted
+ototoxic,2,replaced,کان کے لیے زہریلا,kaan ke liye zahreela,agree,keep_proposal,کان کے لیے زہریلا,kaan ke liye zahreela,high,The phrase correctly conveys toxicity to the ear.,agree
+oxygen saturation level,2,replaced,آکسیجن کی مقدار کا لیول,oxygen ki miqdar ka level,disagree,keep_english,,,high,The proposal means oxygen quantity rather than saturation and retains English words.,in_slim_review
+palatogingival groove,2,kept,,,agree,keep_english,,,high,This specific dental anatomical term lacks a commonly understood Urdu equivalent.,agree
+pancreatic cancer,2,replaced,لبلبے کا کینسر,lablabe ka cancer,disagree,keep_english,,,high,"The proposal retains cancer in English, and ordinary alternatives do not reliably preserve its meaning.",auto_fixed
+panfacial trauma,2,replaced,پورے چہرے کا ٹروما,poore chehre ka trauma,disagree,use_replacement,پورے چہرے پر شدید چوٹ,poore chehre par shadeed chot,medium,The proposal retains trauma in English; the replacement describes extensive facial injury.,disagree_not_adopted
+parathyroid hormone,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific hormone.,agree
+parkinson disease,2,kept,,,agree,keep_english,,,medium,A commonly understood Urdu name that specifically identifies Parkinson disease is lacking.,agree
+parotid duct,2,kept,,,agree,keep_english,,,medium,An ordinary Urdu phrase for this duct would not reliably identify the specific salivary gland.,agree
+partograph,2,kept,,,agree,keep_english,,,high,This specialized labor-monitoring chart has no commonly understood Urdu name.,agree
+penis,2,replaced,عضو تناسل,uzw-e-tanasul,agree,keep_proposal,عضو تناسل,uzw-e-tanasul,high,This is a commonly understood polite term for the penis in context.,agree
+percussion,2,replaced,تھپتھپانا,thapthapana,agree,keep_proposal,تھپتھپانا,thapthapana,high,Tapping conveys the examination maneuver in this dental context.,agree
+perforation,2,replaced,سوراخ,soorakh,agree,keep_proposal,سوراخ,soorakh,high,A hole in the appendix conveys perforation in this context.,agree
+periapical lesion,2,replaced,پیری ایپیکل زخم,periapical zakham,disagree,keep_english,,,high,The proposal retains periapical in English and calls a lesion a wound.,disagree_not_adopted
+periapical pathology,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that preserves this classification term.,agree
+periosteal reaction,2,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent.,agree
+phenotype,2,kept,,,agree,keep_english,,,medium,Technical Urdu alternatives are not commonly understood in this context.,agree
+phosphorylation,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this biochemical process.,agree
+photosynthesis,2,replaced,ضیائی تالیف,ziyai taleef,agree,keep_proposal,ضیائی تالیف,ziyai taleef,high,This is the standard Urdu term for photosynthesis.,agree
+pinna,2,replaced,کان کی لو,kaan ki lo,disagree,use_replacement,کان کا بیرونی حصہ,kaan ka bairooni hissa,high,"کان کی لو means the earlobe, not the whole external ear.",auto_fixed
+placenta,2,replaced,أنول,aanwal,agree,keep_proposal,أنول,aanwal,medium,"آنول is a commonly understood word for the placenta, although this spelling is unusual.",agree
+plasma protein,2,kept,,,agree,keep_english,,,high,"A precise, commonly understood Urdu equivalent is not available.",agree
+plasmodium,2,kept,,,agree,keep_english,,,high,The genus name has no commonly understood Urdu equivalent.,agree
+poliosis circumscripta,2,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu name for this condition.,agree
+polycarboxylate cement,2,kept,,,agree,keep_english,,,high,This specific dental material has no commonly understood Urdu equivalent.,agree
+posterior pharyngeal wall,2,replaced,حلق کی پچھلی دیوار,halaq ki pichhli deewar,agree,keep_proposal,حلق کی پچھلی دیوار,halaq ki pichhli deewar,high,The phrase accurately and naturally describes the posterior pharyngeal wall.,agree
+potassium channel,2,kept,,,agree,keep_english,,,high,There is no commonly understood fully Urdu equivalent for this molecular structure.,agree
+precocious puberty,2,replaced,قبل از وقت بلوغت,qabal az waqt balooghat,agree,keep_proposal,قبل از وقت بلوغت,qabal az waqt balooghat,high,The proposed phrase accurately means premature onset of puberty.,agree
+presynaptic terminal,2,kept,,,agree,keep_english,,,high,"There is no precise, commonly understood Urdu equivalent.",agree
+preterm infant,2,replaced,قبل از وقت بچے,qabal az waqt bachay,disagree,use_replacement,قبل از وقت پیدا ہونے والا بچہ,qabal az waqt paida honay wala bachcha,high,The proposal omits birth and is an incomplete and unnatural phrase.,auto_fixed
+primary herpetic gingivostomatitis,2,kept,,,agree,keep_english,,,high,"There is no concise, commonly understood Urdu equivalent for this specific diagnosis.",agree
+primary systemic vasculitis,2,kept,,,agree,keep_english,,,high,A precise and commonly understood Urdu equivalent is unavailable.,agree
+progeria,2,replaced,قبل از وقت بڑھاپا,qabl az waqt barhapa,agree,keep_proposal,قبل از وقت بڑھاپا,qabl az waqt barhapa,medium,The phrase is a readily understood description of premature aging in progeria.,agree
+proliferative breast disease,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that preserves the pathological distinction.,agree
+prothrombin,2,kept,,,agree,keep_english,,,high,This specific clotting protein has no commonly understood Urdu equivalent.,agree
+protoporphyrinogen oxidase,2,kept,,,agree,keep_english,,,high,This enzyme has no commonly understood Urdu equivalent.,agree
+proximal femur,2,replaced,ران کی ہڈی کا اوپری حصہ,raan ki haddi ka meena hissa,disagree,use_replacement,ران کی ہڈی کا اوپری حصہ,raan ki haddi ka oopari hissa,high,"The Urdu is appropriate, but the proposed Roman Urdu does not match اوپری.",auto_fixed
+ptosis,2,replaced,پلک کا جھکنا,palak ka jhukna,agree,keep_proposal,پلک کا جھکنا,palak ka jhukna,high,The phrase correctly describes drooping of the eyelid.,agree
+purkinje cell,2,kept,,,agree,keep_english,,,high,This eponymous cell type has no commonly understood Urdu equivalent.,agree
+pyrexia of unknown origin,2,replaced,نا معلوم وجہ کا بخار,na maloom wajah ka bukhar,agree,keep_proposal,نا معلوم وجہ کا بخار,na maloom wajah ka bukhar,high,The phrase accurately means fever of unknown origin.,agree
+radicular bone,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific dental term.,agree
+radiodensity,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this imaging property.,agree
+radiopaque,2,replaced,شعاعوں کو روکنے والا,shuaon ko rokne wala,agree,keep_proposal,شعاعوں کو روکنے والا,shuaon ko rokne wala,medium,The proposal understandably describes a substance that blocks imaging rays.,agree
+radiovisiography,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this digital imaging technique.,agree
+rbc,2,replaced,سرخ خلیات,surkh khaliyat,disagree,use_replacement,خون کے سرخ خلیے,khoon ke surkh khaliye,high,"The proposal omits blood, making the cell type less specific.",disagree_not_adopted
+rebound tenderness,2,replaced,دبانے کے بعد چھوڑنے پر درد,dabane ke baad chhorne par dard,agree,keep_proposal,دبانے کے بعد چھوڑنے پر درد,dabane ke baad chhorne par dard,high,The phrase conveys pain on releasing pressure after pressing.,agree
+red cell distribution width,2,kept,,,agree,keep_english,,,medium,"There is no established, commonly understood Urdu name for this laboratory index.",agree
+rehabilitation unit,2,replaced,بخش بحالی کا شعبہ,bakhsh bahali ka shoba,disagree,use_replacement,بحالی کا شعبہ,bahali ka shoba,high,The extra word بخش makes the proposed phrase unnatural.,auto_fixed
+rheumatic heart disease,2,replaced,گٹھیاوی دل کی بیماری,gathiyavi dil ki bimari,disagree,keep_english,,,medium,The proposed adjective is unnatural and may suggest ordinary arthritis rather than rheumatic fever.,disagree_not_adopted
+rheumatoid arthritis,2,replaced,جوڑوں کا درد,joron ka dard,disagree,keep_english,,,high,Joint pain is a symptom and does not identify rheumatoid arthritis.,auto_fixed
+right hemicolectomy,2,kept,,,agree,keep_english,,,medium,"There is no concise, commonly understood Urdu name for this specific operation.",agree
+saponin,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this chemical class.,agree
+sarcoidosis,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific disease.,agree
+sarcoplasmic reticulum,2,kept,,,agree,keep_english,,,high,Its technical Urdu equivalents are not commonly understood.,agree
+sauna,2,kept,,,agree,keep_english,,,medium,Common alternatives for a bathhouse do not precisely identify a sauna.,agree
+sensory fiber,2,replaced,حسی ریشے,hissi reshey,agree,keep_proposal,حسی ریشے,hissi reshey,high,The proposal correctly means sensory fibres.,agree
+serosanguinous fluid,2,replaced,خون ملا پانی,khoon mila paani,disagree,use_replacement,ہلکا خون ملا رقیق سیال,halka khoon mila raqeeq sayal,medium,"The proposal suggests blood mixed with water rather than thin, blood-tinged body fluid.",disagree_not_adopted
+setting time,2,replaced,جمنے کا وقت,jamne ka waqt,agree,keep_proposal,جمنے کا وقت,jamne ka waqt,high,The proposal naturally expresses the time a material takes to set.,agree
+shy-drager syndrome,2,kept,,,agree,keep_english,,,high,This named syndrome has no commonly understood Urdu equivalent.,agree
+solvent,2,replaced,حل کرنے والا مائع,hal karne wala maaye,agree,keep_proposal,حل کرنے والا مائع,hal karne wala maaye,medium,In this context the proposal describes a liquid that dissolves another material.,agree
+sperm,2,replaced,منی,mani,disagree,use_replacement,نطفہ,nutfa,medium,"منی means semen, whereas the question refers to sperm cells.",in_slim_review
+sputum,2,replaced,بلغم,balgham,agree,keep_proposal,بلغم,balgham,high,بلغم is the commonly understood Urdu equivalent of sputum.,agree
+squamous cell carcinoma,2,replaced,اسکوئمس سیل کینسر,squamous cell cancer,disagree,keep_english,,,high,The proposal merely transliterates English and lacks a commonly understood Urdu equivalent.,disagree_not_adopted
+stain,2,replaced,داغ یا رنگ,daag ya rang,disagree,use_replacement,تشخیصی رنگ,tashkheesi rang,high,"A diagnostic dye is intended, not a blemish or either of two alternatives.",auto_fixed
+step back technique,2,kept,,,agree,keep_english,,,high,This specific dental technique has no commonly understood Urdu name.,agree
+sterilization,2,replaced,نستبندی,nasbandi,agree,keep_proposal,نستبندی,nasbandi,high,The term commonly denotes contraceptive sterilization.,agree
+sternal,2,replaced,سینے کی ہڈی,seene ki haddi,agree,keep_proposal,سینے کی ہڈی,seene ki haddi,medium,This commonly understood phrase identifies the sternum; its grammatical ending can be adjusted in context.,agree
+sternal border,2,replaced,سینے کی ہڈی کا کنارہ,seene ki haddi ka kinara,agree,keep_proposal,سینے کی ہڈی کا کنارہ,seene ki haddi ka kinara,high,The phrase correctly describes the edge of the sternum.,agree
+sternal plating,2,replaced,سینے کی ہڈی میں پلیٹ لگانا,seene ki haddi mein plate lagana,disagree,use_replacement,سینے کی ہڈی پر دھاتی تختی لگانا,seene ki haddi par dhaati takhti lagana,medium,"The proposal retains the English word plate, whereas a metal plate can be described in Urdu.",disagree_not_adopted
+stillbirth,2,replaced,مردہ پیدائش,murda paidaish,disagree,use_replacement,بچے کی مردہ پیدائش,bachay ki murda paidaish,high,The proposed wording is unnatural without identifying the baby.,disagree_not_adopted
+strabismus,2,replaced,بھینگا پن,bheengapan,agree,keep_proposal,بھینگا پن,bheengapan,high,This is the common Urdu term for misalignment of the eyes.,agree
+stridor,2,replaced,خرخراہٹ,kharkharahat,disagree,keep_english,,,high,خرخراہٹ is a nonspecific rattling sound and does not reliably distinguish stridor.,in_slim_review
+subacute bacterial endocarditis,2,kept,,,agree,keep_english,,,high,"There is no concise, commonly understood Urdu equivalent preserving all components of the diagnosis.",agree
+sugar,2,replaced,شکر,shakar,agree,keep_proposal,شکر,shakar,high,"شکر is a common Urdu equivalent for sugar, including in this laboratory context.",agree
+synaptic vesicle,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent specific to a synaptic vesicle.,agree
+syndrome,2,replaced,علامات کا مجموعہ,alamrat ka majmua,disagree,use_replacement,علامات کا مجموعہ,alamat ka majmua,high,"The Urdu phrase is appropriate, but the proposed Roman spelling does not match علامات.",auto_fixed
+systemic lupus erythematosus,2,kept,,,agree,keep_english,,,high,The specific disease has no commonly understood non-English Urdu name.,agree
+test,2,replaced,معائنہ,moaayna,disagree,use_replacement,جانچ,jaanch,medium,"معائنہ generally means examination, while جانچ better covers a diagnostic test.",disagree_not_adopted
+thrombolysis,2,replaced,خون کے لوتھڑے کو پگھلانا,khoon ke lothre ko pighlana,agree,keep_proposal,خون کے لوتھڑے کو پگھلانا,khoon ke lothre ko pighlana,high,The phrase conveys dissolution of a blood clot in commonly understood language.,agree
+thyroglossal fistula,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific fistula.,agree
+tirilazad,2,kept,,,agree,keep_english,,,high,This drug name has no separate commonly understood Urdu equivalent.,agree
+tooth,2,replaced,دانت,dant,agree,keep_proposal,دانت,dant,high,دانت is the common Urdu word for tooth.,agree
+total iron binding capacity,2,replaced,آئرن کو جوڑنے کی کل صلاحیت,iron ko jorne ki kul salahiyat,disagree,use_replacement,لوہے کو باندھنے کی کل صلاحیت,lohay ko bandhne ki kul salahiyat,medium,"The proposal retains the English word iron, for which لوہا is a common Urdu equivalent.",disagree_not_adopted
+tousled-like kinase,2,kept,,,agree,keep_english,,,high,This specific enzyme name has no commonly understood Urdu equivalent.,agree
+trauma from occlusion,2,kept,,,agree,keep_english,,,high,"The rejected phrase limits the cause to clenching, which does not cover all occlusal trauma.",agree
+trinucleotide repeat expansion,2,kept,,,agree,keep_english,,,high,"A precise, commonly understood Urdu equivalent for this genetic mechanism is unavailable.",agree
+tubal infertility,2,replaced,فالوپین ٹیوب کے نقص کی وجہ سے بانجھ پن,fallopian tube ke nuqs ki waja se baanjh pan,disagree,use_replacement,انڈے لے جانے والی نالیوں کے نقص کی وجہ سے بانجھ پن,anday le janay wali naliyon ke nuqs ki wajah se baanjh pan,medium,"The proposal retains the English anatomical term, which can instead be described in Urdu.",disagree_not_adopted
+tubular lesion,2,kept,,,agree,keep_english,,,medium,The rejected description does not clearly distinguish renal tubules from other kidney channels.,agree
+tumor,2,replaced,رسولی,rasoli,agree,keep_proposal,رسولی,rasoli,high,رسولی is a commonly understood Urdu equivalent for a tumor.,agree
+type 2 diabetes mellitus,2,kept,,,disagree,use_replacement,دوسری قسم کی ذیابیطس,doosri qism ki ziabetes,high,"ذیابیطس is an established Urdu term, and the type can be specified in Urdu.",in_slim_review
+tyrosine,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this amino acid.,agree
+ultra speed handpiece,2,kept,,,agree,keep_english,,,high,This specialized dental instrument has no commonly understood Urdu equivalent.,agree
+unconjugated hyperbilirubinemia,2,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that preserves the unconjugated distinction.,agree
+urinary biomarker,2,kept,,,agree,keep_english,,,medium,"A precise, commonly understood Urdu equivalent for biomarker is lacking.",agree
+vasodilation,2,replaced,رگوں کی کشادگی,ragon ki kushadgi,agree,keep_proposal,رگوں کی کشادگی,ragon ki kushadgi,high,The phrase clearly conveys widening of blood vessels.,agree
+vertebra,2,replaced,منکا,manka,agree,keep_proposal,منکا,manka,high,This is a commonly understood Urdu word for an individual vertebra.,agree
+vertebral column,2,replaced,ریڑھ کی ہڈی,reerh ki haddi,agree,keep_proposal,ریڑھ کی ہڈی,reerh ki haddi,high,This is the common Urdu term for the spine.,agree
+vesiculobullous eruption,2,replaced,آبلے دار دانے,aable daar daane,disagree,use_replacement,چھوٹے بڑے چھالوں والے دانے,chhotay baray chhaalon walay daanay,medium,The proposal does not clearly convey both small vesicles and larger blisters.,disagree_not_adopted
+vitals,2,replaced,بنیادی علامات,bunyaadi alaamaat,disagree,use_replacement,اہم جسمانی علامات,aham jismani alaamaat,medium,The proposal suggests basic symptoms rather than vital signs such as pulse and blood pressure.,in_slim_review
+wilson disease,2,kept,,,agree,keep_english,,,high,The disease is known by its eponym and has no commonly understood independent Urdu name.,agree
+zanubrutinib,2,kept,,,agree,keep_english,,,high,The drug has no commonly understood Urdu equivalent.,agree
+zinc eugenol cement,2,kept,,,agree,keep_english,,,high,This specific dental material has no commonly understood Urdu equivalent.,agree
+zygomatic bone,2,replaced,رخسار کی ہڈی,rukhsaar ki haddi,agree,keep_proposal,رخسار کی ہڈی,rukhsaar ki haddi,high,The phrase means cheekbone and identifies the zygomatic bone.,agree
+acuity,1,replaced,بصارت,basaarat,disagree,use_replacement,بصارت کی تیزی,basaarat ki tezi,high,"The proposal means vision, whereas acuity refers to its sharpness.",auto_fixed
+acute attack of angina,1,replaced,اینجائنا کا شدید دورہ,angina ka shadeed daura,disagree,keep_english,,,medium,"The proposal retains the English disease name, and a precise commonly understood Urdu equivalent is lacking.",disagree_not_adopted
+acute suppurative otitis media,1,replaced,کان کا شدید پیپ دار انفیکشن,kaan ka shadeed peep dar infection,disagree,use_replacement,درمیانی کان کا شدید پیپ والا انفیکشن,darmiyani kaan ka shadeed peep wala infection,medium,The proposal omits the middle-ear location essential to the diagnosis.,disagree_not_adopted
+adnexa,1,kept,,,agree,keep_english,,,medium,The precise anatomical term lacks a commonly understood concise Urdu equivalent.,agree
+adnexal mass,1,kept,,,agree,keep_english,,,medium,A precise and commonly understood Urdu equivalent for the anatomical location is lacking.,agree
+ago2,1,kept,,,agree,keep_english,,,high,AGO2 is a specific gene or protein symbol without an Urdu equivalent.,agree
+aids,1,kept,,,agree,keep_english,,,high,AIDS is commonly known by its English acronym rather than an equivalent Urdu name.,agree
+albumin,1,kept,,,agree,keep_english,,,high,The specific protein has no commonly understood Urdu equivalent.,agree
+albuterol,1,kept,,,agree,keep_english,,,high,This drug has no commonly understood Urdu equivalent.,agree
+allergy,1,replaced,حساسیت,hasasaiyat,agree,keep_proposal,حساسیت,hasasaiyat,high,The term is commonly used for allergy in this context.,agree
+alpha thalassemia,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that identifies the alpha subtype.,agree
+alpha-thalassemia,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that identifies the alpha subtype.,agree
+altered mental status,1,replaced,ذہنی حالت میں تبدیلی,Zehni haalat mein tabdeeli,agree,keep_proposal,ذہنی حالت میں تبدیلی,Zehni haalat mein tabdeeli,high,The proposal accurately describes a change in mental status.,agree
+alzheimer disease,1,replaced,الزائمر کی بیماری,Alzheimer ki bimaari,disagree,keep_english,,,high,The proposal retains the English disease name and has no commonly understood precise Urdu substitute.,disagree_not_adopted
+alzheimer's disease,1,replaced,الزائمر کی بیماری,Alzheimer ki bimaari,disagree,keep_english,,,high,The proposal retains the English disease name and has no commonly understood precise Urdu substitute.,disagree_not_adopted
+amantadine extended release,1,kept,,,agree,keep_english,,,high,The specific drug formulation has no commonly understood Urdu equivalent.,agree
+amantadine extended-release,1,kept,,,agree,keep_english,,,high,The specific drug formulation has no commonly understood Urdu equivalent.,agree
+amlodipine,1,kept,,,agree,keep_english,,,high,This drug name has no common Urdu equivalent.,agree
+analysis,1,replaced,تجزیہ,tajziya,agree,keep_proposal,تجزیہ,tajziya,high,The proposal means analysis in this context.,agree
+anatomic snuffbox,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu name for this anatomical landmark.,agree
+anatomical snuffbox,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu name for this anatomical landmark.,agree
+anatomical structure,1,replaced,جسمانی ساخت,jismani saakht,agree,keep_proposal,جسمانی ساخت,jismani saakht,high,The proposal is a natural equivalent for an anatomical structure.,agree
+angina,1,replaced,دردِ دل,dard-e-dil,disagree,use_replacement,دل کو خون کی کمی سے سینے میں درد,dil ko khoon ki kami se seenay mein dard,medium,The proposed phrase can mean heartache and does not specifically convey angina.,disagree_not_adopted
+angioedema,1,kept,,,agree,keep_english,,,high,A generic word for swelling does not precisely identify angioedema.,agree
+antagonist,1,replaced,مخالف دوا,mukhalif dawa,disagree,keep_english,,,high,The proposed phrase does not convey receptor antagonism specifically.,disagree_not_adopted
+anterior,1,replaced,اگلا حصہ,agla hissa,disagree,use_replacement,سامنے کی جانب,saamnay ki jaanib,high,The proposal means a front part rather than the direction anteriorly.,disagree_not_adopted
+anterior division of mandibular nerve,1,kept,,,disagree,use_replacement,نچلے جبڑے کی عصب کی اگلی شاخ,nichlay jabray ki asab ki agli shaakh,medium,The anatomical division can be described in Urdu without retaining the English nerve name.,disagree_not_adopted
+anteroposterior,1,replaced,آگے سے پیچھے کی طرف,aage se peeche ki taraf,agree,keep_proposal,آگے سے پیچھے کی طرف,aage se peeche ki taraf,medium,The proposal conveys the front-to-back anatomical direction.,agree
+anteroposterior jaw dysplasia,1,kept,,,disagree,use_replacement,جبڑے کی آگے پیچھے کی ساخت کی خرابی,jabray ki aagay peechay ki saakht ki kharaabi,medium,The rejected description conveys the jaw's front-to-back structural abnormality in understandable Urdu.,disagree_not_adopted
+antibiotic therapy,1,replaced,اینٹی بائیوٹک علاج,antibiotic ilaaj,disagree,keep_english,,,high,The proposal retains the English word antibiotic and no equally precise common Urdu substitute is available.,disagree_not_adopted
+anticoagulant,1,replaced,خون پتلا کرنے والی دوا,khoon patla karne wali dawa,agree,keep_proposal,خون پتلا کرنے والی دوا,khoon patla karne wali dawa,high,This is the commonly understood expression for an anticoagulant drug.,agree
+antiretroviral therapy,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for antiretroviral therapy.,agree
+arch length,1,kept,,,disagree,use_replacement,دانتوں کی محراب کی لمبائی,daanton ki mehraab ki lambai,medium,The length of the dental arch can be expressed understandably in Urdu.,disagree_not_adopted
+arterial blood gas analysis,1,replaced,آرٹیریل بلڈ گیس ٹیسٹ,arterial blood gas test,disagree,use_replacement,شریان کے خون میں گیسوں کا تجزیہ,sharyaan ke khoon mein gases ka tajziya,medium,"The proposal is entirely transliterated English, while the test can be described mostly in Urdu.",disagree_not_adopted
+asom,1,kept,,,agree,keep_english,,,medium,The abbreviation identifies a specific diagnosis without a commonly understood precise Urdu equivalent.,agree
+aspirin,1,kept,,,agree,keep_english,,,high,Aspirin has no common distinct Urdu drug name.,agree
+assessment,1,replaced,معائنہ,moaayna,disagree,use_replacement,جانچ,jaanch,high,"Assessment of biomarkers is their evaluation or testing, not a physical examination.",disagree_not_adopted
+atenolol,1,kept,,,agree,keep_english,,,high,This drug name has no distinct common Urdu equivalent.,agree
+atorvastatin,1,kept,,,agree,keep_english,,,high,This drug name has no distinct common Urdu equivalent.,agree
+autosomal recessive,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that preserves the specific inheritance pattern.,agree
+autosomal recessive gene,1,kept,,,agree,keep_english,,,high,A precise Urdu equivalent for this technical genetic phrase is not commonly understood.,agree
+baker anchorage,1,kept,,,agree,keep_english,,,high,This orthodontic eponym has no common Urdu equivalent.,agree
+bakers anchorage,1,kept,,,agree,keep_english,,,high,This orthodontic eponym has no common Urdu equivalent.,agree
+bedside sonography,1,kept,,,agree,keep_english,,,medium,A commonly understood precise Urdu equivalent for sonography is lacking.,agree
+biosynthetic pathway,1,replaced,حیاتیاتی ترکیب کا راستہ,hayatiyati tarkeeb ka rasta,agree,keep_proposal,حیاتیاتی ترکیب کا راستہ,hayatiyati tarkeeb ka rasta,medium,"The phrase accurately describes a biological synthesis pathway, though it is technical.",agree
+blood,1,replaced,خون,khoon,agree,keep_proposal,خون,khoon,high,Both forms are the common Urdu word for blood.,agree
+bone,1,replaced,ہڈی,haddi,agree,keep_proposal,ہڈی,haddi,high,Both forms are the common Urdu word for bone.,agree
+bone marrow biopsy,1,replaced,ہڈی کے گودے کی بائیوپی,haddi kay goday ki biopsy,disagree,use_replacement,ہڈی کے گودے کا نمونہ لے کر جانچ,haddi ke goode ka namoona le kar jaanch,medium,"The proposal retains the English word biopsy, whereas the suggested phrase describes sampling and examination.",disagree_not_adopted
+bone marrow transplant,1,replaced,ہڈی کے گودے کی پیوند کاری,haddi kay goday ki peewand kari,agree,keep_proposal,ہڈی کے گودے کی پیوند کاری,haddi kay goday ki peewand kari,high,The proposal accurately describes a bone marrow transplant in Urdu.,agree
+bradykinesia,1,kept,,,disagree,use_replacement,حرکتوں میں سستی,harkaton mein susti,high,Slowness of movement is a clear Urdu equivalent for bradykinesia.,disagree_not_adopted
+bronchial asthma,1,replaced,سیپی کا دمہ,saans ka dama,disagree,use_replacement,دمہ,dama,high,"The proposed script and Roman forms do not match, while دمہ commonly means asthma.",auto_fixed
+bubble cpap,1,kept,,,agree,keep_english,,,high,This specific respiratory support modality has no common precise Urdu equivalent.,agree
+burn,1,replaced,جلن,jalan,disagree,use_replacement,جلنے کا زخم,jalne ka zakhm,high,جلن usually denotes a burning sensation rather than a burn injury.,auto_fixed
+carbidopa,1,kept,,,agree,keep_english,,,high,This drug name has no distinct common Urdu equivalent.,agree
+carcinoma of cecum,1,replaced,سیکم کا کینسر,cecum ka cancer,disagree,keep_english,,,high,The proposal retains English terms for both cecum and cancer.,disagree_not_adopted
+carcinoma of the cecum,1,replaced,سیکم کا کینسر,cecum ka cancer,disagree,keep_english,,,high,The proposal retains English terms for both cecum and cancer.,disagree_not_adopted
+cardiac valve,1,replaced,دل کا والو,dil ka valve,disagree,use_replacement,دل کا دریچہ,dil ka dareecha,high,"والو is a transliteration of valve, while دل کا دریچہ is an Urdu equivalent.",auto_fixed
+cd4+ t-lymphocyte count,1,kept,,,agree,keep_english,,,high,The specific cell designation has no commonly understood precise Urdu equivalent.,agree
+central cyanosis,1,replaced,مرکزی نلاہٹ,markazi nilahat,agree,keep_proposal,مرکزی نلاہٹ,markazi nilahat,medium,The proposal conveys central bluish discoloration and the two forms match.,agree
+central groove,1,replaced,مرکزی نالی,markazi naali,agree,keep_proposal,مرکزی نالی,markazi naali,high,The proposal accurately conveys the central groove in the dental context.,agree
+cervical motion tenderness,1,kept,,,disagree,use_replacement,رحم کے منہ کو حرکت دینے پر درد,reham ke munh ko harkat dene par dard,high,The suggested phrase clearly describes pain elicited by moving the cervix.,disagree_not_adopted
+cervical os,1,replaced,رحم کا منہ,reham ka munh,agree,keep_proposal,رحم کا منہ,reham ka munh,high,رحم کا منہ is a common Urdu expression for the cervical opening.,agree
+cheek,1,replaced,رخسار,rukhsar,agree,keep_proposal,رخسار,rukhsar,high,The proposal means cheek and the Roman form matches.,agree
+chronic,1,replaced,دائمی,daimi,agree,keep_proposal,دائمی,daimi,high,The proposal is a commonly understood equivalent of chronic.,agree
+chronic heart failure,1,replaced,دائمی دل کی ناکامی,daimi dil ki nakami,agree,keep_proposal,دائمی دل کی ناکامی,daimi dil ki nakami,high,The proposal conveys chronic heart failure.,agree
+ciprofloxacin,1,kept,,,agree,keep_english,,,high,This specific drug has no common Urdu equivalent.,agree
+class v cavity,1,kept,,,agree,keep_english,,,high,This dental classification has no commonly understood Urdu equivalent.,agree
+clearance,1,kept,,,agree,keep_english,,,high,Pharmacokinetic clearance has no common Urdu equivalent that preserves its technical meaning.,agree
+clinic,1,replaced,مطب,matab,disagree,use_replacement,علاج گاہ,ilaaj gaah,medium,"مطب usually means a practitioner's consulting room, whereas علاج گاہ better fits the clinic unit here.",disagree_not_adopted
+clinical trial,1,replaced,طبی آزمائش,tibbi azmaish,agree,keep_proposal,طبی آزمائش,tibbi azmaish,medium,The proposal is an understandable Urdu equivalent for a clinical trial.,agree
+clopidogrel,1,kept,,,agree,keep_english,,,high,This specific drug has no common Urdu equivalent.,agree
+coarse facies,1,kept,,,disagree,use_replacement,موٹے خد و خال,motay khad-o-khaal,high,The rejected phrase is an understandable description of coarse facial features.,disagree_not_adopted
+cogwheel rigidity,1,kept,,,agree,keep_english,,,high,The proposed literal phrase is not a commonly understood name for this neurological sign.,agree
+coronary artery,1,replaced,دل کی شریان,dil ki sharyanein,disagree,use_replacement,دل کی شریان,dil ki sharyan,high,"The Urdu is acceptable, but the proposed Roman form is plural rather than singular.",auto_fixed
+cortical collecting tubule,1,kept,,,agree,keep_english,,,high,This specialized anatomical structure has no commonly understood Urdu equivalent.,agree
+cracked-pot sign,1,kept,,,agree,keep_english,,,high,The literal translation is not a commonly recognized name for this clinical sign.,agree
+crepitus,1,replaced,چرچراہٹ,charcharahat,agree,keep_proposal,چرچراہٹ,charcharahat,high,The proposal describes the crackling sensation or sound in this context.,agree
+cross infection,1,replaced,ایک سے دوسرے کو انفیکشن,aik se doosray ko infection,disagree,use_replacement,ایک سے دوسرے کو جراثیم کی منتقلی,aik se doosray ko jaraseem ki muntaqili,high,"The proposal retains the English word infection, while the replacement describes transmission between sources.",disagree_not_adopted
+cross-infection,1,replaced,ایک سے دوسرے کو انفیکشن,aik se doosray ko infection,disagree,use_replacement,ایک سے دوسرے کو جراثیم کی منتقلی,aik se doosray ko jaraseem ki muntaqili,high,"The proposal retains the English word infection, while the replacement describes transmission between sources.",disagree_not_adopted
+ct scan,1,kept,,,agree,keep_english,,,high,CT scan has no commonly understood non-transliterated Urdu equivalent.,agree
+cvd,1,replaced,دل اور نالیوں کی بیماریاں,dil aur naaliyon ki bimariyan,disagree,use_replacement,دل اور خون کی نالیوں کی بیماریاں,dil aur khoon ki naaliyon ki bimariyan,high,Specifying blood vessels makes the cardiovascular meaning clear.,disagree_not_adopted
+cyanosed,1,replaced,نیلا پڑنا,neela parna,disagree,use_replacement,نیلا پڑا ہوا,neela para hua,high,The proposed infinitive needs an adjectival form to describe a patient who is cyanosed.,disagree_not_adopted
+cyanosis,1,replaced,جلد کا نیلا پڑنا,jild ka neela parna,agree,keep_proposal,جلد کا نیلا پڑنا,jild ka neela parna,high,The proposal describes the bluish discoloration associated with cyanosis.,agree
+cytomegalovirus,1,kept,,,agree,keep_english,,,high,This specific virus has no common Urdu equivalent.,agree
+debridement,1,replaced,مردہ خلیات کی صفائی,murdah khaliyat ki safai,disagree,use_replacement,زخم سے مردہ یا خراب بافتوں کو ہٹانا,zakhm se murda ya kharab bafton ko hatana,high,"Debridement removes dead or damaged tissue, not merely dead cells.",disagree_not_adopted
+deep tendon reflex,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific neurological reflex.,agree
+deep vein thrombosis,1,replaced,گہری رگوں میں خون جمنا,gahri ragon mein khoon jamna,agree,keep_proposal,گہری رگوں میں خون جمنا,gahri ragon mein khoon jamna,high,The proposal clearly describes clotting in deep veins.,agree
+delivery room,1,replaced,زچگی کا کمرہ,zichgi ka kamra,agree,keep_proposal,زچگی کا کمرہ,zichgi ka kamra,high,This is a clear Urdu equivalent for the room used for childbirth.,agree
+dental arch,1,replaced,دانتوں کی محراب,danton ki mihrab,agree,keep_proposal,دانتوں کی محراب,danton ki mihrab,medium,The phrase describes the curved arrangement of the teeth.,agree
+dental pulp,1,replaced,دانت کا گودا,daant ka goda,agree,keep_proposal,دانت کا گودا,daant ka goda,high,This is a correct Urdu term for dental pulp.,agree
+depressed fontanelle,1,replaced,دبا ہوا تالو,daba hua taloo,disagree,use_replacement,سر کا دھنسا ہوا نرم حصہ,sar ka dhansa hua narm hissa,high,The proposal can mean a depressed palate rather than a sunken soft spot on the head.,auto_fixed
+depressed zygomatic arch fracture,1,kept,,,agree,keep_english,,,high,"There is no concise, commonly understood Urdu equivalent for this specific fracture.",agree
+diabetes,1,replaced,ذیابیطس,ziyabetus,agree,keep_proposal,ذیابیطس,ziyabetus,high,This is an established Urdu term for diabetes.,agree
+diet,1,replaced,غذا,ghiza,agree,keep_proposal,غذا,ghiza,high,The proposed word correctly means diet or food in this context.,agree
+distal,1,replaced,دور والا حصہ,door wala hissa,disagree,use_replacement,درمیانی لکیر سے دور,darmiyani lakeer se door,high,"In dentistry, distal means away from the dental midline, not simply a distant part.",disagree_not_adopted
+distal wall,1,replaced,دور والی دیوار,door wali deewar,disagree,use_replacement,درمیانی لکیر سے دور والی دیوار,darmiyani lakeer se door wali deewar,high,The proposal omits the dental midline needed to identify the distal wall.,disagree_not_adopted
+diuretic,1,replaced,پیشاب آور دوا,peshab aawar dawa,agree,keep_proposal,پیشاب آور دوا,peshab aawar dawa,high,This accurately describes a diuretic medicine.,agree
+dna polymerase,1,kept,,,agree,keep_english,,,high,The enzyme has no commonly understood Urdu equivalent.,agree
+dose,1,replaced,خوراک,khorak,agree,keep_proposal,خوراک,khorak,high,This is the standard Urdu word for a medicine dose.,agree
+double stranded dna,1,replaced,دوہری لڑ والا ڈی این اے,dohri larr wala DNA,disagree,use_replacement,دو لڑیوں والا ڈی این اے,do lariyon wala DNA,high,The proposed Urdu wording uses لڑ instead of the correct لڑی for a strand.,auto_fixed
+double-stranded dna,1,replaced,دوہری لڑ والا ڈی این اے,dohri larr wala DNA,disagree,use_replacement,دو لڑیوں والا ڈی این اے,do lariyon wala DNA,high,The proposed Urdu wording uses لڑ instead of the correct لڑی for a strand.,auto_fixed
+dysplasia,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu term that preserves its specific medical meaning.,agree
+effusion,1,replaced,سیال کا اجتماع,seyaal ka ijtema,disagree,use_replacement,سیال کا جمع ہونا,sayyal ka jama hona,medium,The proposal is medically understandable but more bookish than this equivalent.,disagree_not_adopted
+ejection fraction,1,kept,,,agree,keep_english,,,high,"There is no concise, commonly understood Urdu equivalent for this cardiac measurement.",agree
+electromyogram,1,kept,,,agree,keep_english,,,high,The test name and its abbreviation have no commonly understood Urdu equivalent.,agree
+emergency,1,replaced,ہنگامی شعبہ,hungami shoba,agree,keep_proposal,ہنگامی شعبہ,hungami shoba,high,"In this example, emergency refers to the hospital emergency department.",agree
+emg,1,kept,,,agree,keep_english,,,high,The abbreviation is best retained because there is no common Urdu equivalent.,agree
+enalapril,1,kept,,,agree,keep_english,,,high,Enalapril is a specific drug name without an Urdu equivalent.,agree
+end-systolic volume,1,kept,,,agree,keep_english,,,high,This technical cardiac measurement has no commonly understood Urdu equivalent.,agree
+endurance training,1,replaced,قوت برداشت کی تربیت,quwwat-e-bardasht ki tarbiyat,agree,keep_proposal,قوت برداشت کی تربیت,quwwat-e-bardasht ki tarbiyat,high,The phrase accurately conveys training to improve endurance.,agree
+epicanthic fold,1,kept,,,agree,keep_english,,,high,"There is no established, commonly understood Urdu term for this specific eyelid fold.",agree
+epinephrine,1,kept,,,agree,keep_english,,,high,This specific drug and hormone has no non-English common Urdu equivalent.,agree
+erythema,1,replaced,جلد کی سرخ رنگت,jild ki surkh rangat,agree,keep_proposal,جلد کی سرخ رنگت,jild ki surkh rangat,high,The proposal accurately describes redness of the skin.,agree
+exertion,1,replaced,مشقت,mushaqqat,agree,keep_proposal,مشقت,mushaqqat,medium,The proposal conveys physical exertion in this context.,agree
+eye,1,replaced,آنکھ,aankh,agree,keep_proposal,آنکھ,aankh,high,This is the common Urdu word for eye.,agree
+eye disease,1,replaced,آنکھ کی بیماری,aankh ki bimari,agree,keep_proposal,آنکھ کی بیماری,aankh ki bimari,high,The proposal accurately means disease of the eye.,agree
+facial proportion,1,replaced,چہرے کا تناسب,chehrey ka tanasub,agree,keep_proposal,چہرے کا تناسب,chehrey ka tanasub,high,The proposal accurately conveys facial proportion.,agree
+femur,1,replaced,ران کی ہڈی,raan ki haddi,agree,keep_proposal,ران کی ہڈی,raan ki haddi,high,The thigh bone is the femur.,agree
+fiber,1,replaced,ریشہ,resha,agree,keep_proposal,ریشہ,resha,high,The proposal is an appropriate Urdu equivalent for an anatomical fiber.,agree
+flat affect,1,replaced,بے تاثر چہرہ,be-taasur chehra,disagree,use_replacement,جذبات کا اظہار نہ ہونا,jazbaat ka izhar na hona,medium,A flat affect involves absent emotional expression beyond the face alone.,disagree_not_adopted
+flexion,1,replaced,موڑنا,morna,agree,keep_proposal,موڑنا,morna,high,Bending conveys flexion of the knee in this context.,agree
+fluoride solution,1,replaced,فلورائیڈ کا محلول,fluoride ka mehlool,disagree,keep_english,,,high,The proposal retains the English chemical name fluoride.,disagree_not_adopted
+fontanelle,1,replaced,تالو,taloo,disagree,use_replacement,بچے کے سر کا نرم حصہ,bachay ke sar ka narm hissa,high,"تالو normally means the palate, not the soft spot on an infant's skull.",auto_fixed
+furosemide,1,kept,,,agree,keep_english,,,high,The drug has no commonly understood Urdu equivalent.,agree
+g-protein coupled receptor,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this technical receptor name.,agree
+galantamine,1,kept,,,agree,keep_english,,,high,The drug has no commonly understood Urdu equivalent.,agree
+gametocidal,1,kept,,,agree,keep_english,,,medium,"There is no concise, commonly understood Urdu equivalent for this specific action on gametes.",agree
+gametocidal action,1,kept,,,agree,keep_english,,,medium,A commonly understood Urdu equivalent preserving the specific action on gametes is unavailable.,agree
+gastric cancer,1,replaced,معدے کا کینسر,maiday ka cancer,disagree,use_replacement,معدے کا سرطان,maiday ka sartaan,high,"The proposal retains the English word cancer, whereas سرطان is an Urdu equivalent.",auto_fixed
+gel electrophoresis,1,kept,,,agree,keep_english,,,high,This laboratory technique has no commonly understood Urdu equivalent.,agree
+general anesthesia,1,replaced,مکمل بے ہوشی,mukammal behoshi,agree,keep_proposal,مکمل بے ہوشی,mukammal behoshi,high,The phrase conveys general anesthesia in the surgical context.,agree
+general anesthetic,1,replaced,مکمل بے ہوش کرنے والی دوا,mukammal behosh karne wali dawa,agree,keep_proposal,مکمل بے ہوش کرنے والی دوا,mukammal behosh karne wali dawa,high,The phrase describes a drug used to produce general anesthesia.,agree
+genu varum,1,replaced,ٹیڑھی ٹانگیں,teerhi taangen,disagree,use_replacement,باہر کی طرف مڑی ہوئی ٹانگیں,bahar ki taraf muri hui taangen,high,The proposal means crooked legs generally and does not specify bowlegs.,auto_fixed
+giemsa stain,1,kept,,,agree,keep_english,,,high,This named laboratory stain has no commonly understood Urdu equivalent.,agree
+giemsa stained smear,1,kept,,,agree,keep_english,,,high,The specific laboratory preparation has no commonly understood Urdu equivalent.,agree
+gpcr,1,kept,,,agree,keep_english,,,high,The technical abbreviation has no commonly understood Urdu equivalent.,agree
+gram-positive bacteria,1,kept,,,agree,keep_english,,,high,The specific staining classification has no commonly understood Urdu equivalent.,agree
+gram-positive bacterium,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific bacterial classification.,agree
+groove,1,replaced,نالی,naali,agree,keep_proposal,نالی,naali,high,نالی is a natural equivalent for a dental groove.,agree
+gutta-percha,1,kept,,,agree,keep_english,,,high,This dental material has no commonly understood Urdu equivalent.,agree
+gutta-percha solvent,1,kept,,,agree,keep_english,,,medium,A precise replacement would still need the English material name gutta-percha.,agree
+h3 r antagonist,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this receptor-specific pharmacological term.,agree
+haemorrhage,1,replaced,نزف الدم,nazaf ul dam,disagree,use_replacement,خون بہنا,khoon behna,high,نزف الدم is bookish; خون بہنا is commonly understood and means bleeding.,disagree_not_adopted
+half-life,1,replaced,نصف حیات,nisf hayat,disagree,keep_english,,,medium,"نصف حیات is a technical, bookish term unlikely to be understood by ordinary speakers.",disagree_not_adopted
+haloperidol,1,kept,,,agree,keep_english,,,high,Haloperidol is a specific drug name without a common Urdu equivalent.,agree
+heart valve,1,replaced,دل کا والو,dil ka valve,disagree,use_replacement,دل کا دریچہ,dil ka dareecha,high,"والو is English, whereas دل کا دریچہ is a commonly understood equivalent.",auto_fixed
+hematocrit,1,kept,,,agree,keep_english,,,high,There is no commonly understood concise Urdu term for the red-cell fraction of blood.,agree
+heme,1,kept,,,agree,keep_english,,,high,Heme is a specific biochemical substance without a common Urdu equivalent.,agree
+heme biosynthetic pathway,1,kept,,,agree,keep_english,,,medium,A precise replacement requires the English substance name and a specialized pathway concept.,agree
+hemoglobin,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for hemoglobin.,agree
+hemoperitoneum,1,replaced,پیٹ میں خون کا جمع ہونا,pet mein khoon ka jama hona,disagree,use_replacement,پیٹ کے اندرونی خالی حصے میں خون جمع ہونا,pait ke andarooni khaali hissay mein khoon jama hona,medium,The proposal does not distinguish blood in the abdominal cavity from blood elsewhere in the abdomen.,disagree_not_adopted
+hemorrhage,1,replaced,نزف الدم,nazf ul dam,disagree,use_replacement,خون بہنا,khoon behna,high,نزف الدم is bookish; خون بہنا is commonly understood and means bleeding.,disagree_not_adopted
+hepatic necrosis,1,replaced,جگر کا گلنا,jigar ka galna,disagree,use_replacement,جگر کے خلیوں کا مر جانا,jigar ke khaliyon ka mar jana,high,جگر کا گلنا suggests rotting rather than the death of liver tissue.,auto_fixed
+high flow nasal cannula,1,kept,,,agree,keep_english,,,high,This specific respiratory device has no commonly understood Urdu equivalent.,agree
+high-flow nasal cannula,1,kept,,,agree,keep_english,,,high,This specific respiratory device has no commonly understood Urdu equivalent.,agree
+high-protein diet,1,replaced,زیادہ پروٹین والی غذا,zyada protein wali ghiza,disagree,keep_english,,,medium,"The proposal retains the English word protein, and a precise common Urdu substitute is lacking.",disagree_not_adopted
+histopathologic,1,kept,,,agree,keep_english,,,medium,A precise Urdu equivalent for pathological examination of tissues would be highly technical.,agree
+holosystolic murmur,1,kept,,,agree,keep_english,,,high,There is no commonly understood concise Urdu equivalent for this specifically timed heart murmur.,agree
+hydrochlorothiazide,1,kept,,,agree,keep_english,,,high,Hydrochlorothiazide is a specific drug name without a common Urdu equivalent.,agree
+hypertensive,1,replaced,بلند فشار خون کا مریض,buland fashar e khoon ka mareez,disagree,use_replacement,خون کا دباؤ زیادہ رہنے والا مریض,khoon ka dabao zyada rehne wala mareez,medium,بلند فشار خون is comparatively bookish; the suggested wording describes a patient with persistently high blood pressure.,disagree_not_adopted
+hypotonia,1,replaced,پٹھوں کی کمزوری,patthon ki kamzori,disagree,use_replacement,پٹھوں کا ڈھیلا پن,patthon ka dheela pan,high,"Hypotonia means reduced muscle tone, not necessarily muscle weakness.",auto_fixed
+imaging study,1,replaced,امیجنگ ٹیسٹ,imaging test,disagree,use_replacement,تصویری معائنہ,tasveeri muaina,medium,"The proposal consists of English words, while تصویری معائنہ describes an imaging examination.",auto_fixed
+impacted,1,replaced,پھنسا ہوا دانت,phansa hua daant,disagree,use_replacement,پھنسا ہوا,phansa hua,high,The proposal adds 'tooth' even though the term describes the canine.,auto_fixed
+incisor,1,replaced,سامنے کے دانت,samne ke daant,disagree,use_replacement,سامنے کا کاٹنے والا دانت,samne ka kaatne wala daant,medium,The proposal is plural and can include front teeth other than incisors.,disagree_not_adopted
+incisors,1,replaced,سامنے کے دانت,samne ke daant,disagree,use_replacement,سامنے کے کاٹنے والے دانت,samne ke kaatne wale daant,medium,Front teeth alone can also include canines.,disagree_not_adopted
+infiltrate,1,kept,,,agree,keep_english,,,medium,There is no common precise Urdu equivalent for a radiographic infiltrate.,agree
+infiltration,1,replaced,سرایت,sarait,disagree,keep_english,,,high,Sarait does not clearly convey injection of anesthetic into local tissue.,disagree_not_adopted
+infiltration anesthesia,1,replaced,لوکل انستھیزیا,local anesthesia,disagree,keep_english,,,high,Local anesthesia is broader than infiltration anesthesia and remains English.,disagree_not_adopted
+inguinal,1,replaced,ناپھ یا پیڈو کا علاقہ,naaf ya pedu ka ilaqa,disagree,use_replacement,ران اور پیٹ کے جوڑ کا,raan aur pait ke jor ka,high,"Inguinal refers to the groin, not the navel or lower abdomen.",auto_fixed
+ipratropium bromide,1,kept,,,agree,keep_english,,,high,The drug name has no common Urdu equivalent.,agree
+iron studies,1,replaced,آئرن کے ٹیسٹ,iron ke test,disagree,use_replacement,خون میں فولاد کی جانچ,khoon mein folaad ki jaanch,medium,"The proposal retains English words, while the alternative describes the iron investigations.",disagree_not_adopted
+joint,1,replaced,جوڑ,jod,agree,keep_proposal,جوڑ,jod,high,This is the common Urdu word for an anatomical joint.,agree
+jugular venous pulsation,1,replaced,گردن کی رگ کا دھڑکنا,gardan ki rag ka dhadakna,agree,keep_proposal,گردن کی رگ کا دھڑکنا,gardan ki rag ka dhadakna,medium,The phrase conveys pulsation of the neck vein in this clinical context.,agree
+juvenile laryngeal papillomatosis,1,kept,,,agree,keep_english,,,medium,There is no widely understood precise Urdu name for this condition.,agree
+juvenile papillomatosis,1,kept,,,agree,keep_english,,,medium,There is no widely understood precise Urdu name for this condition.,agree
+kit mutation analysis,1,kept,,,agree,keep_english,,,high,This specific genetic test has no common complete Urdu equivalent.,agree
+labetalol,1,kept,,,agree,keep_english,,,high,The drug name has no common Urdu equivalent.,agree
+labially,1,kept,,,disagree,use_replacement,ہونٹ کی طرف,hont ki taraf,high,This common phrase accurately describes the direction toward the lip.,disagree_not_adopted
+laboratory,1,replaced,تجزیہ گاہ,tajziya gah,disagree,keep_english,,,medium,The proposed tajziya gah is bookish and less familiar than laboratory.,disagree_not_adopted
+laboratory procedure,1,replaced,لیبارٹری کا طریقہ کار,laboratory ka tariqakar,disagree,keep_english,,,medium,The proposal retains the English word laboratory and lacks a common precise Urdu substitute.,disagree_not_adopted
+leukocyte,1,replaced,سفید خلیہ,sufaid khaliya,disagree,use_replacement,خون کا سفید خلیہ,khoon ka sufaid khaliya,high,Adding blood specifies that the white cell is a leukocyte.,disagree_not_adopted
+leukorrhea,1,replaced,سیلان الرحم,sailan-ul-rehm,disagree,use_replacement,اندام نہانی سے سفید رطوبت,andam nihani se sufaid ratoobat,medium,"The proposal is bookish, while the alternative describes the discharge clearly.",disagree_not_adopted
+levodopa,1,kept,,,agree,keep_english,,,high,The drug name has no common Urdu equivalent.,agree
+levofloxacin,1,kept,,,agree,keep_english,,,high,The drug name has no common Urdu equivalent.,agree
+ligation,1,replaced,رگ کو باندھنا,rag ko bandhna,agree,keep_proposal,رگ کو باندھنا,rag ko bandhna,high,Tying a vessel conveys ligation in this surgical example.,agree
+lingual plate,1,kept,,,agree,keep_english,,,medium,The suggested description does not precisely identify the lingual bony plate.,agree
+lip,1,replaced,ہونٹ,hont,agree,keep_proposal,ہونٹ,hont,high,This is the common Urdu word for lip.,agree
+lymphatic route,1,replaced,لمفاوی راستہ,lymphavi rasta,disagree,keep_english,,,medium,لمفاوی is a specialist term unlikely to be commonly understood.,disagree_not_adopted
+maintenance dose,1,replaced,برقرار رکھنے والی خوراک,barqarar rakhne wali khorak,agree,keep_proposal,برقرار رکھنے والی خوراک,barqarar rakhne wali khorak,medium,The phrase conveys a dose used to maintain the desired level.,agree
+malignancy,1,replaced,رسولی کی خباثت,rasoli ki khabasat,disagree,use_replacement,سرطانی بیماری,sartani bemari,high,The proposal describes a tumor's malignant property rather than the malignancy itself.,auto_fixed
+mandibular first molar,1,replaced,نچلے جبڑے کی پہلی داڑھ,nichle jabde ki pehli daarh,agree,keep_proposal,نچلے جبڑے کی پہلی داڑھ,nichle jabde ki pehli daarh,high,It correctly identifies the first molar in the lower jaw.,agree
+mandibular nerve,1,kept,,,disagree,use_replacement,نچلے جبڑے کی عصب,nichle jabde ki asab,medium,This Urdu phrase identifies the mandibular nerve without transliterating mandibular.,disagree_not_adopted
+mandibular second molar,1,replaced,نچلے جبڑے کی دوسری داڑھ,nichle jabde ki doosri daarh,agree,keep_proposal,نچلے جبڑے کی دوسری داڑھ,nichle jabde ki doosri daarh,high,It correctly identifies the second molar in the lower jaw.,agree
+matrix,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for tissue matrix that preserves its specific meaning.,agree
+maxillary,1,replaced,اوپری جبڑے کا,upri jabray ka,agree,keep_proposal,اوپری جبڑے کا,upri jabray ka,high,It correctly means belonging to the upper jaw.,agree
+maxillary tooth,1,replaced,اوپری جبڑے کا دانت,upri jabde ka daant,agree,keep_proposal,اوپری جبڑے کا دانت,upri jabde ka daant,high,It correctly means a tooth in the upper jaw.,agree
+mean of values,1,replaced,قیمتوں کا اوسط,qeemton ka ausat,agree,keep_proposal,قیمتوں کا اوسط,qeemton ka ausat,medium,The phrase correctly expresses the statistical mean of values.,agree
+mechanism of action,1,replaced,طریقہ کار,tariqa e kar,disagree,use_replacement,اثر کرنے کا طریقہ,asar karne ka tariqa,high,طریقہ کار alone means a procedure or method and does not specify how an agent acts.,auto_fixed
+medical history,1,replaced,طبی ہسٹری,tibbi history,disagree,use_replacement,طبی تاریخ,tibbi tareekh,high,The proposal retains the English word history despite an available Urdu equivalent.,auto_fixed
+medical intensive care unit,1,kept,,,disagree,use_replacement,طبی انتہائی نگہداشت کا شعبہ,tibbi intehai nigahdasht ka shoba,medium,A comprehensible Urdu phrase can express the medical intensive care unit.,disagree_not_adopted
+medical school,1,replaced,طبی اسکول,tibbi school,disagree,use_replacement,طب کا تعلیمی ادارہ,tibb ka taleemi idara,medium,The proposal retains the English word school rather than translating the institution.,disagree_not_adopted
+medication,1,replaced,دوا,dawa,agree,keep_proposal,دوا,dawa,high,دوا is the common Urdu word for medication.,agree
+mesial,1,kept,,,agree,keep_english,,,high,The precise dental directional term lacks a commonly understood Urdu equivalent.,agree
+mesial wall,1,kept,,,agree,keep_english,,,high,The directional component mesial lacks a commonly understood precise Urdu equivalent.,agree
+metabolic panel,1,replaced,میٹابولک ٹیسٹ پینل,metabolic test panel,disagree,keep_english,,,high,The proposal merely transliterates English and does not provide an Urdu equivalent.,disagree_not_adopted
+metabolism,1,replaced,استحالی نظام,istehali nizam,disagree,keep_english,,,medium,استحالی نظام is bookish and describes a system rather than the metabolic process.,disagree_not_adopted
+metastasis,1,replaced,کینسر کا پھیلنا,cancer ka pheylna,disagree,use_replacement,سرطانی بیماری کا جسم کے دوسرے حصوں تک پھیلنا,sartani bemari ka jism ke doosre hisson tak phailna,medium,The proposal retains the English word cancer and does not specify spread to other body sites.,auto_fixed
+metformin,1,kept,,,agree,keep_english,,,high,This specific drug name has no distinct common Urdu equivalent.,agree
+methylprednisolone,1,kept,,,agree,keep_english,,,high,This specific drug name has no distinct common Urdu equivalent.,agree
+metoprolol,1,kept,,,agree,keep_english,,,high,This specific drug name has no distinct common Urdu equivalent.,agree
+murmur,1,replaced,دل کی غیر معمولی آواز,dil ki ghair mamooli awaz,agree,keep_proposal,دل کی غیر معمولی آواز,dil ki ghair mamooli awaz,medium,"The phrase conveys the abnormal heart sound in this clinical context, though it is broader than murmur.",agree
+muscle tone,1,replaced,پٹھوں کا ٹون,patthon ka tone,disagree,use_replacement,آرام کی حالت میں پٹھوں کا تناؤ,aaram ki halat mein patthon ka tanao,medium,"The proposal retains English tone, while resting muscle tension expresses the relevant meaning.",disagree_not_adopted
+nasolabial fold,1,replaced,ناک اور ہونٹ کے درمیان کی لکیر,naak aur hont ke darmiyan ki lakeer,disagree,use_replacement,ناک کے کنارے سے منہ کے کونے تک کی لکیر,naak ke kinaray se munh ke konay tak ki lakeer,high,The proposed wording does not clearly locate the fold beside the nose and mouth.,disagree_not_adopted
+nebulizer,1,replaced,بھاپ دینے والی مشین,bhaap deney wali machine,disagree,keep_english,,,high,"A nebulizer delivers aerosolized medicine, not necessarily steam.",auto_fixed
+neck rigidity,1,replaced,گردن کا اکڑاؤ,gardan ka akrao,agree,keep_proposal,گردن کا اکڑاؤ,gardan ka akrao,high,This is a natural and accurate equivalent.,agree
+neurologic,1,replaced,اعصابی,aasaabi,agree,keep_proposal,اعصابی,aasaabi,high,This is a commonly understood equivalent.,agree
+neurological,1,replaced,عصبی,asbi,disagree,use_replacement,اعصابی,aasaabi,medium,اعصابی is more familiar in ordinary Urdu than the technical عصبی.,disagree_not_adopted
+non reactive,1,replaced,غیر متحرک,ghair mutaharrik,disagree,use_replacement,مناسب ردِعمل نہ دینے والا,munasib radd-e-amal na dene wala,high,"غیر متحرک means immobile or inactive, not nonreactive.",auto_fixed
+non-communicable disease,1,replaced,غیر متعدی بیماری,ghair mutaaddi beemari,agree,keep_proposal,غیر متعدی بیماری,ghair mutaaddi beemari,high,This accurately denotes a disease that is not transmissible.,agree
+non-stress test,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific obstetric test.,agree
+nonstress test,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific obstetric test.,agree
+nonvital,1,replaced,غیر فعال,ghair faal,disagree,use_replacement,بے جان,be jaan,high,"A nonvital tooth has lost pulp vitality, not merely activity.",auto_fixed
+nucleotide,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this molecular term.,agree
+obstructive jaundice,1,replaced,رکاوٹی یرقان,rukawati yarqan,disagree,use_replacement,پت کی نالی میں رکاوٹ سے ہونے والا پیلیا,pitt ki naali mein rukawat se honay wala peeliya,medium,The proposed technical phrase is less accessible than a description of bile duct obstruction.,disagree_not_adopted
+oligonucleotide,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this molecular term.,agree
+oral cancer,1,replaced,منہ کا کینسر,munh ka cancer,disagree,keep_english,,,high,The proposal retains cancer as an English loanword rather than replacing it with Urdu.,auto_fixed
+orthodontic treatment,1,replaced,دانتوں کو سیدھا کرنے کا علاج,daanton ko seedha karne ka ilaaj,agree,keep_proposal,دانتوں کو سیدھا کرنے کا علاج,daanton ko seedha karne ka ilaaj,medium,This is an understandable description of orthodontic treatment in context.,agree
+osteoporosis,1,replaced,ہڈیوں کا بھربھرا پن,haddiyon ka bharbhara pan,agree,keep_proposal,ہڈیوں کا بھربھرا پن,haddiyon ka bharbhara pan,high,This is a familiar Urdu expression for osteoporosis.,agree
+ovarian cancer,1,replaced,بیضہ دانی کا کینسر,baiza dani ka cancer,disagree,keep_english,,,high,The proposal retains cancer as an English loanword rather than replacing it with Urdu.,auto_fixed
+pain,1,replaced,درد,dard,agree,keep_proposal,درد,dard,high,This is the standard common Urdu equivalent.,agree
+palmar crease,1,replaced,ہتھیلی کی لکیر,hatheli ki lakeer,agree,keep_proposal,ہتھیلی کی لکیر,hatheli ki lakeer,high,This naturally describes a crease on the palm.,agree
+palpebral fissure,1,kept,,,disagree,use_replacement,پلکوں کے درمیان کھلا حصہ,palkon ke darmiyan khula hissa,medium,This plain Urdu description accurately identifies the opening between the eyelids.,disagree_not_adopted
+paranoid schizophrenia,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent preserving this specific diagnosis.,agree
+parapharyngeal space,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu name for this specific anatomical space.,agree
+parasymphyseal fracture,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific fracture site.,agree
+parasymphysial fracture,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific fracture site.,agree
+parotidectomy,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu term for this specific operation.,agree
+pathologist,1,replaced,ماہرِ امراض,mahir-e-amraaz,disagree,keep_english,,,high,"ماہرِ امراض means a disease specialist, not specifically a pathologist.",auto_fixed
+paucigranulocytic,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this technical term.,agree
+paucigranulocytic asthma,1,kept,,,agree,keep_english,,,high,This asthma phenotype has no commonly understood Urdu equivalent.,agree
+peak flow,1,kept,,,agree,keep_english,,,medium,"There is no established, commonly understood Urdu equivalent for this measurement.",agree
+peak flow reading,1,kept,,,agree,keep_english,,,medium,The technical measurement is generally expressed using the English term.,agree
+pediatrician,1,replaced,بچوں کا ڈاکٹر,bachon ka doctor,agree,keep_proposal,بچوں کا ڈاکٹر,bachon ka doctor,high,This is a common and readily understood equivalent.,agree
+pelvic exam,1,replaced,پیڈو کا معائنہ,paedu ka meana,disagree,use_replacement,پیڑو کا معائنہ,peru ka muaina,high,The proposed Urdu spelling is incorrect and its Roman form does not match معائنہ.,auto_fixed
+penicillin allergy,1,replaced,پنسلین سے الرجی,penicillin say allergy,disagree,use_replacement,پنسلین سے حساسیت,penicillin se hassasiyat,high,"حساسیت is a common Urdu equivalent for allergy, while penicillin is the drug name.",disagree_not_adopted
+peptic ulcer disease,1,replaced,معدے کا السر,maiday ka ulcer,disagree,use_replacement,معدے یا بارہ انگلی آنت کا زخم,maiday ya barah ungli aant ka zakhm,high,The proposal retains English ulcer and excludes duodenal ulcers.,disagree_not_adopted
+perinephric hematoma,1,kept,,,disagree,use_replacement,گردے کے ارد گرد خون کا جمع ہونا,gurdai ke ird gird khoon ka jama hona,medium,This understandable description captures a localized collection of blood around the kidney.,disagree_not_adopted
+perineum,1,kept,,,agree,keep_english,,,high,عجان is an anatomical term unlikely to be understood by ordinary speakers.,agree
+pharyngeal phase,1,replaced,حلق کا مرحلہ,halaq ka marhala,agree,keep_proposal,حلق کا مرحلہ,halaq ka marhala,high,In the swallowing context this correctly describes the pharyngeal phase.,agree
+phosphorylate,1,kept,,,agree,keep_english,,,high,This biochemical process has no commonly understood Urdu equivalent.,agree
+plasma concentration,1,replaced,پلازما کا ارتکاز,plasma ka irtekaz,disagree,keep_english,,,medium,The proposal retains English plasma and uses a relatively technical Urdu word for concentration.,disagree_not_adopted
+platelet count,1,kept,,,agree,keep_english,,,medium,There is no commonly understood non-English Urdu term for platelets in this lab measurement.,agree
+pneumonia,1,replaced,ذات الریہ,zaat-ul-riya,agree,keep_proposal,ذات الریہ,zaat-ul-riya,high,ذات الریہ is an established Urdu term for pneumonia.,agree
+post-polio syndrome,1,kept,,,agree,keep_english,,,high,This specific syndrome has no commonly understood Urdu equivalent.,agree
+posterior,1,replaced,پچھلا,pichla,agree,keep_proposal,پچھلا,pichla,high,پچھلا conveys the posterior direction in context.,agree
+posterior teeth,1,replaced,پچھلے دانت,pichlay dant,agree,keep_proposal,پچھلے دانت,pichlay dant,high,پچھلے دانت naturally refers to the back teeth.,agree
+posterior tooth,1,replaced,پچھلا دانت,pichla daant,agree,keep_proposal,پچھلا دانت,pichla daant,high,پچھلا دانت naturally refers to a back tooth.,agree
+pott puffy tumor,1,kept,,,agree,keep_english,,,high,This named condition has no commonly understood Urdu equivalent.,agree
+potter puffy tumor,1,kept,,,agree,keep_english,,,high,"The example refers to Pott's puffy tumor, which has no common Urdu equivalent.",agree
+pregnant woman,1,replaced,حاملہ عورت,hamila aurat,agree,keep_proposal,حاملہ عورت,hamila aurat,high,This is a common and accurate Urdu equivalent.,agree
+primary care provider,1,replaced,ابتدائی طبی معالج,ibtedai tibbi mualij,disagree,keep_english,,,medium,The proposed phrase is bookish and implies a physician rather than any primary care provider.,disagree_not_adopted
+progenitor cell,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent that preserves the distinction from a stem cell.,agree
+prophylaxis,1,replaced,روک تھام,rok tham,agree,keep_proposal,روک تھام,rok tham,high,"The phrase commonly means prevention, as intended here.",agree
+pubic,1,replaced,زیرِ ناف,zer-e-naaf,disagree,use_replacement,زیرِ ناف علاقہ,zer-e-naaf ilaqa,medium,The proposed adjective means below the navel and is too broad without specifying the pubic region.,disagree_not_adopted
+pulmonary physiology,1,kept,,,disagree,use_replacement,پھپھڑوں کا کام کرنے کا طریقہ,phaphron ka kaam karne ka tareeqa,medium,This understandable phrase describes how the lungs function.,disagree_not_adopted
+pulp,1,replaced,دانت کا گودا,daant ka gooda,agree,keep_proposal,دانت کا گودا,daant ka gooda,high,This correctly identifies dental pulp.,agree
+pulse oximetry,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu name for this measurement method.,agree
+pulse rate,1,replaced,نبض کی رفتار,nabz ki raftaar,agree,keep_proposal,نبض کی رفتار,nabz ki raftaar,high,This is a common and accurate expression for pulse rate.,agree
+purulent discharge,1,replaced,پیپ دار اخراج,peep dar ikhraj,agree,keep_proposal,پیپ دار اخراج,peep dar ikhraj,high,The phrase accurately describes discharge containing pus.,agree
+racemic epinephrine,1,kept,,,agree,keep_english,,,high,The specific drug formulation has no common Urdu equivalent.,agree
+radiographic,1,replaced,شعاعی,shuaai,disagree,keep_english,,,high,شعاعی means radiation-related generally and does not specifically mean radiographic.,disagree_not_adopted
+radiographic method,1,replaced,ایکسرے کا طریقہ,x-ray ka tareeqa,disagree,keep_english,,,high,The proposed phrase retains the English term X-ray and has no common precise all-Urdu equivalent.,disagree_not_adopted
+rb gene,1,kept,,,agree,keep_english,,,high,The specific gene name has no commonly understood Urdu equivalent.,agree
+rebound,1,replaced,دبانے کے بعد کا درد,dabanay kay baad ka dard,disagree,use_replacement,دباؤ ہٹانے پر درد,dabao hataane par dard,high,"Rebound tenderness is pain on releasing pressure, not merely pain after pressing.",auto_fixed
+red blood cell count,1,replaced,سرخ خلیوں کی تعداد,surkh khaliyon ki tadaad,agree,keep_proposal,سرخ خلیوں کی تعداد,surkh khaliyon ki tadaad,high,In this blood-test context the phrase clearly refers to the red cell count.,agree
+resin,1,replaced,راال,raal,disagree,keep_english,,,high,رال commonly suggests natural resin and is not a clear name for dental synthetic resin.,disagree_not_adopted
+resin teeth,1,replaced,ریزن کے دانت,resin kay daant,disagree,keep_english,,,high,The proposed phrase still uses the English material name resin.,disagree_not_adopted
+response,1,replaced,ردِعمل,rad-e-amal,agree,keep_proposal,ردِعمل,rad-e-amal,high,This is a common equivalent for a reaction or response.,agree
+reticulocyte count,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for this blood count.,agree
+retinal,1,replaced,شبکیہ کا,shabkiya ka,agree,keep_proposal,شبکیہ کا,shabkiya ka,high,شبکیہ is the Urdu anatomical term for the retina.,agree
+retinal hemorrhage,1,replaced,آنکھ کے پردے کا خون بہنا,aankh kay parday ka khoon behna,agree,keep_proposal,آنکھ کے پردے کا خون بہنا,aankh kay parday ka khoon behna,medium,The phrase conveys bleeding from the retina in accessible language.,agree
+retinoblastoma gene,1,kept,,,agree,keep_english,,,high,This specific gene name has no common precise Urdu equivalent.,agree
+rhonchi,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu term that distinguishes rhonchi precisely from other breath sounds.,agree
+risk factor,1,replaced,خطرہ بڑھانے والے عوامل,khatra barhanay walay awamil,disagree,use_replacement,خطرہ بڑھانے والا عامل,khatra barhane wala aamil,high,The proposed wording is plural whereas the English term is singular.,auto_fixed
+routine investigation,1,replaced,بنیادی ٹیسٹ,buniadi test,disagree,use_replacement,معمول کا طبی معائنہ,mamool ka tibbi muaina,medium,"Basic tests are not necessarily routine investigations, and ٹیسٹ is English.",disagree_not_adopted
+scaling,1,replaced,دانتوں کی صفائی,daanton ki safai,disagree,use_replacement,جلد پر چھلکے بننا,jild par chhilke banna,high,"The question refers to skin scaling, not dental cleaning.",auto_fixed
+scaphoid,1,kept,,,disagree,use_replacement,اندر کی طرف دھنسا ہوا,andar ki taraf dhansa hua,high,In this context the word describes a sunken abdomen.,disagree_not_adopted
+scintigraphy,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this imaging technique.,agree
+scrotum,1,replaced,فوطہ,fota,disagree,use_replacement,خصیوں کی تھیلی,khusiyon ki thaili,high,فوطہ can refer to a testicle rather than specifically to the scrotum.,disagree_not_adopted
+seizure,1,replaced,دورہ,daura,agree,keep_proposal,دورہ,daura,medium,"In this clinical context, دورہ commonly conveys a seizure.",agree
+sensor,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for the radiography sensor.,agree
+serum studies,1,replaced,سیرم کے ٹیسٹ,serum kay test,disagree,keep_english,,,high,The proposal retains both serum and tests in English.,disagree_not_adopted
+short tandem repeat polymorphism,1,kept,,,agree,keep_english,,,high,This specialized genetics term lacks a commonly understood Urdu equivalent.,agree
+simple tandem repeat polymorphism,1,kept,,,agree,keep_english,,,high,This specialized genetics term lacks a commonly understood Urdu equivalent.,agree
+skin lesion,1,replaced,جلد کا داغ,jild ka daag,disagree,keep_english,,,medium,جلد کا داغ suggests a mark or stain and does not cover all skin lesions.,disagree_not_adopted
+smear,1,kept,,,agree,keep_english,,,high,A laboratory smear has no commonly understood exact Urdu equivalent.,agree
+solitary langerhans cell histiocytosis,1,kept,,,agree,keep_english,,,high,This specialized diagnosis has no commonly understood Urdu equivalent.,agree
+spermatid,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu term for this specific developmental stage.,agree
+spermatocyte,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu term for this specific developmental stage.,agree
+spermatogonium,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu term for this specific developmental stage.,agree
+spermatozoon,1,kept,,,disagree,use_replacement,منی کا جرثومہ,mani ka jarseema,medium,منی کا جرثومہ is a commonly used Urdu expression for a sperm cell.,disagree_not_adopted
+st. anthony's fire,1,kept,,,agree,keep_english,,,high,The historical name for ergot poisoning has no commonly understood Urdu equivalent.,agree
+sternal closure,1,kept,,,disagree,use_replacement,سینے کی ہڈی کو جوڑنا,seene ki haddi ko jorna,medium,The procedure can be expressed understandably as joining the breastbone.,disagree_not_adopted
+sternal stability,1,kept,,,disagree,use_replacement,سینے کی ہڈی کا استحکام,seene ki haddi ka istehkam,medium,The phrase accurately describes stability of the breastbone in Urdu.,disagree_not_adopted
+stomach cancer,1,replaced,معدے کا کینسر,maiday ka cancer,disagree,use_replacement,معدے کا سرطان,maiday ka sartaan,medium,"The proposed کینسر is English, while سرطان is an established Urdu equivalent.",auto_fixed
+student's t-test,1,replaced,اسٹوڈنٹ ٹی ٹیسٹ,student t-test,disagree,keep_english,,,high,The proposed phrase is entirely transliterated English.,disagree_not_adopted
+subperiosteal resorption,1,kept,,,agree,keep_english,,,high,This specific bone finding has no commonly understood concise Urdu equivalent.,agree
+suicidal,1,replaced,خودکشی کی,khudkushi ki,agree,keep_proposal,خودکشی کی,khudkushi ki,medium,"The phrase fits suicidal symptoms in the example, although grammar varies by context.",agree
+suicidal symptom,1,replaced,خودکشی کی علامت,khudkushi ki alamat,agree,keep_proposal,خودکشی کی علامت,khudkushi ki alamat,medium,The phrase conveys a symptom associated with suicidality.,agree
+sunset sign,1,kept,,,agree,keep_english,,,high,This named clinical sign lacks a commonly understood Urdu equivalent.,agree
+symptom,1,replaced,علامت,alamat,agree,keep_proposal,علامت,alamat,high,"علامت is the standard, commonly understood Urdu equivalent.",agree
+syncopal event,1,replaced,غشی کا واقعہ,ghashi ka waqia,agree,keep_proposal,غشی کا واقعہ,ghashi ka waqia,high,The phrase accurately describes an episode of fainting.,agree
+syncope,1,replaced,غشی,ghashi,agree,keep_proposal,غشی,ghashi,high,Gh ashi is a commonly understood term for fainting.,agree
+systemic vascular resistance,1,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu equivalent for this specific physiological measurement.,agree
+tachypneic,1,replaced,تیز سانس لینا,tez saans lena,agree,keep_proposal,تیز سانس لینا,tez saans lena,high,The phrase conveys abnormally rapid breathing.,agree
+technique,1,replaced,طریقہ کار,tariqa-e-kaar,agree,keep_proposal,طریقہ کار,tariqa-e-kaar,high,The proposal is a natural equivalent for technique in this context.,agree
+telmisartan,1,kept,,,agree,keep_english,,,high,This specific drug has no common Urdu equivalent.,agree
+thyroid cancer,1,replaced,تھائراؤڈ کا کینسر,thyroid ka cancer,disagree,keep_english,,,high,The proposal merely transliterates both medical terms into Urdu script.,auto_fixed
+thyroidectomy,1,replaced,تھائراؤڈ نکالنے کا آپریشن,thyroid nikalne ka operation,agree,keep_proposal,تھائراؤڈ نکالنے کا آپریشن,thyroid nikalne ka operation,medium,"The phrase clearly describes surgical removal of the thyroid, despite using familiar borrowed terms.",agree
+tongue,1,replaced,زبان,zaban,agree,keep_proposal,زبان,zaban,high,Zaban is the ordinary Urdu word for tongue.,agree
+tonsil,1,replaced,غدود,gudood,disagree,keep_english,,,high,Gh u dood means glands generally and does not specifically identify a tonsil.,disagree_not_adopted
+tonsils,1,kept,,,agree,keep_english,,,medium,The precise Urdu term is less familiar to ordinary speakers than tonsils.,agree
+tooth extraction,1,replaced,دانت نکالنا,daant nikalna,agree,keep_proposal,دانت نکالنا,daant nikalna,high,The phrase naturally means removing a tooth.,agree
+transferrin saturation,1,kept,,,agree,keep_english,,,high,This specific laboratory measurement has no commonly understood Urdu equivalent.,agree
+transplant,1,replaced,پیوند کاری,paivand kari,agree,keep_proposal,پیوند کاری,paivand kari,high,Paivand kari is an established Urdu term for transplantation.,agree
+traumatized,1,replaced,متاثرہ,mutasira,disagree,use_replacement,چوٹ لگا ہوا,chot laga hua,high,"Mutasira means affected generally, whereas the tooth has sustained an injury.",auto_fixed
+triglyceride,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for triglyceride.,agree
+triglycerides,1,kept,,,agree,keep_english,,,high,There is no commonly understood precise Urdu equivalent for triglycerides.,agree
+troponin,1,kept,,,agree,keep_english,,,high,This specific protein has no commonly understood Urdu equivalent.,agree
+tympanic membrane,1,replaced,کان کا پردہ,kaan ka parda,agree,keep_proposal,کان کا پردہ,kaan ka parda,high,Kaan ka parda is the common Urdu term for the eardrum.,agree
+typhoid,1,replaced,میاذی بخار,miyadi bukhar,disagree,use_replacement,میعادی بخار,miyadi bukhar,high,"The intended common term is correct, but its Urdu spelling should be میعادی بخار.",auto_fixed
+typhoid fever,1,kept,,,disagree,use_replacement,میعادی بخار,miyadi bukhar,high,Miyadi bukhar is an established Urdu equivalent for typhoid fever.,auto_fixed
+ultrasound,1,kept,,,agree,keep_english,,,high,There is no commonly understood non-English term for the imaging examination.,agree
+upper respiratory infection,1,replaced,اوپری نظام تنفس کی انفیکشن,oopri nizam-e-tanaffus ki infection,disagree,keep_english,,,medium,"The proposal retains the key medical term infection in English, and a precise common alternative is difficult.",disagree_not_adopted
+urinary tract infection,1,replaced,پیشاب کی نالی کی انفیکشن,peshab ki nali ki infection,disagree,use_replacement,پیشاب کی نالی میں جراثیم کا انفیکشن,peshab ki nali mein jaraseem ka infection,low,"The proposal retains infection in English; however, a precise and commonly understood fully Urdu substitute is difficult.",disagree_not_adopted
+uterus,1,replaced,رحم,rehem,agree,keep_proposal,رحم,rehem,high,Rehem is the common Urdu word for the uterus.,agree
+valvular,1,replaced,والو سے متعلق,valve se mutaalliq,disagree,use_replacement,دل کے دریچے سے متعلق,dil ke dariche se mutaalliq,high,"The proposal retains English valve, while daricha is an established Urdu term for a heart valve.",auto_fixed
+valvular abnormality,1,replaced,والو کی خرابی,valve ki kharabi,disagree,use_replacement,دل کے دریچے کی خرابی,dil ke dareechay ki kharabi,high,"The proposal retains the English word valve, whereas a common Urdu equivalent exists.",auto_fixed
+venturi mask,1,kept,,,agree,keep_english,,,high,There is no common Urdu equivalent that identifies this specific mask.,agree
+vesicoureteral reflux,1,replaced,مسانے اور گردے کی نالی میں پیشاب کی الٹی بہاؤ,masanay aur gurday ki naali mein peshab ka ulta bahao,disagree,use_replacement,پیشاب کا مثانے سے گردے کی نالی کی طرف الٹا بہاؤ,peshab ka masanay se gurday ki naali ki taraf ulta bahao,high,The proposal is ungrammatical and does not clearly state the direction of reflux.,auto_fixed
+vesicoureteric reflux,1,replaced,مسانے اور گردے کی نالی میں پیشاب کی الٹی بہاؤ,masanay aur gurday ki naali mein peshab ka ulta bahao,disagree,use_replacement,پیشاب کا مثانے سے گردے کی نالی کی طرف الٹا بہاؤ,peshab ka masanay se gurday ki naali ki taraf ulta bahao,high,The proposal is ungrammatical and does not clearly state the direction of reflux.,auto_fixed
+visual acuity,1,replaced,بینائی کی تیز دستی,beenai ki teez dasti,disagree,use_replacement,نظر کی تیزی,nazar ki teezi,high,The proposed phrase is unnatural and does not correctly express visual sharpness.,auto_fixed
+volume of distribution,1,kept,,,agree,keep_english,,,high,This pharmacokinetic parameter has no commonly understood precise Urdu equivalent.,agree
+voluntary guarding,1,replaced,ارادی طور پر پیٹ کا سخت کرنا,iradi tor par pet ka sakht karna,agree,keep_proposal,ارادی طور پر پیٹ کا سخت کرنا,iradi tor par pet ka sakht karna,high,The proposal conveys deliberate tightening of the abdomen.,agree
+wheezing,1,replaced,سائیں سائیں کی آواز,sain sain ki awaz,agree,keep_proposal,سائیں سائیں کی آواز,sain sain ki awaz,medium,"In the breathing context, this commonly describes the sound of wheezing.",agree
+white blood cell count,1,replaced,سفید خلیوں کی تعداد,safed khaliyon ki tadaad,agree,keep_proposal,سفید خلیوں کی تعداد,safed khaliyon ki tadaad,high,"In a blood-test context, the phrase naturally denotes the white blood cell count.",agree
+window period,1,kept,,,disagree,use_replacement,علاج کے لیے محدود وقت,ilaaj ke liye mehdood waqt,medium,In this context it means the limited time available for treatment.,disagree_not_adopted
+working length,1,kept,,,agree,keep_english,,,high,A literal translation does not convey the specific endodontic measurement clearly.,agree
+wound healing,1,replaced,زخم بھرنا,zakham bharna,agree,keep_proposal,زخم بھرنا,zakham bharna,high,This is the common Urdu expression for wound healing.,agree
+convulsions,0,replaced,دورے,daure,agree,keep_proposal,دورے,daure,high,The term commonly denotes seizures or convulsions in this clinical context.,agree
+fever,0,replaced,بخار,bukhar,agree,keep_proposal,بخار,bukhar,high,This is the common Urdu word for fever.,agree
+potassium,0,kept,,,agree,keep_english,,,high,There is no commonly understood non-English Urdu equivalent for potassium.,agree
+spermatogonia,0,kept,,,agree,keep_english,,,high,There is no commonly understood Urdu term for this specific germ-cell stage.,agree
+spermatozoa,0,replaced,نطفہ,nutfa,disagree,use_replacement,منی کے جرثومے,mani ke jarsoomay,medium,نطفہ is ambiguous and can refer to semen rather than the individual sperm cells.,disagree_not_adopted

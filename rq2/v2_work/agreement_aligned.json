@@ -1,0 +1,5251 @@
+[
+{
+"id": "bioasq-5e3c6e15b5b409ea53000023|RU",
+"conf": "high",
+"reason": "Oblique forms required before postpositions.",
+"props": [
+{
+"piece": "Kya do lariyon wale DNA mein breaks ionizing shuaaon se mutaliq hain?",
+"seg": "Kya do lariyon wala DNA mein breaks ionizing shuaaen se mutaliq hain?",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"wala",
+"wale"
+],
+[
+"replace",
+"shuaaen",
+"shuaaon"
+]
+],
+"s": 0,
+"e": 69
+}
+],
+"text": "Kya do lariyon wala DNA mein breaks ionizing shuaaen se mutaliq hain?"
+},
+{
+"id": "bioasq-5e3c6e15b5b409ea53000023|UR",
+"conf": "high",
+"reason": "Oblique plural required before سے.",
+"props": [
+{
+"piece": "میں بریکس آئنائزنگ شعاعوں سے متعلق ہیں؟",
+"seg": "میں بریکس آئنائزنگ شعاعیں سے متعلق ہیں؟",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"شعاعیں",
+"شعاعوں"
+]
+],
+"s": 28,
+"e": 67
+}
+],
+"text": "کیا دو لڑیوں والا ڈی این اے میں بریکس آئنائزنگ شعاعیں سے متعلق ہیں؟"
+},
+{
+"id": "bioasq-5e44c59848dab47f26000021|RU",
+"conf": "high",
+"reason": "Oblique possessive required before falaj.",
+"props": [
+{
+"piece": "Kya tirilazad ko dimaghi sharyan ki bandish ke falaj ke ilaj ke",
+"seg": "Kya tirilazad ko dimaghi sharyan ki bandish ka falaj ke ilaj ke",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 63
+}
+],
+"text": "Kya tirilazad ko dimaghi sharyan ki bandish ka falaj ke ilaj ke liye istemal karna chahiye?"
+},
+{
+"id": "bioasq-5e44c59848dab47f26000021|UR",
+"conf": "high",
+"reason": "Oblique possessive required before فالج.",
+"props": [
+{
+"piece": "کیا ٹیریلازاد کو دماغی شریان کی بندش کے فالج کے علاج کے",
+"seg": "کیا ٹیریلازاد کو دماغی شریان کی بندش کا فالج کے علاج کے",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 55
+}
+],
+"text": "کیا ٹیریلازاد کو دماغی شریان کی بندش کا فالج کے علاج کے لیے استعمال کرنا چاہیے؟"
+},
+{
+"id": "bioasq-621b950f3a8413c653000044|UR",
+"conf": "high",
+"reason": "Verbal noun needs oblique form.",
+"props": [
+{
+"piece": "کیا SMOC2 زخم بھرنے کے دوران اظہار",
+"seg": "کیا SMOC2 زخم بھرنا کے دوران اظہار",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"بھرنا",
+"بھرنے"
+]
+],
+"s": 0,
+"e": 34
+}
+],
+"text": "کیا SMOC2 زخم بھرنا کے دوران اظہار ہوتا ہے؟"
+},
+{
+"id": "bioasq-622629d13a8413c65300007e|RU",
+"conf": "high",
+"reason": "Oblique possessive required before sartan.",
+"props": [
+{
+"piece": "Kya FTO lablabe ke sartan ki taraqqi ko",
+"seg": "Kya FTO lablabe ka sartan ki taraqqi ko",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 39
+}
+],
+"text": "Kya FTO lablabe ka sartan ki taraqqi ko barha sakta hai?"
+},
+{
+"id": "bioasq-622629d13a8413c65300007e|UR",
+"conf": "high",
+"reason": "Oblique possessive required before سرطان.",
+"props": [
+{
+"piece": "کیا FTO لبلبے کے سرطان کی ترقی کو",
+"seg": "کیا FTO لبلبے کا سرطان کی ترقی کو",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 33
+}
+],
+"text": "کیا FTO لبلبے کا سرطان کی ترقی کو بڑھا سکتا ہے؟"
+},
+{
+"id": "bioasq-627a6ef856bf9aee6f000020|RU",
+"conf": "high",
+"reason": "Dabao is masculine and oblique.",
+"props": [
+{
+"piece": "jo barhte hue khopri ke andar ke dabao wale mareez par",
+"seg": "khopri ke andar ka dabao wale mareez par",
+"ratio": 0.74,
+"changes": [
+[
+"insert",
+"",
+"jo barhte hue"
+],
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 49,
+"e": 89
+}
+],
+"text": "Kya lumbar puncture pehla test hai jo barhti hui khopri ke andar ka dabao wale mareez par kiya jana chahiye?"
+},
+{
+"id": "bioasq-627a6ef856bf9aee6f000020|UR",
+"conf": "high",
+"reason": "دباؤ is masculine and oblique.",
+"props": [
+{
+"piece": "جو بڑھتے ہوئے کھوپڑی کے اندر کے دباؤ والے مریض پر",
+"seg": "کھوپڑی کے اندر کا دباؤ والے مریض پر",
+"ratio": 0.74,
+"changes": [
+[
+"insert",
+"",
+"جو بڑھتے ہوئے"
+],
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 42,
+"e": 77
+}
+],
+"text": "کیا لمبر پنکچر پہلا ٹیسٹ ہے جو بڑھتی ہوئی کھوپڑی کے اندر کا دباؤ والے مریض پر کیا جانا چاہئے؟"
+},
+{
+"id": "bioasq-643c396457b1c7a31500002d|UR",
+"conf": "high",
+"reason": "Singular دوا takes ہے.",
+"props": [
+{
+"piece": "کے لیے کوئی دوا دستیاب ہے؟",
+"seg": "کے لیے کوئی دوا دستیاب",
+"ratio": 0.91,
+"changes": [
+[
+"insert",
+"",
+"ہے؟"
+]
+],
+"s": 50,
+"e": 72
+}
+],
+"text": "کیا کورونا وائرس کے سمپرک میں آنے کے بعد روک تھام کے لیے کوئی دوا دستیاب ہیں؟"
+},
+{
+"id": "medmcqa-018e350b-8675-4b2d-99a2-eba98fe07f31|RU",
+"conf": "high",
+"reason": "Oblique forms required before postpositions.",
+"props": [
+{
+"piece": "Nauzaida bachay mein sar mein paani bharne ke tamam nishan",
+"seg": "Nauzaida bacha mein sar mein paani bharna ke tamam nishan",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"bacha",
+"bachay"
+],
+[
+"replace",
+"bharna",
+"bharne"
+]
+],
+"s": 0,
+"e": 57
+}
+],
+"text": "Nauzaida bacha mein sar mein paani bharna ke tamam nishan hain siwaye –a) Sar ka bara hona b) Sunset sign c) Crack post sign d) Depressed bachay ke sar ka narm hissa"
+},
+{
+"id": "medmcqa-018e350b-8675-4b2d-99a2-eba98fe07f31|UR",
+"conf": "high",
+"reason": "Oblique forms required before postpositions.",
+"props": [
+{
+"piece": "نوزائیدہ بچے میں سر میں پانی بھرنے کے تمام نشان",
+"seg": "نوزائیدہ بچہ میں سرمیں پانی بھرنا کے تمام نشان",
+"ratio": 0.63,
+"changes": [
+[
+"replace",
+"بچہ",
+"بچے"
+],
+[
+"replace",
+"سرمیں",
+"سر میں"
+],
+[
+"replace",
+"بھرنا",
+"بھرنے"
+]
+],
+"s": 0,
+"e": 46
+}
+],
+"text": "نوزائیدہ بچہ میں سرمیں پانی بھرنا کے تمام نشان ہیں سِواے –  \na) سر کا بڑا ہونا  \nb) سن سیٹ سائن  \nc) کریک پوسٹ سائن  \nd) سر کا دھنسا ہوا نرم حصہ"
+},
+{
+"id": "medmcqa-0778d314-486a-4af0-b2bd-cab83e7e2166|RU",
+"conf": "high",
+"reason": "Oblique possessive required before siaal.",
+"props": [
+{
+"piece": "sath pesh hui. dimagh aur reedge ki haddi ke siaal ke natije lahmiyaat",
+"seg": "sath pesh hui. dimagh aur reedge ki haddi ka siaal ke natije lahmiyaat",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 63,
+"e": 133
+}
+],
+"text": "Ek 10 saal ki larki bukhar, jhunjhunaahat, gardan ki sakhti ke sath pesh hui. dimagh aur reedge ki haddi ka siaal ke natije lahmiyaat 150 mg, shakar 40 mg, chloride 2500 mg ke sath giltiyon ka barhna –"
+},
+{
+"id": "medmcqa-0778d314-486a-4af0-b2bd-cab83e7e2166|UR",
+"conf": "high",
+"reason": "Oblique possessives required before postpositions.",
+"props": [
+{
+"piece": "بخار، جھنجھناہٹ، گردن کے اکڑاؤ کے ساتھ پیش",
+"seg": "بخار، جھنجھناہٹ، گردن کا اکڑاؤ کے ساتھ پیش",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 19,
+"e": 61
+},
+{
+"piece": "ساتھ پیش ہوئی۔ دماغ اور ریڑھ کی ہڈی کے سیال کے نتائج لحمیات",
+"seg": "ساتھ پیش ہوئی۔ دماغ اور ریڑھ کی ہڈی کا سیال کے نتائج لحمیات",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 53,
+"e": 112
+}
+],
+"text": "ایک 10 سال کی لڑکی بخار، جھنجھناہٹ، گردن کا اکڑاؤ کے ساتھ پیش ہوئی۔ دماغ اور ریڑھ کی ہڈی کا سیال کے نتائج لحمیات 150 mg، شکر 40 mg، کلورائیڈ 2500 mg کے ساتھ گلٹیوں کا بڑھنا –"
+},
+{
+"id": "medmcqa-086cd30e-0ed9-4b7b-9346-38529b1445b8|RU",
+"conf": "high",
+"reason": "Khulna is masculine.",
+"props": [
+{
+"piece": "karni chahiye jab bachadani ke munh ka khulna kitna ho?",
+"seg": "karni chahiye jab bachadani ke munh ka khulna kitni ho?",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"kitni",
+"kitna"
+]
+],
+"s": 148,
+"e": 203
+}
+],
+"text": "Ek daai jo PI-IC mein hai, wo hamal ki nigrani kar rahi hai aur hamal ke progression ka paograph maintain kar rahi hai. Paograph plotting kab shuru karni chahiye jab bachadani ke munh ka khulna kitni ho?"
+},
+{
+"id": "medmcqa-086cd30e-0ed9-4b7b-9346-38529b1445b8|UR",
+"conf": "high",
+"reason": "کھلنا is masculine.",
+"props": [
+{
+"piece": "کرنی چاہیے جب بچہ دانی کے منہ کا کھلنا کتنا ہو؟",
+"seg": "کرنی چاہیے جب بچہ دانی کے منہ کا کھلنا کتنی ہو؟",
+"ratio": 0.91,
+"changes": [
+[
+"replace",
+"کتنی",
+"کتنا"
+]
+],
+"s": 133,
+"e": 180
+}
+],
+"text": "ایک دائی جو پی آئی-آئی سی میں ہے، وہ حمل کی نگرانی کر رہی ہے اور حمل کے پروگریشن کا پاؤگراف مینٹین کر رہی ہے۔ پاؤگراف پلاٹنگ کب شروع کرنی چاہیے جب بچہ دانی کے منہ کا کھلنا کتنی ہو؟"
+},
+{
+"id": "medmcqa-10050537-157e-47df-8995-ca68cd67467e|UR",
+"conf": "high",
+"reason": "Verb must agree with دوا.",
+"props": [
+{
+"piece": "کولینرجک دوا خون دماغی رکاوٹ اور آنول سے نہیں گزرتی؟",
+"seg": "کولینرجک دوا خون دماغی رکاوٹ اور أنول سے نہیں",
+"ratio": 0.84,
+"changes": [
+[
+"replace",
+"أنول",
+"آنول"
+],
+[
+"insert",
+"",
+"گزرتی؟"
+]
+],
+"s": 12,
+"e": 57
+}
+],
+"text": "کونسا اینٹی کولینرجک دوا خون دماغی رکاوٹ اور أنول سے نہیں گزرتا؟"
+},
+{
+"id": "medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|RU",
+"conf": "high",
+"reason": "Masculine oblique plural required.",
+"props": [
+{
+"piece": "chambal ko doosre aable daar daanon se mukhtalif karti",
+"seg": "chambal ko doosri aable daar daane se mukhtalif karti",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"doosri",
+"doosre"
+],
+[
+"replace",
+"daane",
+"daanon"
+]
+],
+"s": 13,
+"e": 66
+}
+],
+"text": "Woh khubi jo chambal ko doosri aable daar daane se mukhtalif karti hai woh hai"
+},
+{
+"id": "medmcqa-1a217f0a-2e93-40b4-b07c-79904e521375|UR",
+"conf": "high",
+"reason": "Masculine oblique plural required.",
+"props": [
+{
+"piece": "چبل کو دوسرے آبلے دار دانوں سے مختلف کرتی",
+"seg": "چبل کو دوسری آبلے دار دانے سے مختلف کرتی",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"دوسری",
+"دوسرے"
+],
+[
+"replace",
+"دانے",
+"دانوں"
+]
+],
+"s": 11,
+"e": 51
+}
+],
+"text": "وہ خوبی جو چبل کو دوسری آبلے دار دانے سے مختلف کرتی ہے وہ ہے"
+},
+{
+"id": "medmcqa-23d97589-5dbe-4c51-b3ff-3d102f13d781|UR",
+"conf": "high",
+"reason": "Plural noun required with کتنی and ہیں.",
+"props": [
+{
+"piece": "میں کتنی حاملہ عورتیں رجسٹرڈ ہیں؟",
+"seg": "میں کتنی حاملہ عورت رجسٹرڈ ہیں؟",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"عورت",
+"عورتیں"
+]
+],
+"s": 49,
+"e": 80
+}
+],
+"text": "ذیلی مرکز کے لیے خام شرح پیدائش 20 ہے۔ ذیلی مرکز میں کتنی حاملہ عورت رجسٹرڈ ہیں؟"
+},
+{
+"id": "medmcqa-338105fa-a46d-440e-8d92-a1cf4b8ff075|UR",
+"conf": "high",
+"reason": "Feminine دوا requires سی.",
+"props": [
+{
+"piece": "میں کون سی وریدی دوا استعمال کی",
+"seg": "میں کون سا وریدی دوا استعمال کی",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"سا",
+"سی"
+]
+],
+"s": 55,
+"e": 86
+}
+],
+"text": "ایک مریض دست کی وجہ سے پانی کی کمی کا شکار ہے۔ اس صورت میں کون سا وریدی دوا استعمال کی جاتی ہے؟"
+},
+{
+"id": "medmcqa-357b068e-85e8-47c7-80e8-af83875a6986|UR",
+"conf": "high",
+"reason": "Treatment phrase does not modify خلا.",
+"props": [
+{
+"piece": "دانتوں کو سیدھا کرنے کے علاج سے درست کیے گئے سامنے کے دانتوں کے درمیان خلا کو بہترین طور",
+"seg": "دانتوں کو سیدھا کرنے کا علاج سامنے کے دانتوں کے درمیان خلا کو بہترین طور پر",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"insert",
+"",
+"سے درست کیے گئے"
+],
+[
+"delete",
+"پر",
+""
+]
+],
+"s": 0,
+"e": 75
+}
+],
+"text": "دانتوں کو سیدھا کرنے کا علاج سامنے کے دانتوں کے درمیان خلا کو بہترین طور پر یہ طریقہ برقرار رکھا جاتا ہے:"
+},
+{
+"id": "medmcqa-363aca43-6b66-4640-9cfe-93057f5c50f1|UR",
+"conf": "high",
+"reason": "دورہ needs oblique form.",
+"props": [
+{
+"piece": "اینجائنا کے شدید دورے میں nitrates کا",
+"seg": "اینجائنا کا شدید دورہ میں nitrates کا",
+"ratio": 0.71,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"replace",
+"دورہ",
+"دورے"
+]
+],
+"s": 0,
+"e": 37
+},
+{
+"piece": "nitrates کا major اثر کرنے کا طریقہ ہے:",
+"seg": "nitrates کا major اثر کرنے کا طریقہ ہے:",
+"ratio": 1.0,
+"changes": [],
+"s": 26,
+"e": 65
+}
+],
+"text": "اینجائنا کا شدید دورہ میں nitrates کا major اثر کرنے کا طریقہ ہے:"
+},
+{
+"id": "medmcqa-36b43626-f928-486f-b724-abecea127f62|RU",
+"conf": "high",
+"reason": "Genitive agreement and redundant approach.",
+"props": [
+{
+"piece": "Ek jarrah ne cecum ka",
+"seg": "Ek jarrah ne cecum ka",
+"ratio": 1.0,
+"changes": [],
+"s": 0,
+"e": 21
+},
+{
+"piece": "Ek jarrah ne cecum ka cancer",
+"seg": "Ek jarrah ne cecum ka cancer",
+"ratio": 1.0,
+"changes": [],
+"s": 0,
+"e": 28
+},
+{
+"piece": "jarrah ne cecum ke cancer ke mareez ka",
+"seg": "jarrah ne cecum ka cancer ke mareez ka",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 3,
+"e": 41
+},
+{
+"piece": "kiya hai aur pait ke darmiyani cheere ke zariye",
+"seg": "kiya hai aur pait ka darmiyani cheera approach ke zariye",
+"ratio": 0.74,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"replace",
+"cheera approach",
+"cheere"
+]
+],
+"s": 68,
+"e": 124
+}
+],
+"text": "Ek jarrah ne cecum ka cancer ke mareez ka operation karne ka faisla kiya hai aur pait ka darmiyani cheera approach ke zariye right hemicolectomy perform karni hai. Aapko mareez ke operation ke liye tayyari karne ki hidayat di gayi hai. Aap kya karenge?"
+},
+{
+"id": "medmcqa-36b43626-f928-486f-b724-abecea127f62|UR",
+"conf": "high",
+"reason": "Genitive agreement and redundant approach.",
+"props": [
+{
+"piece": "ایک جراح نے سیکم کا",
+"seg": "ایک جراح نے سیکم کا",
+"ratio": 1.0,
+"changes": [],
+"s": 0,
+"e": 19
+},
+{
+"piece": "ایک جراح نے سیکم کا کینسر",
+"seg": "ایک جراح نے سیکم کا کینسر",
+"ratio": 1.0,
+"changes": [],
+"s": 0,
+"e": 25
+},
+{
+"piece": "جراح نے سیکم کے کینسر کے مریض کا",
+"seg": "جراح نے سیکم کا کینسر کے مریض کا",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 4,
+"e": 36
+},
+{
+"piece": "کے مریض کی جراحی کرنے کا فیصلہ",
+"seg": "کے مریض کا جراحی کرنے کا فیصلہ",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"کا",
+"کی"
+]
+],
+"s": 26,
+"e": 56
+},
+{
+"piece": "کیا ہے اور پیٹ کے درمیانی چیرے کے ذریعے",
+"seg": "کیا ہے اور پیٹ کا درمیانی چیرا اپروچ کے ذریعے",
+"ratio": 0.74,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"replace",
+"چیرا اپروچ",
+"چیرے"
+]
+],
+"s": 57,
+"e": 102
+},
+{
+"piece": "کو مریض کی جراحی کے لیے تیاری",
+"seg": "کو مریض کے جراحی کے لیے تیاری",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"کے",
+"کی"
+]
+],
+"s": 140,
+"e": 169
+}
+],
+"text": "ایک جراح نے سیکم کا کینسر کے مریض کا جراحی کرنے کا فیصلہ کیا ہے اور پیٹ کا درمیانی چیرا اپروچ کے ذریعے رائٹ ہیمیکولیکٹمی پرفارم کرنی ہے۔ آپ کو مریض کے جراحی کے لیے تیاری کرنے کی ہدایت دی گئی ہے۔ آپ کیا کریں گے؟"
+},
+{
+"id": "medmcqa-376472be-1031-446f-abbd-f35a14669d7f|RU",
+"conf": "high",
+"reason": "Typo and oblique genitive.",
+"props": [
+{
+"piece": "ka bacha apna oopri jabray ka markazi daant 10 mahine pehle",
+"seg": "ka bacha apna uproti jabray ka markazi daant 10 mahine pehle",
+"ratio": 0.91,
+"changes": [
+[
+"replace",
+"uproti",
+"oopri"
+]
+],
+"s": 7,
+"e": 67
+},
+{
+"piece": "kar chuka hai. daant ke goode ka koi response",
+"seg": "kar chuka hai. daant ka goda ka koi response",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"ka goda",
+"ke goode"
+]
+],
+"s": 77,
+"e": 121
+},
+{
+"piece": "mein koi periapical zakham nahi hai. Munasib",
+"seg": "mein koi periapical zakham nahi hai. Munasib",
+"ratio": 1.0,
+"changes": [],
+"s": 143,
+"e": 187
+}
+],
+"text": "8 saal ka bacha apna uproti jabray ka markazi daant 10 mahine pehle fracture kar chuka hai. daant ka goda ka koi response nahi hai. Radiograph mein koi periapical zakham nahi hai. Munasib ilaaj yeh hai:"
+},
+{
+"id": "medmcqa-376472be-1031-446f-abbd-f35a14669d7f|UR",
+"conf": "high",
+"reason": "Wrong verbal slot and genitive agreement.",
+"props": [
+{
+"piece": "کا بچہ اپنا اوپر والے جبڑے کا مرکزی دانت ۱۰ مہینے پہلے",
+"seg": "کا بچہ اپنا اوپر والے جبڑے کا مرکزی دانت ۱۰ مہینے پہلے",
+"ratio": 1.0,
+"changes": [],
+"s": 6,
+"e": 60
+},
+{
+"piece": "۱۰ مہینے پہلے توڑ چکا ہے۔",
+"seg": "۱۰ مہینے پہلے",
+"ratio": 0.67,
+"changes": [
+[
+"insert",
+"",
+"توڑ چکا ہے۔"
+]
+],
+"s": 47,
+"e": 60
+},
+{
+"piece": "کر چکا ہے۔ دانت کے گودے کا کوئی رسپانس",
+"seg": "کر چکا ہے۔ دانت کا گودا کا کوئی رسپانس",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"کا گودا",
+"کے گودے"
+]
+],
+"s": 74,
+"e": 112
+},
+{
+"piece": "میں کوئی پیری ایپیکل زخم نہیں ہے۔ مناسب",
+"seg": "میں کوئی پیری ایپیکل زخم نہیں ہے۔ مناسب",
+"ratio": 1.0,
+"changes": [],
+"s": 132,
+"e": 171
+}
+],
+"text": "۸ سال کا بچہ اپنا اوپر والے جبڑے کا مرکزی دانت ۱۰ مہینے پہلے ہڈی کا ٹوٹنا کر چکا ہے۔ دانت کا گودا کا کوئی رسپانس نہیں ہے۔ ریڈیوگراف میں کوئی پیری ایپیکل زخم نہیں ہے۔ مناسب علاج یہ ہے:"
+},
+{
+"id": "medmcqa-3a9f2b69-a6e9-437a-aec2-955872905eec|UR",
+"conf": "high",
+"reason": "Oblique adjective required before میں.",
+"props": [
+{
+"piece": "نیچے دیے گئے حل کرنے والے مائع میں سے کون",
+"seg": "نیچے دیے گئے حل کرنے والا مائع میں سے کون",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"والا",
+"والے"
+]
+],
+"s": 0,
+"e": 41
+},
+{
+"piece": "موثر گٹّا پرچا حل کرنے والا مائع ہے؟",
+"seg": "موثر گٹّا پرچا حل کرنے والا مائع ہے؟",
+"ratio": 1.0,
+"changes": [],
+"s": 61,
+"e": 97
+}
+],
+"text": "نیچے دیے گئے حل کرنے والا مائع میں سے کون سا سب سے محفوظ اور موثر گٹّا پرچا حل کرنے والا مائع ہے؟"
+},
+{
+"id": "medmcqa-3b566437-e44a-4c6a-a0e1-973042e5819c|RU",
+"conf": "high",
+"reason": "Plural subject and oblique noun.",
+"props": [
+{
+"piece": "Reshay jo seedha Purkinje",
+"seg": "jo seedha Purkinje",
+"ratio": 0.86,
+"changes": [
+[
+"insert",
+"",
+"Reshay"
+]
+],
+"s": 6,
+"e": 24
+},
+{
+"piece": "Purkinje cell of chotay dimagh tak pohanchti hain,",
+"seg": "Purkinje cell of chota dimagh tak pohanchti hain,",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"chota",
+"chotay"
+]
+],
+"s": 16,
+"e": 65
+}
+],
+"text": "Resha jo seedha Purkinje cell of chota dimagh tak pohanchti hain, woh in mein se kis se nikalti hain:"
+},
+{
+"id": "medmcqa-3b566437-e44a-4c6a-a0e1-973042e5819c|UR",
+"conf": "high",
+"reason": "Oblique adjective required before تک.",
+"props": [
+{
+"piece": "پرکنجے سیل آف چھوٹے دماغ تک پہنچتی ہیں،",
+"seg": "پرکنجے سیل آف چھوٹا دماغ تک پہنچتی ہیں،",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"چھوٹا",
+"چھوٹے"
+]
+],
+"s": 16,
+"e": 55
+}
+],
+"text": "فائبرز جو سیدھا پرکنجے سیل آف چھوٹا دماغ تک پہنچتی ہیں، وہ ان میں سے کس سے نکلتی ہیں:"
+},
+{
+"id": "medmcqa-3ff2f4ae-4e85-475c-9456-223c81930e98|RU",
+"conf": "high",
+"reason": "Genitive agrees with madaniyat.",
+"props": [
+{
+"piece": "enamel prism ki madaniyat ki kami ke pattern ke",
+"seg": "enamel prism ke madaniyat ki kami ke pattern ke",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"ke",
+"ki"
+]
+],
+"s": 55,
+"e": 102
+}
+],
+"text": "Mutaabiq scientiston ke, haal hi mein ki gayi tahqiqat enamel prism ke madaniyat ki kami ke pattern ke baare mein kehti hain, sach yeh hai:"
+},
+{
+"id": "medmcqa-3ff2f4ae-4e85-475c-9456-223c81930e98|UR",
+"conf": "high",
+"reason": "Genitive agrees with معدنیات.",
+"props": [
+{
+"piece": "اینامل پریزم کی معدنیات کی کمی کے پیٹرن کے",
+"seg": "اینامل پریزم کے معدنیات کی کمی کے پیٹرن کے",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"کے",
+"کی"
+]
+],
+"s": 51,
+"e": 93
+}
+],
+"text": "مطابق سائنسدانوں کے، حال ہی میں کی گئی تحقیق تحقیق اینامل پریزم کے معدنیات کی کمی کے پیٹرن کے بارے میں کہتی ہے، سچ یہ ہے:"
+},
+{
+"id": "medmcqa-40a0dd3c-a176-4669-964e-5583d3917c4d|RU",
+"conf": "high",
+"reason": "Bukhar takes oblique genitive.",
+"props": [
+{
+"piece": "Na maloom wajah ke bukhar ki tareef mein",
+"seg": "Na maloom wajah ka bukhar ki tareef mein",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 40
+}
+],
+"text": "Na maloom wajah ka bukhar ki tareef mein sab shamil hain siwaye:"
+},
+{
+"id": "medmcqa-40a0dd3c-a176-4669-964e-5583d3917c4d|UR",
+"conf": "high",
+"reason": "بخار takes oblique genitive.",
+"props": [
+{
+"piece": "نا معلوم وجہ کے بخار کی تعریف میں",
+"seg": "نا معلوم وجہ کا بخار کی تعریف میں",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 33
+}
+],
+"text": "نا معلوم وجہ کا بخار کی تعریف میں سب شامل ہیں سِواے:"
+},
+{
+"id": "medmcqa-44bb378d-cada-475a-88a0-1383d314bae0|RU",
+"conf": "high",
+"reason": "Agreement with sarna, nok and rasoli.",
+"props": [
+{
+"piece": "satah par daant ka gehra sarna hai. Radiograph mein",
+"seg": "satah par gehri daant ka sarna hai. Radiograph mein",
+"ratio": 0.89,
+"changes": [
+[
+"delete",
+"gehri",
+""
+],
+[
+"insert",
+"",
+"gehra"
+]
+],
+"s": 32,
+"e": 83
+},
+{
+"piece": "mein daant ki nok par shuaon ko",
+"seg": "mein daant ke nok par shuaon ko",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"ke",
+"ki"
+]
+],
+"s": 79,
+"e": 110
+},
+{
+"piece": "ki nok par shuaon ko rokne wali rasoli nazar aati hai",
+"seg": "nok par shuaon ko rokne wala rasoli nazar",
+"ratio": 0.74,
+"changes": [
+[
+"insert",
+"",
+"ki"
+],
+[
+"replace",
+"wala",
+"wali"
+],
+[
+"insert",
+"",
+"aati hai"
+]
+],
+"s": 93,
+"e": 134
+},
+{
+"piece": "aata hai",
+"seg": "aata",
+"ratio": 0.67,
+"changes": [
+[
+"insert",
+"",
+"hai"
+]
+],
+"s": 135,
+"e": 139
+},
+{
+"piece": "yeh rasoli sab se zyada",
+"seg": "yeh rasoli sab se zyada",
+"ratio": 1.0,
+"changes": [],
+"s": 145,
+"e": 168
+}
+],
+"text": "Ek be-aalamat daant ke occlusal satah par gehri daant ka sarna hai. Radiograph mein daant ke nok par shuaon ko rokne wala rasoli nazar aata hai; yeh rasoli sab se zyada mumkin hai ke:"
+},
+{
+"id": "medmcqa-44bb378d-cada-475a-88a0-1383d314bae0|UR",
+"conf": "high",
+"reason": "Agreement with سڑنا and نوک.",
+"props": [
+{
+"piece": "سطح پر دانت کا گہرا سڑنا ہے۔ ریڈیئوگراف میں",
+"seg": "سطح پر گہری دانت کا سڑنا ہے۔ ریڈیئوگراف میں",
+"ratio": 0.89,
+"changes": [
+[
+"delete",
+"گہری",
+""
+],
+[
+"insert",
+"",
+"گہرا"
+]
+],
+"s": 29,
+"e": 72
+},
+{
+"piece": "میں دانت کی نوک پر شعاعوں کو",
+"seg": "میں دانت کے نوک پر شعاعوں کو",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"کے",
+"کی"
+]
+],
+"s": 69,
+"e": 97
+},
+{
+"piece": "کی نوک پر شعاعوں کو روکنے والا ماس نظر آتا",
+"seg": "نوک پر شعاعوں کو روکنے والا ماس نظر آتا",
+"ratio": 0.95,
+"changes": [
+[
+"insert",
+"",
+"کی"
+]
+],
+"s": 81,
+"e": 120
+}
+],
+"text": "ایک بے علامت دانت کے اوکلوزل سطح پر گہری دانت کا سڑنا ہے۔ ریڈیئوگراف میں دانت کے نوک پر شعاعوں کو روکنے والا ماس نظر آتا ہے؛ یہ ماس سب سے زیادہ ممکن ہے کہ:"
+},
+{
+"id": "medmcqa-470d2dcb-0af2-4dae-8598-208eff783a95|UR",
+"conf": "high",
+"reason": "Misspelled نیلاہٹ.",
+"props": [
+{
+"piece": "جس کو مرکزی نیلاہٹ ہے اور پیدائش",
+"seg": "جس کو مرکزی نلاہٹ ہے اور پیدائش",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"نلاہٹ",
+"نیلاہٹ"
+]
+],
+"s": 21,
+"e": 52
+}
+],
+"text": "ایک نیا پیدا شدہ بچہ جس کو مرکزی نلاہٹ ہے اور پیدائش کے دوسرے دن چھوٹا سسٹولک مرمر سنائی دیتا ہے۔ تشخیص ہے –"
+},
+{
+"id": "medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|RU",
+"conf": "high",
+"reason": "Missing postposition and oblique infinitive.",
+"props": [
+{
+"piece": "Esophageal varices se khoon behne mein, in mein",
+"seg": "Esophageal varices khoon behna mein, in mein",
+"ratio": 0.8,
+"changes": [
+[
+"insert",
+"",
+"se"
+],
+[
+"replace",
+"behna",
+"behne"
+]
+],
+"s": 0,
+"e": 44
+}
+],
+"text": "Esophageal varices khoon behna mein, in mein se konsa istemal nahi hota?"
+},
+{
+"id": "medmcqa-4720c165-03b3-4a1a-9e51-1f36c0bcd1be|UR",
+"conf": "high",
+"reason": "Missing postposition and oblique infinitive.",
+"props": [
+{
+"piece": "ایسوفیجیل ویرائسس سے خون بہنے میں، ان میں",
+"seg": "ایسوفیجیل ویرائسس خون بہنا میں، ان میں",
+"ratio": 0.8,
+"changes": [
+[
+"insert",
+"",
+"سے"
+],
+[
+"replace",
+"بہنا",
+"بہنے"
+]
+],
+"s": 0,
+"e": 38
+}
+],
+"text": "ایسوفیجیل ویرائسس خون بہنا میں، ان میں سے کون سا استعمال نہیں ہوتا؟"
+},
+{
+"id": "medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|RU",
+"conf": "high",
+"reason": "Dabao takes oblique genitive.",
+"props": [
+{
+"piece": "Gardan ki wareed ke dabao mein C wave",
+"seg": "Gardan ki wareed ka dabao mein C wave",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 37
+}
+],
+"text": "Gardan ki wareed ka dabao mein C wave ki wajah"
+},
+{
+"id": "medmcqa-48428d91-80f8-46e2-8068-09ec761d5638|UR",
+"conf": "high",
+"reason": "دباؤ takes oblique genitive.",
+"props": [
+{
+"piece": "گردن کی ورید کے دباؤ میں C wave",
+"seg": "گردن کی ورید کا دباؤ میں C wave",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 31
+}
+],
+"text": "گردن کی ورید کا دباؤ میں C wave کی وجہ"
+},
+{
+"id": "medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|RU",
+"conf": "high",
+"reason": "Haddi is feminine.",
+"props": [
+{
+"piece": "Halaq ki kurkuri haddi",
+"seg": "Halaq ka kurkuri haddi",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"ka",
+"ki"
+]
+],
+"s": 0,
+"e": 22
+},
+{
+"piece": "Halaq ki kurkuri haddi kis cheez se",
+"seg": "Halaq ka kurkuri haddi kis cheez se",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"ka",
+"ki"
+]
+],
+"s": 0,
+"e": 35
+}
+],
+"text": "Halaq ka kurkuri haddi kis cheez se taraqqi karta hai:"
+},
+{
+"id": "medmcqa-49929359-b1a1-436e-9df2-31b0b129f0d7|UR",
+"conf": "high",
+"reason": "ہڈی is feminine.",
+"props": [
+{
+"piece": "حلق کی کرکری ہڈی",
+"seg": "حلق کا کرکری ہڈی",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"کا",
+"کی"
+]
+],
+"s": 0,
+"e": 16
+},
+{
+"piece": "حلق کی کرکری ہڈی کس چیز سے",
+"seg": "حلق کا کرکری ہڈی کس چیز سے",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"کا",
+"کی"
+]
+],
+"s": 0,
+"e": 26
+}
+],
+"text": "حلق کا کرکری ہڈی کس چیز سے ترقی کرتا ہے:"
+},
+{
+"id": "medmcqa-4f2920dd-315c-4f5a-9208-80a4c443ceab|RU",
+"conf": "high",
+"reason": "Duplicated phrase and oblique shoba.",
+"props": [
+{
+"piece": "ki aurat, jise dama ki tashkhis pehle",
+"seg": "ki aurat, jise dama ki tashkhis pehle",
+"ratio": 1.0,
+"changes": [],
+"s": 11,
+"e": 48
+},
+{
+"piece": "se hai, AIIMS ke hungami shobay mein shiddat bhari",
+"seg": "se hai, AIIMS hungami shoba mein shiddat bhari",
+"ratio": 0.82,
+"changes": [
+[
+"insert",
+"",
+"ke"
+],
+[
+"replace",
+"shoba",
+"shobay"
+]
+],
+"s": 49,
+"e": 95
+},
+{
+"piece": "paseena aana aur sain sain ki awaz ki shikayat ke",
+"seg": "paseena aana aur sain sain ki awaz ki shikayat ke",
+"ratio": 1.0,
+"changes": [],
+"s": 114,
+"e": 163
+},
+{
+"piece": "mm Hg aur nabz ki raftaar 144",
+"seg": "mm Hg aur nabz ki raftaar",
+"ratio": 0.92,
+"changes": [
+[
+"insert",
+"",
+"144"
+]
+],
+"s": 285,
+"e": 310
+},
+{
+"piece": "minute hai. Ek arterial blood gas test",
+"seg": "minute hai. Ek arterial blood gas test",
+"ratio": 1.0,
+"changes": [],
+"s": 335,
+"e": 373
+},
+{
+"piece": "arterial blood gas test mein pH 7.2,",
+"seg": "arterial blood gas test mein pH 7.2,",
+"ratio": 1.0,
+"changes": [],
+"s": 350,
+"e": 386
+}
+],
+"text": "Ek 50 saal ki aurat, jise dama ki tashkhis pehle se hai, AIIMS hungami shoba mein shiddat bhari saans ki takleef, paseena aana aur sain sain ki awaz ki shikayat ke saath pesh hui. Jaanch par pata chala ke mareez hosh mein hai, saans ki raftaar 30 dafa har minute, khoon ka dabao 96/64 mm Hg aur nabz ki raftaar ki raftaar 144 dafa har minute hai. Ek arterial blood gas test mein pH 7.2, pO2 50 mm Hg aur pCO2 70 mm Hg paya gaya. Aap mareez ka ilaaj kaise karenge?"
+},
+{
+"id": "medmcqa-4f844d64-4b97-4a11-997c-ec1bfb5d75e4|RU",
+"conf": "high",
+"reason": "Oblique infinitive and masculine tajziya.",
+"props": [
+{
+"piece": "II die 1 daanton ka theek tarah se na milne ke liye, kaun",
+"seg": "II die 1 daanton ka theek tarah se na milna ke liye, kaun",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"milna",
+"milne"
+]
+],
+"s": 26,
+"e": 83
+},
+{
+"piece": "liye, kaun sa tajziya daanton ke nikaalne",
+"seg": "liye, kaun si tajziya daanton ke nikaalne",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"si",
+"sa"
+]
+],
+"s": 73,
+"e": 114
+}
+],
+"text": "14 saal ke larke ke class II die 1 daanton ka theek tarah se na milna ke liye, kaun si tajziya daanton ke nikaalne ka pata lagane ke liye zaroori hai?"
+},
+{
+"id": "medmcqa-4f844d64-4b97-4a11-997c-ec1bfb5d75e4|UR",
+"conf": "high",
+"reason": "Infinitives need oblique forms.",
+"props": [
+{
+"piece": "II ڈائی 1 دانتوں کا ٹھیک طرح سے نہ ملنے کے لیے، کون",
+"seg": "II ڈائی 1 دانتوں کا ٹھیک طرح سے نہ ملنا کے لیے، کون",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"ملنا",
+"ملنے"
+]
+],
+"s": 23,
+"e": 74
+},
+{
+"piece": "کون سی انالیسس دانت نکالنے کا پتہ لگانے",
+"seg": "کون سی انالیسس دانت نکالنا کا پتہ لگانے",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"نکالنا",
+"نکالنے"
+]
+],
+"s": 71,
+"e": 110
+}
+],
+"text": "14 سال کے لڑکے کے کلاس II ڈائی 1 دانتوں کا ٹھیک طرح سے نہ ملنا کے لیے، کون سی انالیسس دانت نکالنا کا پتہ لگانے کے لیے ضروری ہے؟"
+},
+{
+"id": "medmcqa-52e11926-2d45-4bbd-aa2d-f1c4cf6e4682|UR",
+"conf": "high",
+"reason": "سرطان takes oblique genitive.",
+"props": [
+{
+"piece": "منہ کے سرطان کے سب سے",
+"seg": "منہ کا سرطان کے سب سے",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 21
+}
+],
+"text": "منہ کا سرطان کے سب سے زیادہ خطرے والے افراد"
+},
+{
+"id": "medmcqa-562c151c-3bd4-4b3d-8bb1-118503304818|UR",
+"conf": "high",
+"reason": "Duplicate noun, oblique plural and wrong slot.",
+"props": [
+{
+"piece": "روٹ کنال شدہ پچھلے دانت انٹریٹڈ دانتوں",
+"seg": "روٹ کنال شدہ دانت پچھلے دانت انٹریٹڈ",
+"ratio": 0.86,
+"changes": [
+[
+"delete",
+"دانت",
+""
+],
+[
+"insert",
+"",
+"دانتوں"
+]
+],
+"s": 0,
+"e": 36
+},
+{
+"piece": "پچھلے دانت انٹریٹڈ دانتوں کے مقابلے میں",
+"seg": "پچھلے دانت انٹریٹڈ دانت کے مقابلے میں",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"دانت",
+"دانتوں"
+]
+],
+"s": 18,
+"e": 55
+},
+{
+"piece": "زیادہ آسانی سے ٹوٹنے کے لیے زیادہ",
+"seg": "زیادہ آسانی سے ہڈی کا ٹوٹنا کے لیے زیادہ",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"ہڈی کا ٹوٹنا",
+"ٹوٹنے"
+]
+],
+"s": 56,
+"e": 96
+}
+],
+"text": "روٹ کنال شدہ دانت پچھلے دانت انٹریٹڈ دانت کے مقابلے میں زیادہ آسانی سے ہڈی کا ٹوٹنا کے لیے زیادہ محتاج ہوتے ہیں کیونکہ:"
+},
+{
+"id": "medmcqa-5bfd1b1b-9631-4170-b708-e0504da5086e|RU",
+"conf": "high",
+"reason": "Wrong phrase order, duplication and agreement.",
+"props": [
+{
+"piece": "chronic sharabi mareez hangami shobay mein pet ke oopri hissay mein shadid dard",
+"seg": "Ek chronic sharabi mareez hangami shoba mein shadid dard-e-pet ka",
+"ratio": 0.52,
+"changes": [
+[
+"delete",
+"Ek",
+""
+],
+[
+"replace",
+"shoba",
+"shobay mein pet ke oopri hissay"
+],
+[
+"replace",
+"dard-e-pet ka",
+"dard"
+]
+],
+"s": 0,
+"e": 65
+},
+{
+"piece": "shobay mein pet ke oopri hissay mein shadid dard aur kai dafa",
+"seg": "mein shadid dard-e-pet ka oopri hissa aur kai dafa",
+"ratio": 0.48,
+"changes": [
+[
+"insert",
+"",
+"shobay mein pet ke oopri hissay"
+],
+[
+"replace",
+"dard-e-pet ka oopri hissa",
+"dard"
+]
+],
+"s": 40,
+"e": 90
+},
+{
+"piece": "Jaanch par, pet ke oopri hissay mein pet ka",
+"seg": "Jaanch par, upper pet ka oopri hissa mein pet ka",
+"ratio": 0.74,
+"changes": [
+[
+"delete",
+"upper",
+""
+],
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"replace",
+"hissa",
+"hissay"
+]
+],
+"s": 110,
+"e": 158
+},
+{
+"piece": "oopri hissay mein pet ka sakht hona mojood tha. seene",
+"seg": "oopri hissa mein pet ka sakht hona mojood thi. seene",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"hissa",
+"hissay"
+],
+[
+"replace",
+"thi.",
+"tha."
+]
+],
+"s": 135,
+"e": 187
+},
+{
+"piece": "hona mojood tha. seene ka x-ray normal tha. Agla",
+"seg": "hona mojood thi. seene ka x-ray normal thi. Agla",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"thi.",
+"tha."
+],
+[
+"replace",
+"thi.",
+"tha."
+]
+],
+"s": 165,
+"e": 213
+}
+],
+"text": "Ek chronic sharabi mareez hangami shoba mein shadid dard-e-pet ka oopri hissa aur kai dafa ulti ke sath aaya. Jaanch par, upper pet ka oopri hissa mein pet ka sakht hona mojood thi. seene ka x-ray normal thi. Agla behtareen qadam kya hai?"
+},
+{
+"id": "medmcqa-5bfd1b1b-9631-4170-b708-e0504da5086e|UR",
+"conf": "high",
+"reason": "Wrong phrase order, duplication and agreement.",
+"props": [
+{
+"piece": "ایک دائمی شرابی مریض ایمرجنسی",
+"seg": "ایک دائمی شرابی مریض ایمرجنسی",
+"ratio": 1.0,
+"changes": [],
+"s": 0,
+"e": 29
+},
+{
+"piece": "میں پیٹ کے اوپری حصے میں شدید درد اور کئی دفعہ",
+"seg": "دردِ پیٹ کا اوپری حصہ اور کئی دفعہ",
+"ratio": 0.53,
+"changes": [
+[
+"replace",
+"دردِ",
+"میں"
+],
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"replace",
+"حصہ",
+"حصے میں شدید درد"
+]
+],
+"s": 39,
+"e": 73
+},
+{
+"piece": "جانچ پر، پیٹ کے اوپری حصے میں پیٹ کا",
+"seg": "جانچ پر، اپر پیٹ کا اوپری حصہ میں پیٹ کا",
+"ratio": 0.74,
+"changes": [
+[
+"delete",
+"اپر",
+""
+],
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"replace",
+"حصہ",
+"حصے"
+]
+],
+"s": 92,
+"e": 132
+},
+{
+"piece": "اوپری حصے میں پیٹ کا سخت ہونا موجود تھا۔ سینے",
+"seg": "اوپری حصہ میں پیٹ کا سخت ہونا موجود تھی۔ سینے",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"حصہ",
+"حصے"
+],
+[
+"replace",
+"تھی۔",
+"تھا۔"
+]
+],
+"s": 112,
+"e": 157
+},
+{
+"piece": "ہونا موجود تھا۔ سینے کا ایکسرے نارمل تھا۔ اگلا",
+"seg": "ہونا موجود تھی۔ سینے کا ایکسرے نارمل تھی۔ اگلا",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"تھی۔",
+"تھا۔"
+],
+[
+"replace",
+"تھی۔",
+"تھا۔"
+]
+],
+"s": 137,
+"e": 183
+}
+],
+"text": "ایک دائمی شرابی مریض ایمرجنسی میں شدید دردِ پیٹ کا اوپری حصہ اور کئی دفعہ الٹی کے ساتھ آیا۔ جانچ پر، اپر پیٹ کا اوپری حصہ میں پیٹ کا سخت ہونا موجود تھی۔ سینے کا ایکسرے نارمل تھی۔ اگلا بہترین قدم کیا ہے؟"
+},
+{
+"id": "medmcqa-5ca66e2e-503b-4847-a729-c8be53fa9325|RU",
+"conf": "high",
+"reason": "Tadad is feminine.",
+"props": [
+{
+"piece": "Miyadi bukhar mein monocyte ki tadad barhti hai aur",
+"seg": "Miyadi bukhar mein monocyte ki tadad barhta hai aur",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"barhta",
+"barhti"
+]
+],
+"s": 0,
+"e": 51
+}
+],
+"text": "Miyadi bukhar mein monocyte ki tadad barhta hai aur neeche diye gaye kaun se halat mein bhi?"
+},
+{
+"id": "medmcqa-5ca66e2e-503b-4847-a729-c8be53fa9325|UR",
+"conf": "high",
+"reason": "تعداد is feminine.",
+"props": [
+{
+"piece": "بخار میں مونو سائیٹ کی تعداد بڑھتی ہے اور",
+"seg": "بخار میں مونو سائیٹ کی تعداد بڑھتا ہے اور",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"بڑھتا",
+"بڑھتی"
+]
+],
+"s": 7,
+"e": 48
+}
+],
+"text": "میعادی بخار میں مونو سائیٹ کی تعداد بڑھتا ہے اور نیچے دیے گئے کون سے حالات میں بھی؟"
+},
+{
+"id": "medmcqa-639123bc-8fe4-40b6-966d-a564fb9c9dd7|RU",
+"conf": "high",
+"reason": "Oblique form before mein.",
+"props": [
+{
+"piece": "Seese ke zahar mein, heme biosynthetic",
+"seg": "Seese ka zahar mein, heme biosynthetic",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 38
+}
+],
+"text": "Seese ka zahar mein, heme biosynthetic pathway ke kuch enzymes ki rokawat hoti hai. Iska asar khoon mein kis maddah ke jama hone se zahir hota hai?"
+},
+{
+"id": "medmcqa-639123bc-8fe4-40b6-966d-a564fb9c9dd7|UR",
+"conf": "high",
+"reason": "Possessive and noun need oblique forms.",
+"props": [
+{
+"piece": "زہر میں، ہیم حیاتیاتی ترکیب کے راستے کے کچھ enzymes",
+"seg": "زہر میں، ہیم حیاتیاتی ترکیب کا راستہ کے کچھ enzymes",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"کا راستہ",
+"کے راستے"
+]
+],
+"s": 8,
+"e": 59
+}
+],
+"text": "سیسے کا زہر میں، ہیم حیاتیاتی ترکیب کا راستہ کے کچھ enzymes کی روکawat ہوتی ہے۔ اس کا اثر خون میں کس مادہ کے جمع ہونے سے ظاہر ہوتا ہے؟"
+},
+{
+"id": "medmcqa-66092ccf-9a06-466a-a08f-8964f3091a9c|RU",
+"conf": "high",
+"reason": "Oblique possessive before infection.",
+"props": [
+{
+"piece": "ke bache mein kaan ke shadeed peep dar infection ke sath infekt",
+"seg": "ke bache mein kaan ka shadeed peep dar infection ke sath infekt",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 7,
+"e": 70
+}
+],
+"text": "4 saal ke bache mein kaan ka shadeed peep dar infection ke sath infekt karne wala jarthuma mumkin hai –"
+},
+{
+"id": "medmcqa-68902ae5-487b-4240-9fc5-fd3d61d764b0|RU",
+"conf": "high",
+"reason": "Plural and oblique forms required.",
+"props": [
+{
+"piece": "tamam patthon ko \"chabane ke patthay\" ke",
+"seg": "tamam pattha ko \"chabana ke pattha\" ke",
+"ratio": 0.57,
+"changes": [
+[
+"replace",
+"pattha",
+"patthon"
+],
+[
+"replace",
+"\"chabana",
+"\"chabane"
+],
+[
+"replace",
+"pattha\"",
+"patthay\""
+]
+],
+"s": 17,
+"e": 55
+}
+],
+"text": "Neeche diye gaye tamam pattha ko \"chabana ke pattha\" ke taur par group kiya gaya hai siwaye:"
+},
+{
+"id": "medmcqa-68902ae5-487b-4240-9fc5-fd3d61d764b0|UR",
+"conf": "high",
+"reason": "Plural and oblique forms required.",
+"props": [
+{
+"piece": "تمام پٹھوں کو \"چبانے کے پٹھے\" کے",
+"seg": "تمام پٹھا کو \"چبانا کے پٹھا\" کے",
+"ratio": 0.57,
+"changes": [
+[
+"replace",
+"پٹھا",
+"پٹھوں"
+],
+[
+"replace",
+"\"چبانا",
+"\"چبانے"
+],
+[
+"replace",
+"پٹھا\"",
+"پٹھے\""
+]
+],
+"s": 13,
+"e": 44
+}
+],
+"text": "نیچے دیے گئے تمام پٹھا کو \"چبانا کے پٹھا\" کے طور پر گروپ کیا گیا ہے سوائے:"
+},
+{
+"id": "medmcqa-6f03967a-8c4b-4a57-8443-1c81d4543711|RU",
+"conf": "high",
+"reason": "Oblique forms required.",
+"props": [
+{
+"piece": "primary grade V peshab ke masanay se gurday ki naali ki taraf ulte bahao ka pasandeeda ilaaj",
+"seg": "primary grade V peshab ka masanay se gurday ki naali ki taraf ulta bahao ka pasandeeda ilaaj",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"replace",
+"ulta",
+"ulte"
+]
+],
+"s": 58,
+"e": 150
+}
+],
+"text": "6 mahine ke larke mein dono gurdayon ko shamil karne wale primary grade V peshab ka masanay se gurday ki naali ki taraf ulta bahao ka pasandeeda ilaaj hai –"
+},
+{
+"id": "medmcqa-6f03967a-8c4b-4a57-8443-1c81d4543711|UR",
+"conf": "high",
+"reason": "Plural and oblique forms required.",
+"props": [
+{
+"piece": "لڑکے میں دونوں گردوں کو شامل کرنے",
+"seg": "لڑکے میں دونوں گردہ کو شامل کرنے",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"گردہ",
+"گردوں"
+]
+],
+"s": 11,
+"e": 43
+},
+{
+"piece": "پرائمری گریڈ V پیشاب کے مثانے سے گردے کی نالی کی طرف الٹے بہاؤ کا پسندیدہ علاج",
+"seg": "پرائمری گریڈ V پیشاب کا مثانے سے گردے کی نالی کی طرف الٹا بہاؤ کا پسندیدہ علاج",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"replace",
+"الٹا",
+"الٹے"
+]
+],
+"s": 49,
+"e": 127
+}
+],
+"text": "6 مہینے کے لڑکے میں دونوں گردہ کو شامل کرنے والے پرائمری گریڈ V پیشاب کا مثانے سے گردے کی نالی کی طرف الٹا بہاؤ کا پسندیدہ علاج ہے –"
+},
+{
+"id": "medmcqa-70d87e90-4362-422a-9611-847021b23c33|RU",
+"conf": "high",
+"reason": "Oblique forms before mein.",
+"props": [
+{
+"piece": "Dil ke daure mein pehla enzyme",
+"seg": "mein pehla enzyme",
+"ratio": 0.67,
+"changes": [
+[
+"insert",
+"",
+"Dil ke daure"
+]
+],
+"s": 13,
+"e": 30
+}
+],
+"text": "Dil ka daura mein pehla enzyme jo barhta hai:"
+},
+{
+"id": "medmcqa-70d87e90-4362-422a-9611-847021b23c33|UR",
+"conf": "high",
+"reason": "Oblique forms before میں.",
+"props": [
+{
+"piece": "دل کے دورے میں پہلا enzyme",
+"seg": "میں پہلا enzyme",
+"ratio": 0.67,
+"changes": [
+[
+"insert",
+"",
+"دل کے دورے"
+]
+],
+"s": 11,
+"e": 26
+}
+],
+"text": "دل کا دورہ میں پہلا enzyme جو بڑھتا ہے:"
+},
+{
+"id": "medmcqa-756277e4-4420-466e-adee-3aee112a7b69|UR",
+"conf": "high",
+"reason": "Both eyes require oblique plural.",
+"props": [
+{
+"piece": "بچے کی دونوں آنکھوں میں اندر کی",
+"seg": "بچے کی دونوں آنکھ میں اندر کی",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"آنکھ",
+"آنکھوں"
+]
+],
+"s": 23,
+"e": 52
+}
+],
+"text": "امتحان میں 18 مہینے کے بچے کی دونوں آنکھ میں اندر کی طرف مڑوّت ہے، ان میں سے کون سا معائنہ کرنا چاہیے؟"
+},
+{
+"id": "medmcqa-78cde0de-1205-4bcb-a646-992a909fd268|RU",
+"conf": "high",
+"reason": "Plural deaths and children required.",
+"props": [
+{
+"piece": "ka hisaab lagayen. nauzaida bachon ki mauton ki tadaad- 450,",
+"seg": "ka hisaab lagayen. nauzaida bachay ki maut ki tadaad- 450,",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"bachay",
+"bachon"
+],
+[
+"replace",
+"maut",
+"mauton"
+]
+],
+"s": 72,
+"e": 130
+}
+],
+"text": "2012 ke data ke mutabiq abadi ke liye nawazaida bachon ki sharah amwaat ka hisaab lagayen. nauzaida bachay ki maut ki tadaad- 450, murda paidaish ki tadaad- 212, zinda paida honay walon ki kul tadaad- 12,450."
+},
+{
+"id": "medmcqa-78cde0de-1205-4bcb-a646-992a909fd268|UR",
+"conf": "high",
+"reason": "Plural deaths and children required.",
+"props": [
+{
+"piece": "کا حساب لگائیں۔ نوزائیدہ بچوں کی موتوں کی تعداد- 450،",
+"seg": "کا حساب لگائیں۔ نوزائیدہ بچے کی موت کی تعداد- 450،",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"بچے",
+"بچوں"
+],
+[
+"replace",
+"موت",
+"موتوں"
+]
+],
+"s": 62,
+"e": 112
+}
+],
+"text": "2012 کے ڈیٹا کے مطابق آبادی کے لیے نوزائیدہ بچوں کی شرح اموات کا حساب لگائیں۔ نوزائیدہ بچے کی موت کی تعداد- 450، مردہ پیدائش کی تعداد- 212، زندہ پیدا ہونے والوں کی کل تعداد- 12,450۔"
+},
+{
+"id": "medmcqa-822d5c68-39fe-40e8-97ef-f50d7af91ebb|UR",
+"conf": "high",
+"reason": "Possessive needs oblique form.",
+"props": [
+{
+"piece": "بغیر کسی جلد کے داغ کے ورم",
+"seg": "بغیر کسی جلد کا داغ کے ورم",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 17,
+"e": 43
+},
+{
+"piece": "کے داغ کے ورم دماغ ڈیویلپ کرتا ہے۔",
+"seg": "داغ کے ورم دماغ ڈیویلپ کرتا ہے۔",
+"ratio": 0.93,
+"changes": [
+[
+"insert",
+"",
+"کے"
+]
+],
+"s": 33,
+"e": 64
+}
+],
+"text": "ایک نوزائیدہ بچہ بغیر کسی جلد کا داغ کے ورم دماغ ڈیویلپ کرتا ہے۔ سب سے ممکن سبب بننے والا جرثومہ ہے –"
+},
+{
+"id": "medmcqa-8adc8a84-b0a1-4b6c-b076-91ba05e9a37e|RU",
+"conf": "high",
+"reason": "Adjective requires oblique form.",
+"props": [
+{
+"piece": "Chote dimagh se nikalne wale",
+"seg": "dimagh se nikalne wale",
+"ratio": 0.89,
+"changes": [
+[
+"insert",
+"",
+"Chote"
+]
+],
+"s": 6,
+"e": 28
+}
+],
+"text": "Chota dimagh se nikalne wale efferent tracts kahan se uthte hain:"
+},
+{
+"id": "medmcqa-8adc8a84-b0a1-4b6c-b076-91ba05e9a37e|UR",
+"conf": "high",
+"reason": "Adjective requires oblique form.",
+"props": [
+{
+"piece": "چھوٹے دماغ سے نکلنے والے",
+"seg": "دماغ سے نکلنے والے",
+"ratio": 0.89,
+"changes": [
+[
+"insert",
+"",
+"چھوٹے"
+]
+],
+"s": 6,
+"e": 24
+}
+],
+"text": "چھوٹا دماغ سے نکلنے والے efferent tracts کہاں سے اٹھتے ہیں:"
+},
+{
+"id": "medmcqa-96b90e71-5964-4438-8852-9bf9af38ad44|UR",
+"conf": "high",
+"reason": "Duplicated expansion.",
+"props": [
+{
+"piece": "سال کا مریض دونوں طرف کا کٹا ہوا ہونٹ اور تالو کے ساتھ ڈپارٹمنٹ",
+"seg": "سال کا مریض دونوں طرف کا کٹا ہوا ہونٹ اور تالو",
+"ratio": 0.88,
+"changes": [
+[
+"insert",
+"",
+"کے ساتھ ڈپارٹمنٹ"
+]
+],
+"s": 7,
+"e": 53
+}
+],
+"text": "ایک 10 سال کا مریض دونوں طرف کا کٹا ہوا ہونٹ اور تالو (دونوں طرف کا کٹا ہوا ہونٹ اور تالو) کے ساتھ ڈپارٹمنٹ میں رپورٹ ہوا؛ اوپری جبڑے کی چوڑائی نارمل تھی، بغل کا سامنے والا دانت کانجینیٹل طور پر مسنگ تھا اور نوکیلا دانت پھنسا ہوا تھا۔ علاج کا طریقہ کیا ہوگا؟"
+},
+{
+"id": "medmcqa-9c728d18-2481-4292-bd23-e13be8e509ed|RU",
+"conf": "high",
+"reason": "Oblique plural required.",
+"props": [
+{
+"piece": "mein mojood kul mankon ki tadaad kitni",
+"seg": "mein mojood kul manka ki tadaad kitni",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"manka",
+"mankon"
+]
+],
+"s": 15,
+"e": 52
+}
+],
+"text": "Reerh ki haddi mein mojood kul manka ki tadaad kitni hai?"
+},
+{
+"id": "medmcqa-9c728d18-2481-4292-bd23-e13be8e509ed|UR",
+"conf": "high",
+"reason": "Oblique plural required.",
+"props": [
+{
+"piece": "میں موجود کل منکوں کی تعداد کتنی",
+"seg": "میں موجود کل منکا کی تعداد کتنی",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"منکا",
+"منکوں"
+]
+],
+"s": 12,
+"e": 43
+}
+],
+"text": "ریڑھ کی ہڈی میں موجود کل منکا کی تعداد کتنی ہے؟"
+},
+{
+"id": "medmcqa-9f529003-8d44-442b-8dfc-f839e7f96a72|RU",
+"conf": "high",
+"reason": "Infinitive needs oblique form.",
+"props": [
+{
+"piece": "ke paas massive khansi mein khoon aane ki tareekh thi.",
+"seg": "ke paas massive khansi mein khoon aana ki tareekh thi.",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"aana",
+"aane"
+]
+],
+"s": 49,
+"e": 103
+},
+{
+"piece": "se konsa amal khansi mein khoon aane ko rokne ke",
+"seg": "se konsa amal khansi mein khoon aana ko rokne ke",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"aana",
+"aane"
+]
+],
+"s": 177,
+"e": 225
+}
+],
+"text": "Ek 56 saal ka mareez hangami shoba mein aaya jis ke paas massive khansi mein khoon aana ki tareekh thi. Us ke routine investigations aur seene ka x-ray normal thay. Neeche mein se konsa amal khansi mein khoon aana ko rokne ke liye nahi kiya jata?"
+},
+{
+"id": "medmcqa-9f529003-8d44-442b-8dfc-f839e7f96a72|UR",
+"conf": "high",
+"reason": "Infinitive needs oblique form.",
+"props": [
+{
+"piece": "کے پاس massive کھانسی میں خون آنے کی تاریخ تھی۔",
+"seg": "کے پاس massive کھانسی میں خون آنا کی تاریخ تھی۔",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"آنا",
+"آنے"
+]
+],
+"s": 42,
+"e": 89
+},
+{
+"piece": "سے کونسا عمل کھانسی میں خون آنے کو روکنے کے",
+"seg": "سے کونسا عمل کھانسی میں خون آنا کو روکنے کے",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"آنا",
+"آنے"
+]
+],
+"s": 147,
+"e": 190
+}
+],
+"text": "ایک 56 سال کا مریض ہنگامی شعبہ میں آیا جس کے پاس massive کھانسی میں خون آنا کی تاریخ تھی۔ اس کے بنیادی ٹیسٹ اور سینے کا ایکسرے نارمل تھے۔ نیچے میں سے کونسا عمل کھانسی میں خون آنا کو روکنے کے لیے نہیں کیا جاتا؟"
+},
+{
+"id": "medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|RU",
+"conf": "high",
+"reason": "Oblique possessive required.",
+"props": [
+{
+"piece": "Woh dawa jo halq ke jakrao ke ilaaj ke",
+"seg": "Woh dawa jo halq ka jakrao ke ilaaj ke",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 38
+}
+],
+"text": "Woh dawa jo halq ka jakrao ke ilaaj ke liye istemal hoti hai wo hai"
+},
+{
+"id": "medmcqa-a02c8fe4-9c6b-4d40-8e5d-9870b83a73cb|UR",
+"conf": "high",
+"reason": "Oblique possessive required.",
+"props": [
+{
+"piece": "وہ دوا جو حلق کے جکڑاؤ کے علاج کے",
+"seg": "وہ دوا جو حلق کا جکڑاؤ کے علاج کے",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 33
+}
+],
+"text": "وہ دوا جو حلق کا جکڑاؤ کے علاج کے لیے استعمال ہوتی ہے وہ ہے؟"
+},
+{
+"id": "medmcqa-a1111432-f1c4-4e04-b61b-449b435e99ad|RU",
+"conf": "high",
+"reason": "Duplicated noun and wrong oblique form.",
+"props": [
+{
+"piece": "aur kaan ke bairooni hisse par laalima, garmi",
+"seg": "aur kaan ke kaan ka bairooni hissa par laalima, garmi",
+"ratio": 0.78,
+"changes": [
+[
+"delete",
+"kaan ka",
+""
+],
+[
+"replace",
+"hissa",
+"hisse"
+]
+],
+"s": 38,
+"e": 91
+}
+],
+"text": "Kaun sa alamat ka majmua hai jo cheek aur kaan ke kaan ka bairooni hissa par laalima, garmi aur paseena aane par paaya jata hai jab zyada masaledar khana khaya jata hai?"
+},
+{
+"id": "medmcqa-a1111432-f1c4-4e04-b61b-449b435e99ad|UR",
+"conf": "high",
+"reason": "Duplicated noun and wrong oblique form.",
+"props": [
+{
+"piece": "اور کان کے بیرونی حصے پر لالی، گرمائش",
+"seg": "اور کان کے کان کا بیرونی حصہ پر لالی، گرمائش",
+"ratio": 0.78,
+"changes": [
+[
+"delete",
+"کان کا",
+""
+],
+[
+"replace",
+"حصہ",
+"حصے"
+]
+],
+"s": 36,
+"e": 80
+}
+],
+"text": "کون سا علامات کا مجموعہ ہے جو رخسار اور کان کے کان کا بیرونی حصہ پر لالی، گرمائش اور پسینہ آنے پر پایا جاتا ہے جب زیادہ مسالیدار کھانا کھایا جاتا ہے؟"
+},
+{
+"id": "medmcqa-aba2b078-4340-4cc2-95b3-52e1fceb87ff|RU",
+"conf": "high",
+"reason": "Plural noun and oblique forms required.",
+"props": [
+{
+"piece": "neeche diye gaye asaab nichle jabre se mutaliq hain",
+"seg": "neeche diye gaye asab nichla jabra se mutaliq hain",
+"ratio": 0.67,
+"changes": [
+[
+"replace",
+"asab nichla jabra",
+"asaab nichle jabre"
+]
+],
+"s": 6,
+"e": 56
+}
+],
+"text": "Tamam neeche diye gaye asab nichla jabra se mutaliq hain siwaye:"
+},
+{
+"id": "medmcqa-aba2b078-4340-4cc2-95b3-52e1fceb87ff|UR",
+"conf": "high",
+"reason": "Plural noun and oblique forms required.",
+"props": [
+{
+"piece": "نیچے دیے گئے اعصاب نچلے جبڑے سے متعلق ہیں",
+"seg": "نیچے دیے گئے عصب نچلا جبڑا سے متعلق ہیں",
+"ratio": 0.67,
+"changes": [
+[
+"replace",
+"عصب نچلا جبڑا",
+"اعصاب نچلے جبڑے"
+]
+],
+"s": 5,
+"e": 44
+}
+],
+"text": "تمام نیچے دیے گئے عصب نچلا جبڑا سے متعلق ہیں سوائے:"
+},
+{
+"id": "medmcqa-ac920278-1568-4a55-a4f2-114832edb868|RU",
+"conf": "high",
+"reason": "Duplicated karna",
+"props": [
+{
+"piece": "local anesthesia se sun karna hota hai",
+"seg": "local anesthesia se sun karna karna hota hai",
+"ratio": 0.93,
+"changes": [
+[
+"delete",
+"karna",
+""
+]
+],
+"s": 38,
+"e": 82
+}
+],
+"text": "Sab se mushkil upri jabde ka daant jo local anesthesia se sun karna karna hota hai wo hai :"
+},
+{
+"id": "medmcqa-ac920278-1568-4a55-a4f2-114832edb868|UR",
+"conf": "high",
+"reason": "Duplicated کرنا",
+"props": [
+{
+"piece": "جو سرایت سے سن کرنا ہوتا ہے",
+"seg": "جو سرایت سے سن کرنا کرنا ہوتا ہے",
+"ratio": 0.93,
+"changes": [
+[
+"delete",
+"کرنا",
+""
+]
+],
+"s": 29,
+"e": 61
+}
+],
+"text": "سب سے مشکل اوپری جبڑے کا دات جو سرایت سے سن کرنا کرنا ہوتا ہے وہ ہے:"
+},
+{
+"id": "medmcqa-b3554a03-5d0e-42ef-8033-6b3062193ae1|RU",
+"conf": "high",
+"reason": "Oblique form required",
+"props": [
+{
+"piece": "ki umar mein hangami shobay mein mild saans",
+"seg": "ki umar mein hangami shoba mein mild saans",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"shoba",
+"shobay"
+]
+],
+"s": 13,
+"e": 55
+}
+],
+"text": "Kamla 4 saal ki umar mein hangami shoba mein mild saans ki takleef ke sath pesh hui. Laryngoscopy par usay halaq ke kai juvenile papillomatosis tashkhis hui. Agla ilaj kya hai -"
+},
+{
+"id": "medmcqa-b3554a03-5d0e-42ef-8033-6b3062193ae1|UR",
+"conf": "high",
+"reason": "Oblique form required",
+"props": [
+{
+"piece": "کی عمر میں ہنگامی شعبے میں ہلکی سانس",
+"seg": "کی عمر میں ہنگامی شعبہ میں ہلکی سانس",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"شعبہ",
+"شعبے"
+]
+],
+"s": 11,
+"e": 47
+}
+],
+"text": "کملا ۴ سال کی عمر میں ہنگامی شعبہ میں ہلکی سانس کی تکلیف کے ساتھ پیش ہوئی۔ لارنگوسکوپی پر اسے حلق کے کئی جووینائل پیپیلومیٹوسس تشخیص ہوئی۔ اگلا علاج کیا ہے؟"
+},
+{
+"id": "medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|RU",
+"conf": "high",
+"reason": "Infection requires oblique form",
+"props": [
+{
+"piece": "Garre ki haddi ke infection ke tamam bayanat",
+"seg": "Garre ki haddi ka infection ke tamam bayanat",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 44
+}
+],
+"text": "Garre ki haddi ka infection ke tamam bayanat durust hain siwaye:"
+},
+{
+"id": "medmcqa-b6833505-da89-49aa-91a8-5fd27d7333fe|UR",
+"conf": "high",
+"reason": "Infection requires oblique form",
+"props": [
+{
+"piece": "گرے کی ہڈی کے انفیکشن کے تمام بیانات",
+"seg": "گرے کی ہڈی کا انفیکشن کے تمام بیانات",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 36
+}
+],
+"text": "گرے کی ہڈی کا انفیکشن کے تمام بیانات درست ہیں سوائے:"
+},
+{
+"id": "medmcqa-baba5fba-6965-463e-af76-ad1192248260|UR",
+"conf": "high",
+"reason": "Oblique form required",
+"props": [
+{
+"piece": "زائگو میٹک آرک ہڈی کے ٹوٹنے میں، منہ کھولنے",
+"seg": "زائگو میٹک آرک ہڈی کا ٹوٹنا میں، منہ کھولنے",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"کا ٹوٹنا",
+"کے ٹوٹنے"
+]
+],
+"s": 7,
+"e": 50
+}
+],
+"text": "ڈپریسڈ زائگو میٹک آرک ہڈی کا ٹوٹنا میں، منہ کھولنے میں مشکل پیدا ہوتی ہے جو کہ امپنجمنٹ کی وجہ سے ہوتی ہے:"
+},
+{
+"id": "medmcqa-bba8abed-d437-429f-bb4d-fd224fc9ead8|UR",
+"conf": "high",
+"reason": "Replacement conflicts with دیوار",
+"props": [
+{
+"piece": "میزیئل اور دور والی دیوار کلاس V",
+"seg": "میزیئل اور دور والا حصہ دیوار کلاس V",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"والا حصہ",
+"والی"
+]
+],
+"s": 0,
+"e": 36
+}
+],
+"text": "میزیئل اور دور والا حصہ دیوار کلاس V خلا پر ڈیپنڈ کرتی ہے۔"
+},
+{
+"id": "medmcqa-bc041127-1659-41db-909f-71bc5514bc5c|RU",
+"conf": "high",
+"reason": "Duplicated dil and oblique form",
+"props": [
+{
+"piece": "hona, dil ke dareechay ka mota hona,",
+"seg": "hona, dil ke dil ka dareecha ka mota hona,",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"dil ka dareecha",
+"dareechay"
+]
+],
+"s": 85,
+"e": 127
+}
+],
+"text": "Ek mardana bacha coarse chehre ke sath, ubhra hua pait, sar ke samne wala hissa bara hona, dil ke dil ka dareecha ka mota hona, jigar aur spleen ka barhna, sunne mein masla ke sath pesh hua. Sab se mumkin tashkhis kya hai?"
+},
+{
+"id": "medmcqa-bc041127-1659-41db-909f-71bc5514bc5c|UR",
+"conf": "high",
+"reason": "Oblique form required",
+"props": [
+{
+"piece": "بڑا ہونا، دل کے دریچے کا موٹا ہونا،",
+"seg": "بڑا ہونا، دل کا دریچہ کا موٹا ہونا،",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"کا دریچہ",
+"کے دریچے"
+]
+],
+"s": 72,
+"e": 107
+}
+],
+"text": "ایک مردانہ بچہ کوARSE چہرے کے ساتھ، ابھرا ہوا پیٹ، سر کے سامنے والا حصہ بڑا ہونا، دل کا دریچہ کا موٹا ہونا، جگر اور سپلین کا بڑھنا، سننے میں مسئلہ کے ساتھ پیش ہوا۔ سب سے ممکن تشخیص کیا ہے؟"
+},
+{
+"id": "medmcqa-c0991329-cb18-490a-b032-579c7331ffad|RU",
+"conf": "high",
+"reason": "Oblique forms required",
+"props": [
+{
+"piece": "Nichlay jabray ke solitary langerhans",
+"seg": "ke solitary langerhans",
+"ratio": 0.75,
+"changes": [
+[
+"insert",
+"",
+"Nichlay jabray"
+]
+],
+"s": 13,
+"e": 35
+}
+],
+"text": "Nichla jabra ke solitary langerhans histiocytoma ka ilaj hai by"
+},
+{
+"id": "medmcqa-c0991329-cb18-490a-b032-579c7331ffad|UR",
+"conf": "high",
+"reason": "Oblique forms required",
+"props": [
+{
+"piece": "نچلے جبڑے کے سولیٹری لانگئرہانس",
+"seg": "کے سولیٹری لانگئرہانس",
+"ratio": 0.75,
+"changes": [
+[
+"insert",
+"",
+"نچلے جبڑے"
+]
+],
+"s": 10,
+"e": 31
+}
+],
+"text": "نچلا جبڑا کے سولیٹری لانگئرہانس ہسٹیوسائٹوما کا علاج ہے بائی"
+},
+{
+"id": "medmcqa-c196913e-1147-43ad-a9f5-69199b85b03e|RU",
+"conf": "high",
+"reason": "Oblique particle and typo",
+"props": [
+{
+"piece": "Upri jabray ke sinus ka behtareen",
+"seg": "jabray ka sinus ka behtareen",
+"ratio": 0.73,
+"changes": [
+[
+"insert",
+"",
+"Upri"
+],
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 6,
+"e": 34
+}
+],
+"text": "Uprit jabray ka sinus ka behtareen radiograph jo nazar ata hai wo hai:"
+},
+{
+"id": "medmcqa-c196913e-1147-43ad-a9f5-69199b85b03e|UR",
+"conf": "high",
+"reason": "Oblique particle required",
+"props": [
+{
+"piece": "اوپری جبڑے کے سائنَس کا بہترین radiograph",
+"seg": "اوپری جبڑے کا سائنَس کا بہترین radiograph",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 41
+}
+],
+"text": "اوپری جبڑے کا سائنَس کا بہترین radiograph جو نظر آتا ہے وہ ہے:"
+},
+{
+"id": "medmcqa-ca49d5c3-9678-4b4f-b10d-4021802c636d|UR",
+"conf": "high",
+"reason": "Missing postposition",
+"props": [
+{
+"piece": "پینسلین سے حساسیت میں، پینسلین ایک:",
+"seg": "پینسلین حساسیت میں، پینسلین ایک:",
+"ratio": 0.91,
+"changes": [
+[
+"insert",
+"",
+"سے"
+]
+],
+"s": 0,
+"e": 32
+}
+],
+"text": "پینسلین حساسیت میں، پینسلین ایک:"
+},
+{
+"id": "medmcqa-d3298813-ec9f-4fb0-8f6d-be5d39543480|RU",
+"conf": "high",
+"reason": "Feminine daarh requires agreement",
+"props": [
+{
+"piece": "Bachay ke nichlay jabray ki pehli daarh par khala tayar karne ke",
+"seg": "Bachay ke nichlay jabray ka pehle daarh par khala tayar karne ke",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"ka pehle",
+"ki pehli"
+]
+],
+"s": 0,
+"e": 64
+}
+],
+"text": "Bachay ke nichlay jabray ka pehle daarh par khala tayar karne ke liye humein dena chahiye:"
+},
+{
+"id": "medmcqa-d4a07671-8036-4d23-9aed-b13b7e8b99b5|RU",
+"conf": "high",
+"reason": "Oblique particle and feminine agreement",
+"props": [
+{
+"piece": "daant ke daahine upri jabray ke baghli daant mein bohat zyada",
+"seg": "daant ke daahine uproti jabray ka baghli daant mein bohat zyada",
+"ratio": 0.82,
+"changes": [
+[
+"replace",
+"uproti",
+"upri"
+],
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 26,
+"e": 89
+},
+{
+"piece": "sadh gaya hai, muqami behissi di gayi, daahine",
+"seg": "sadh gaya hai, muqami behissi",
+"ratio": 0.77,
+"changes": [
+[
+"insert",
+"",
+"di gayi, daahine"
+]
+],
+"s": 90,
+"e": 119
+}
+],
+"text": "Ek 11 saal ka larka jiske daant ke daahine uproti jabray ka baghli daant mein bohat zyada sadh gaya hai, muqami behissi diya gaya, daahine aankh mein jalan ka ehsas, daahine palak mein soojan ki shikayat karta hai, is halat ko samjhane ke liye behtareen bayan."
+},
+{
+"id": "medmcqa-d4a07671-8036-4d23-9aed-b13b7e8b99b5|UR",
+"conf": "high",
+"reason": "Oblique particle and feminine agreement",
+"props": [
+{
+"piece": "دانت کے دائیں اوپر والے جبڑے کے بغلی دانت میں بہت زیادہ",
+"seg": "دانت کے دائیں اوپر والے جبڑے کا بغلی دانت میں بہت زیادہ",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 25,
+"e": 80
+},
+{
+"piece": "سڑھ گیا ہے، مقامی بے حسی دی گئی، دائیں",
+"seg": "سڑھ گیا ہے، مقامی بے حسی",
+"ratio": 0.8,
+"changes": [
+[
+"insert",
+"",
+"دی گئی، دائیں"
+]
+],
+"s": 81,
+"e": 105
+}
+],
+"text": "ایک 11 سال کا لڑکا جس کے دانت کے دائیں اوپر والے جبڑے کا بغلی دانت میں بہت زیادہ سڑھ گیا ہے، مقامی بے حسی دیا گیا، دائیں آنکھ میں جلن کا احساس، دائیں پلک میں سوجن کی شکایت کرتا ہے، اس حالت کو سمجھانے کے لیے بہترین بیان۔"
+},
+{
+"id": "medmcqa-da529e73-61fe-4b52-81b1-8686b6a62ffd|RU",
+"conf": "high",
+"reason": "Oblique and feminine particles",
+"props": [
+{
+"piece": "aik saal pehle motia ke operation ki tareekh hai,",
+"seg": "aik saal pehle motia ka operation ka tareekh hai,",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"replace",
+"ka",
+"ki"
+]
+],
+"s": 69,
+"e": 118
+}
+],
+"text": "Ek mareez jo rheumatoid arthritis ke liye dawa le raha hai aur jiska aik saal pehle motia ka operation ka tareekh hai, mareez achanak be dard nazar ki kami ke sath pesh hua, mumkin tashkhees kya hai?"
+},
+{
+"id": "medmcqa-da529e73-61fe-4b52-81b1-8686b6a62ffd|UR",
+"conf": "high",
+"reason": "Oblique and feminine particles",
+"props": [
+{
+"piece": "ایک سال پہلے موتیا کے آپریشن کی تاریخ ہے،",
+"seg": "ایک سال پہلے موتیا کا آپریشن کا تاریخ ہے،",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"replace",
+"کا",
+"کی"
+]
+],
+"s": 60,
+"e": 101
+}
+],
+"text": "ایک مریض جو ریمیٹائیڈ آرٹریٹس کے لیے دوا لے رہا ہے اور جسکا ایک سال پہلے موتیا کا آپریشن کا تاریخ ہے، مریض اچانک بے درد نظر کی کمی کے ساتھ پیش ہوا، ممکن تشخیص کیا ہے؟"
+},
+{
+"id": "medmcqa-dea9021b-e874-4096-9195-ac758f2de19d|RU",
+"conf": "high",
+"reason": "Oblique forms required",
+"props": [
+{
+"piece": "mareez jo medical intehai nigahdasht ke shobay mein saans ki",
+"seg": "mareez jo medical intehai nigahdasht ka shoba mein saans ki",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"ka shoba",
+"ke shobay"
+]
+],
+"s": 3,
+"e": 62
+}
+],
+"text": "Ek mareez jo medical intehai nigahdasht ka shoba mein saans ki naali mein tube lagi hui hai, achanak saans ki naali ki tube nikaal deta hai. Agla kya karna chahiye?"
+},
+{
+"id": "medmcqa-dea9021b-e874-4096-9195-ac758f2de19d|UR",
+"conf": "high",
+"reason": "Wrong word سائنس",
+"props": [
+{
+"piece": "کیئر یونٹ میں سانس کی نالی میں ٹیوب لگی ہوئی ہے، اچانک سانس کی نالی کی ٹیوب نکال دیتا",
+"seg": "کیئر یونٹ میں سانس کی نالی میں ٹیوب لگی ہوئی ہے، اچانک سائنس کی نالی کی ٹیوب نکال دیتا",
+"ratio": 0.95,
+"changes": [
+[
+"replace",
+"سائنس",
+"سانس"
+]
+],
+"s": 28,
+"e": 114
+}
+],
+"text": "ایک مریض جو میڈیکل انٹینسیو کیئر یونٹ میں سانس کی نالی میں ٹیوب لگی ہوئی ہے، اچانک سائنس کی نالی کی ٹیوب نکال دیتا ہے۔ اگلا کیا کرنا چاہیے؟"
+},
+{
+"id": "medmcqa-dfe219a6-198c-476c-9d38-195856bc9b00|UR",
+"conf": "high",
+"reason": "Ungrammatical participial phrase",
+"props": [
+{
+"piece": "ایک چوٹ لگا دانت جو بے جان ہو، چاہے کراؤن",
+"seg": "ایک چوٹ لگا ہوا دانت جو بے جان ہو، چاہے کراؤن",
+"ratio": 0.95,
+"changes": [
+[
+"delete",
+"ہوا",
+""
+]
+],
+"s": 0,
+"e": 45
+}
+],
+"text": "ایک چوٹ لگا ہوا دانت جو بے جان ہو، چاہے کراؤن فریکچر ہو یا نہ ہو، اُسے اس طرح کلاسفائی کیا جاتا ہے۔"
+},
+{
+"id": "medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|RU",
+"conf": "high",
+"reason": "Oblique particle required",
+"props": [
+{
+"piece": "Daanton ke mawaad mein jamne ka waqt kis test se",
+"seg": "Daanton ka mawaad mein jamne ka waqt kis test se",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 48
+}
+],
+"text": "Daanton ka mawaad mein jamne ka waqt kis test se mapha jata hai?"
+},
+{
+"id": "medmcqa-e6ffb56f-8545-4c0a-ba5f-2f5294d6a544|UR",
+"conf": "high",
+"reason": "Oblique particle required",
+"props": [
+{
+"piece": "دانتوں کے مواد میں جمنے کا وقت کس ٹیسٹ سے",
+"seg": "دانتوں کا مواد میں جمنے کا وقت کس ٹیسٹ سے",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 41
+}
+],
+"text": "دانتوں کا مواد میں جمنے کا وقت کس ٹیسٹ سے mapa جاتا ہے؟"
+},
+{
+"id": "medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|RU",
+"conf": "high",
+"reason": "Sankochan is masculine",
+"props": [
+{
+"piece": "Honth aur thoodi kay patthay ka sankochan nahi",
+"seg": "Honth aur thoodi kay patthay ki sankochan nahi",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ki",
+"ka"
+]
+],
+"s": 0,
+"e": 46
+}
+],
+"text": "Honth aur thoodi kay patthay ki sankochan nahi dekhi jati:"
+},
+{
+"id": "medmcqa-ea6f0358-ea68-42bc-b72c-d1fcaad7e10e|UR",
+"conf": "high",
+"reason": "سنکوشن is masculine",
+"props": [
+{
+"piece": "ہونٹ اور ٹھوڑی کے پٹھے کا سنکوشن نہیں",
+"seg": "ہونٹ اور ٹھوڑی کے پٹھے کی سنکوشن نہیں",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کی",
+"کا"
+]
+],
+"s": 0,
+"e": 37
+}
+],
+"text": "ہونٹ اور ٹھوڑی کے پٹھے کی سنکوشن نہیں دیکھی جاتی۔"
+},
+{
+"id": "medmcqa-edbdb125-7a27-4740-9e03-b379ae34773d|RU",
+"conf": "high",
+"reason": "Oblique infinitive required",
+"props": [
+{
+"piece": "ke mareez mein khoon ke lothre ko pighlanay ke liye window",
+"seg": "ke mareez mein khoon ke lothre ko pighlana ke liye window",
+"ratio": 0.91,
+"changes": [
+[
+"replace",
+"pighlana",
+"pighlanay"
+]
+],
+"s": 6,
+"e": 63
+}
+],
+"text": "Falaj ke mareez mein khoon ke lothre ko pighlana ke liye window period hai:"
+},
+{
+"id": "medmcqa-edbdb125-7a27-4740-9e03-b379ae34773d|UR",
+"conf": "high",
+"reason": "Oblique infinitive required",
+"props": [
+{
+"piece": "کے مریض میں خون کے لوتھڑے کو پگھلانے کے لیے ونڈو",
+"seg": "کے مریض میں خون کے لوتھڑے کو پگھلانا کے لیے ونڈو",
+"ratio": 0.91,
+"changes": [
+[
+"replace",
+"پگھلانا",
+"پگھلانے"
+]
+],
+"s": 5,
+"e": 53
+}
+],
+"text": "فالج کے مریض میں خون کے لوتھڑے کو پگھلانا کے لیے ونڈو پیریڈ ہے:"
+},
+{
+"id": "medmcqa-f3a56182-648b-4ca9-9e60-6ef497b1b54f|RU",
+"conf": "high",
+"reason": "Oblique forms required",
+"props": [
+{
+"piece": "2 mahine baad masoorhe ke ilaqay mein hasasiyat ki wajah hai:",
+"seg": "2 mahine baad masoorhe ka ilaqa mein hasasiyat ki wajah hai:",
+"ratio": 0.82,
+"changes": [
+[
+"replace",
+"ka ilaqa",
+"ke ilaqay"
+]
+],
+"s": 46,
+"e": 106
+}
+],
+"text": "Class II light cured composite restoration ke 2 mahine baad masoorhe ka ilaqa mein hasasiyat ki wajah hai:"
+},
+{
+"id": "medmcqa-f3a56182-648b-4ca9-9e60-6ef497b1b54f|UR",
+"conf": "high",
+"reason": "Oblique forms required",
+"props": [
+{
+"piece": "2 مہینے بعد مسوڑھے کے علاقے میں حساسیت کی وجہ ہے:",
+"seg": "2 مہینے بعد مسوڑھے کا علاقہ میں حساسیت کی وجہ ہے:",
+"ratio": 0.82,
+"changes": [
+[
+"replace",
+"کا علاقہ",
+"کے علاقے"
+]
+],
+"s": 46,
+"e": 95
+}
+],
+"text": "Class II light cured composite restoration کے 2 مہینے بعد مسوڑھے کا علاقہ میں حساسیت کی وجہ ہے:"
+},
+{
+"id": "medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|RU",
+"conf": "high",
+"reason": "Oblique infinitive required.",
+"props": [
+{
+"piece": "hassas hai aur thapthapane par dardnaak response",
+"seg": "hassas hai aur thapthapana par dardnaak response",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"thapthapana",
+"thapthapane"
+]
+],
+"s": 143,
+"e": 191
+}
+],
+"text": "Mareez nichle jabde ki doosri daarh ke talluq se shadid dhadaknay wala dard ki shikayat karta hai. Daant garam aur thandi cheezon dono ke liye hassas hai aur thapthapana par dardnaak response deta hai. Aapka pasandeeda ilaj kya hoga?"
+},
+{
+"id": "medmcqa-fcb698be-6cbb-47ac-81e0-f40be2a42583|UR",
+"conf": "high",
+"reason": "Feminine agreement and oblique infinitive.",
+"props": [
+{
+"piece": "مریض نچلے جبڑے کی دوسری داڑھ کے تعلق سے",
+"seg": "مریض نچلے جبڑے کا دوسرے داڑھ کے تعلق سے",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"کا دوسرے",
+"کی دوسری"
+]
+],
+"s": 0,
+"e": 39
+},
+{
+"piece": "حساس ہے اور تھپتھپانے پر دردناک ردِعمل دیتا ہے۔ آپ",
+"seg": "حساس ہے اور تھپتھپانا پر دردناک ردِعمل دیتا ہے۔ آپ",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"تھپتھپانا",
+"تھپتھپانے"
+]
+],
+"s": 117,
+"e": 167
+}
+],
+"text": "مریض نچلے جبڑے کا دوسرے داڑھ کے تعلق سے شدید دھڑکنے والا درد کی شکایت کرتا ہے۔ دانت گرم اور ٹھنڈی چیزوں دونوں کے لیے حساس ہے اور تھپتھپانا پر دردناک ردِعمل دیتا ہے۔ آپ کا پسندیدہ علاج کیا ہوگا؟"
+},
+{
+"id": "medmcqa-ff070552-6e90-4e3b-ad82-918bed4d632c|RU",
+"conf": "high",
+"reason": "Disease cannot modify mother directly; feminine agreement.",
+"props": [
+{
+"piece": "Ek G2 P1+0+0 ziyabetes ki mareez maa jo 32",
+"seg": "Ek G2 P1+0+0 ziyabetes maa jo 32",
+"ratio": 0.88,
+"changes": [
+[
+"insert",
+"",
+"ki mareez"
+]
+],
+"s": 0,
+"e": 32
+},
+{
+"piece": "mein full term janeen ki maut ki tareekh hai",
+"seg": "mein full term janeen ki maut ka tareekh",
+"ratio": 0.82,
+"changes": [
+[
+"replace",
+"ka",
+"ki"
+],
+[
+"insert",
+"",
+"hai"
+]
+],
+"s": 72,
+"e": 112
+},
+{
+"piece": "tareekh hai. Uski bunyaadi alaamaat stable hain, sugar",
+"seg": "tareekh hai. Uske bunyaadi alaamaat stable hain, sugar",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"Uske",
+"Uski"
+]
+],
+"s": 105,
+"e": 159
+}
+],
+"text": "Ek G2 P1+0+0 ziyabetes maa jo 32 hafton ki hamal mein hai, pichli hamal mein full term janeen ki maut ka tareekh hai. Uske bunyaadi alaamaat stable hain, sugar control mein hai aur janeen stable hai. Neeche diye gaye mein se sabse munasib intizam kya hoga?"
+},
+{
+"id": "medmcqa-ff070552-6e90-4e3b-ad82-918bed4d632c|UR",
+"conf": "high",
+"reason": "Tareekh and alamat are feminine.",
+"props": [
+{
+"piece": "میں فل ٹرم جنین کی موت کی تاریخ ہے۔",
+"seg": "میں فل ٹرم جنین کی موت کا تاریخ ہے۔",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"کا",
+"کی"
+]
+],
+"s": 68,
+"e": 103
+},
+{
+"piece": "ہے۔ اس کی بنیادی علامات مستحکم ہیں، شوگر",
+"seg": "ہے۔ اس کے بنیادی علامات مستحکم ہیں، شوگر",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کے",
+"کی"
+]
+],
+"s": 100,
+"e": 140
+}
+],
+"text": "ایک G2 P1+0+0 ذیابیطس والی ماں جو 32 ہفتوں کی حمل میں ہے، پچھلی حمل میں فل ٹرم جنین کی موت کا تاریخ ہے۔ اس کے بنیادی علامات مستحکم ہیں، شوگر کنٹرول میں ہے اور جنین مستحکم ہے۔ نیچے دیے گئے میں سے سب سے مناسب انتظام کیا ہوگا؟"
+},
+{
+"id": "medqa-0620|RU",
+"conf": "high",
+"reason": "Dawa is feminine.",
+"props": [
+{
+"piece": "ke usay ek peshab aawar dawa bhi di ja",
+"seg": "ke usay ek peshab aawar dawa bhi diya ja",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"diya",
+"di"
+]
+],
+"s": 254,
+"e": 294
+}
+],
+"text": "Ek 70 saal ka mard jo daimi dil ki nakami ka mareez hai, saans lene mein mushkil ki wajah se hangami shoba mein aaya hai. Mareez 20 saal se mashhoor buland fashar e khoon ka mareez hai jo amlodipine aur telmisartan par mabni hai. Doctor ne note kiya hai ke usay ek peshab aawar dawa bhi diya ja raha hai jo cortical collecting tubule mein Na+ channels ko block karta hai. Is case mein jis dawa ka zikar ho raha hai wo kaun si hai?"
+},
+{
+"id": "medqa-0629|RU",
+"conf": "high",
+"reason": "Oblique forms and directional agreement.",
+"props": [
+{
+"piece": "ghutna 90 degree morne par pichhli taraf dhakela",
+"seg": "ghutna 90 degree morna par pichla ki taraf dhakela",
+"ratio": 0.71,
+"changes": [
+[
+"replace",
+"morna",
+"morne"
+],
+[
+"replace",
+"pichla ki",
+"pichhli"
+]
+],
+"s": 393,
+"e": 443
+},
+{
+"piece": "usi position mein aglay hissay ki taraf nahi",
+"seg": "usi position mein agla hissa ki taraf nahi",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"agla hissa",
+"aglay hissay"
+]
+],
+"s": 463,
+"e": 505
+}
+],
+"text": "Ek 16 saal ka larka ambulance ke zariye hangami shoba mein laya gaya hai soccer game se. Game ke dauran, jab woh ball ko kick karne wala tha to ek doosra player uske pair se samne se takra gaya. Is takraav ke baad woh khada nahi ho saka aur usne tez ghutne ka dard mehsoos kiya. Presentation par, uske ghutne mein halka sa seyaal ka ijtema paaya gaya. Physical imtehan mein pata chala ke uska ghutna 90 degree morna par pichla ki taraf dhakela ja sakta hai lekin usi position mein agla hissa ki taraf nahi kheenchha ja sakta. Is mareez mein sab se zyada mumkin zakhmi jismani saakht ke in mein se kaun se khususiyaat hain?"
+},
+{
+"id": "medqa-0630|RU",
+"conf": "high",
+"reason": "Plural daure; feminine miqdar; singular kharkharahat.",
+"props": [
+{
+"piece": "maazi mein dil ke do daure hain, shoba-e-haadsaat mein",
+"seg": "maazi mein do dil ka daura hain, shoba-e-haadsaat mein",
+"ratio": 0.67,
+"changes": [
+[
+"insert",
+"",
+"dil ke"
+],
+[
+"replace",
+"dil ka daura",
+"daure"
+]
+],
+"s": 26,
+"e": 80
+},
+{
+"piece": "par, uski oxygen ki miqdar 78% hai, uske",
+"seg": "par, uska oxygen ki miqdar 78% hai, uske",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"uska",
+"uski"
+]
+],
+"s": 233,
+"e": 273
+},
+{
+"piece": "mein har jagah phephron ki kharkharahat hai, aur gardan",
+"seg": "mein har jagah phephron ki kharkharahat hain, aur gardan",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"hain,",
+"hai,"
+]
+],
+"s": 283,
+"e": 339
+}
+],
+"text": "Ek 64 saal ka mard jis ke maazi mein do dil ka daura hain, shoba-e-haadsaat mein saans ki takleef ke saath aaya hai. Wo batata hai ke usne apni furosemide do haftay pehle rok di thi kyun ke uske paas dawa khatam ho gayi thi. Imtehan par, uska oxygen ki miqdar 78% hai, uske phaphray mein har jagah phephron ki kharkharahat hain, aur gardan ki rag ka dhadakna earlobe par maujood hai. EKG aur troponin levels normal hain. In mein se kaun si cheez is mard ke pulmonary physiology ke mutabiq hai?"
+},
+{
+"id": "medqa-0834|RU",
+"conf": "high",
+"reason": "Duplicated noun, oblique forms and feminine dawa.",
+"props": [
+{
+"piece": "liya jo ke raan ki haddi ke tootne ki marammat ke liye mukammal behoshi ke baad 5",
+"seg": "liya jo ke raan ki haddi ke haddi ka tootna ki marammat ke liye mukammal behoshi ke baad 5",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"haddi ka tootna",
+"tootne"
+]
+],
+"s": 113,
+"e": 203
+},
+{
+"piece": "din mein jigar ke khaliyon ke massive marne ki wajah se",
+"seg": "din mein massive jigar ke khaliyon ka mar jana ki wajah se",
+"ratio": 0.7,
+"changes": [
+[
+"delete",
+"massive",
+""
+],
+[
+"replace",
+"ka mar jana",
+"ke massive marne"
+]
+],
+"s": 204,
+"e": 262
+},
+{
+"piece": "se kaun si mukammal behosh karne wali dawa uski maut ka",
+"seg": "se kaun sa mukammal behosh karne wali dawa uski maut ka",
+"ratio": 0.91,
+"changes": [
+[
+"replace",
+"sa",
+"si"
+]
+],
+"s": 286,
+"e": 341
+}
+],
+"text": "Jab Uruguay mein taleemi chhutti par, ek pathologist ne 18 saal ki sehatmand larki ka katwaya hua jigar ka jaiza liya jo ke raan ki haddi ke haddi ka tootna ki marammat ke liye mukammal behoshi ke baad 5 din mein massive jigar ke khaliyon ka mar jana ki wajah se wafat pa gayi. In mein se kaun sa mukammal behosh karne wali dawa uski maut ka sab se zyada zimmedar ho sakta hai?"
+},
+{
+"id": "medqa-0845|RU",
+"conf": "high",
+"reason": "Fracture phrase and grafting agreement.",
+"props": [
+{
+"piece": "mein haddiyon ke tootne ke zakham thay. 8 hafton",
+"seg": "mein haddiyon ke haddi ka tootna thay. 8 hafton",
+"ratio": 0.67,
+"changes": [
+[
+"replace",
+"haddi ka tootna",
+"tootne ke zakham"
+]
+],
+"s": 226,
+"e": 273
+},
+{
+"piece": "baad, haddiyon ke tootne wale khilariyon mein",
+"seg": "baad, haddiyon ke haddi ka tootna wale khilariyon mein",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"haddi ka tootna",
+"tootne"
+]
+],
+"s": 277,
+"e": 331
+},
+{
+"piece": "Kin baafton ki paivand kari sab se zyada",
+"seg": "paivand kari sab se zyada",
+"ratio": 0.77,
+"changes": [
+[
+"insert",
+"",
+"Kin baafton ki"
+]
+],
+"s": 610,
+"e": 635
+}
+],
+"text": "Ek tahqiqi karne wala college ke khilariyon mein traumatic ghutne ke jod ke zakhamat ka mutala kar raha hai. Tasaveer aur baaft ke samples 4 khilariyon se liye gaye jin mein kurkuri haddi ka zakham tha aur 4 khilariyon se jin mein haddiyon ke haddi ka tootna thay. 8 hafton ke baad, haddiyon ke haddi ka tootna wale khilariyon mein taqreeban mukammal shifa nazar aayi, jabke kurkuri haddi ke zakham wale khilariyon mein sirf thodi si shifa ke nishan nazar aaye. Tahqiqi karne wale ne yeh farziya lagaya hai ke yeh matrix ki dobara tamiir ke liye progenitor cells ki adam mojoodgi ki wajah se hai. Kin baaft ka paivand kari sab se zyada mumkin hai ke kurkuri haddi ke zakham wale group mein shifa ko barhawa de?"
+},
+{
+"id": "medqa-0864|RU",
+"conf": "high",
+"reason": "Feminine alamat; oblique verbal noun.",
+"props": [
+{
+"piece": "Paishgi par uski buniadi alamat hain T 99.0",
+"seg": "Paishgi par uske buniadi alamat hain T 99.0",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"uske",
+"uski"
+]
+],
+"s": 124,
+"e": 167
+},
+{
+"piece": "Bedside sonography mein pet mein khoon ke jama hone ka saboot milta",
+"seg": "Bedside sonography mein pet mein khoon ka jama hona ka saboot milta",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"replace",
+"hona",
+"hone"
+]
+],
+"s": 468,
+"e": 535
+},
+{
+"piece": "ke bawajood, dobara buniadi alamat hain T 98.9",
+"seg": "ke bawajood, dobara buniadi alamat hain T 98.9",
+"ratio": 1.0,
+"changes": [],
+"s": 568,
+"e": 614
+}
+],
+"text": "Ek 26 saal ka mard jiska koi khaas tibbī tareekh nahi hai, motor gadi ke haadsay ke baad hangami shoba mein paish hota hai. Paishgi par uske buniadi alamat hain T 99.0 F, BP 100/60 mmHg, HR 125 bpm, RR 16/min, SpO2 98% room air par. Wo shikayat karta hai shadid pait dard ki jo ke baen upper quadrant mein zyada hai aur pichlay 30 minutes mein badh gaya hai. Imtehan mein pait ki deewar sakht, be ikhtiyari guarding, aur halki percussion par dardmandi paayi gayi hai. Bedside sonography mein pet mein khoon ka jama hona ka saboot milta hai. Mazeed wareedi sayaal dene ke bawajood, dobara buniadi alamat hain T 98.9 F, BP 82/50 mmHg, HR 180 bpm, RR 20/min, SpO2 97% room air par. In mein se behtareen agla qadam kya hai?"
+},
+{
+"id": "medqa-0900|RU",
+"conf": "high",
+"reason": "Agreement and duplicated expanded abbreviations.",
+"props": [
+{
+"piece": "2 saal pehle maiday ka ulcer tashkhis hua tha",
+"seg": "2 saal pehle maiday ka ulcer tashkhis",
+"ratio": 0.88,
+"changes": [
+[
+"insert",
+"",
+"hua tha"
+]
+],
+"s": 122,
+"e": 159
+},
+{
+"piece": "karta hai. Uski buniadi alamat yeh hain: temperature",
+"seg": "karta hai. Uske buniadi alamat yeh hain: temperature",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"Uske",
+"Uski"
+]
+],
+"s": 283,
+"e": 335
+},
+{
+"piece": "tadaad 3.7 million/mm3 khoon ke surkh khaliyon ka ausat hajm (MCV) 71 μm3 Mean",
+"seg": "ki tadaad 3.7 million/mm3\nkhoon ke surkh khaliyon ka ausat hajm",
+"ratio": 0.8,
+"changes": [
+[
+"delete",
+"ki",
+""
+],
+[
+"insert",
+"",
+"(MCV) 71 μm3 Mean"
+]
+],
+"s": 544,
+"e": 607
+},
+{
+"piece": "dikhate hain: iron ko jorne ki kul salahiyat (TIBC) 620 μg/dL Transferrin",
+"seg": "yeh dikhate hain:\niron ko jorne ki kul salahiyat",
+"ratio": 0.76,
+"changes": [
+[
+"delete",
+"yeh",
+""
+],
+[
+"insert",
+"",
+"(TIBC) 620 μg/dL Transferrin"
+]
+],
+"s": 920,
+"e": 968
+}
+],
+"text": "Ek 38 saal ka mard progressive thakan aur mushaqqat par saans ki tangi ke saath paish hota hai. Uski medical history mein 2 saal pehle maiday ka ulcer tashkhis hui thi jiske liye wo apni dawaiyon ka paaband nahi hai. Wo 10-pack saal ki smoking history aur kabhi kabhi sharab istemal karta hai. Uske buniadi alamat yeh hain: temperature 37.1°C (98.7°F), khoon ka dabao 142/91 mm Hg, nabz 98/min. Jismani imtehan mein koi khaas nishani nahi mili. Laboratory natayij mein aham baatein yeh hain:\nHemoglobin 9.7 g/dL\nHematocrit 29.1%\nsurkh khaliyon ki tadaad 3.7 million/mm3\nkhoon ke surkh khaliyon ka ausat hajm (khoon ke surkh khaliyon ka ausat hajm) 71 μm3\nMean corpuscular hemoglobin (MCH) 21.3 pg/cell\nMean corpuscular hemoglobin concentration (MCHC) 28.4 Hb/cell\nReticulocyte count 0.2 %\nRed cell distribution width (RDW) 17.8 (ref: 11.5–14.5%)\nsafed khaliyon ki tadaad 8100/mm3\nPlatelet count 420,000/mm3\niron ke test yeh dikhate hain:\niron ko jorne ki kul salahiyat (iron ko jorne ki kul salahiyat) 620 μg/dL\nTransferrin saturation 9%\nIs mareez ke haddi kay goday ki biopsy mein sab se zyada imkaan hai ke kaun si nishani paayi jayegi?"
+},
+{
+"id": "medqa-0909|RU",
+"conf": "high",
+"reason": "Oblique kamre after ke.",
+"props": [
+{
+"piece": "ke baad hai. zichgi ke kamre mein jis waqt",
+"seg": "ke baad hai. zichgi ka kamra mein jis waqt",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"ka kamra",
+"ke kamre"
+]
+],
+"s": 144,
+"e": 186
+}
+],
+"text": "Ek 36 saal ki G3P2 aurat jiska koi khaas tibbī tareekh nahi hai, ek 3.7 kg (8 lb, 3 oz) wazan ka larka bacha paida karti hai jo ke ek asan haml ke baad hai. zichgi ka kamra mein jis waqt jismani jaiza liya jata hai, bachon ka doctor note karta hai ke bache ke palpebral fissures upar ki taraf jhuke hue hain, epicanthal folds hain, chehre ka profile flat hai, chhote kaan hain, ek hi hatheli ki lakeer hai, aur patthon ka dheela pan hai. Jab walidain se tashkhis ke bare mein baat ki jati hai, to is bache ko kin cheezon ka zyada khatra hota hai?"
+},
+{
+"id": "medqa-0939|RU",
+"conf": "medium",
+"reason": "Mixed nouns require plural agreement.",
+"props": [
+{
+"piece": "dono gaal par jild ki surkh rangat aur jild par chhilke nazar aate hain jo naak aur hont ke darmiyan ki lakeer ko bachate hain",
+"seg": "dono gaal par jild ki surkh rangat aur jild par chhilke banna nazar aati hai jo naak aur hont ke darmiyan ki lakeer ko",
+"ratio": 0.86,
+"changes": [
+[
+"delete",
+"banna",
+""
+],
+[
+"replace",
+"aati hai",
+"aate hain"
+],
+[
+"insert",
+"",
+"bachate hain"
+]
+],
+"s": 120,
+"e": 238
+}
+],
+"text": "Ek 32 saal ki aurat thakan aur joron ke dard ke liye doctor ke paas aayi hai jo ke pichlay 4 mahino se hai. Jaanch mein dono gaal par jild ki surkh rangat aur jild par chhilke banna nazar aati hai jo naak aur hont ke darmiyan ki lakeer ko bachata hai aur mooh ke andar do 1-cm ke zakhm hain. Is mareez ki mazeed jaanch se sab se zyada imkaan hai ke in mein se kaun si nishaniyan samne aayengi?"
+},
+{
+"id": "medqa-0962|RU",
+"conf": "high",
+"reason": "Feminine plural alamat; inappropriate modifier.",
+"props": [
+{
+"piece": "hai ke uski alamat barhti ja rahi",
+"seg": "hai ke uske alamat barhte ja",
+"ratio": 0.62,
+"changes": [
+[
+"replace",
+"uske",
+"uski"
+],
+[
+"replace",
+"barhte",
+"barhti"
+],
+[
+"insert",
+"",
+"rahi"
+]
+],
+"s": 101,
+"e": 129
+},
+{
+"piece": "mein uska saada peshab ki nali ki infection ke liye",
+"seg": "mein uska asaan peshab ki nali ki infection ke liye",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"asaan",
+"saada"
+]
+],
+"s": 419,
+"e": 470
+}
+],
+"text": "Ek 19 saal ki khatoon shoba-e-haadsaat mein 6 din se neeche pait ke dard ke saath aayi hai. Wo kehti hai ke uske alamat barhte ja rahe hain aur ab wo bukhar bhi mehsoos kar rahi hai. Wo 2 din pehle ek episode nonbloody dast ka bhi zikar karti hai aur usay barhti hui matli mehsoos ho rahi hai. Emergency room mein jaach ke dauran, wo teen martaba ulti karti hai. Mareez ki koi aham tibbi tareekh nahi hai magar haal hi mein uska asaan peshab ki nali ki infection ke liye ciprofloxacin se ilaaj hua tha. Wo beqaida mahawari ka bhi zikar karti hai, jiska aakhri daur 6 haftay pehle tha. Wo college ki talib-e-ilm hai jiske pichlay saal mein 3 sexual partners rahe hain aur barrier protection ka istamal beqaida raha hai. Uska temperature 100.5°F (38.1°C), khoon ka dabao 102/68 mmHg, nabz 97/min, aur saanson ki raftaar 14/min hai. Jaanch mein, mareez wazeh tor par bechain nazar aati hai. Suprapubic ilaqay aur daahine neeche pait ke hisay mein chhune par zyada dard hai, iradi tor par pet ka sakht karna hai magar dabao hataane par dard nahi hai. Pelvic jaanch mein vaginal vault mein moderate peep dar ikhraj, cervical motion tenderness, aur daahine taraf ek dardnaak adnexal mass nazar aata hai. Is mareez ke halaat ke ilaaj ke liye agla behtareen qadam kya hoga?"
+},
+{
+"id": "medqa-0963|RU",
+"conf": "high",
+"reason": "Oblique form before mein.",
+"props": [
+{
+"piece": "tashkhis ke liye shifa khane mein dakhil hua",
+"seg": "tashkhis ke liye shifa khana mein dakhil hua",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"khana",
+"khane"
+]
+],
+"s": 120,
+"e": 164
+}
+],
+"text": "Ek 72 saal ka mard jo ke buland fashar-e-khoon aur type 2 diabetes mellitus ka mareez hai, saans phoolnay aur thakan ki tashkhis ke liye shifa khana mein dakhil hua hai. Uski nabz 100/min hai, aur khoon ka dabao 90/60 mm Hg hai. Mazeed jaiza lene par systemic vascular resistance 35 mm Hg × min/L aur end-systolic volume 80 mL paya gaya hai. In mein se kaun si cheez is mareez ke ejection fraction ko bayan karti hai?"
+},
+{
+"id": "medqa-1032|RU",
+"conf": "high",
+"reason": "Oblique forms, duplicated disease and abbreviation.",
+"props": [
+{
+"piece": "huay jab wo intehai nigahdasht ke shobe mein tha COPD",
+"seg": "huay jab wo intehai nigahdasht ka shoba mein tha COPD",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"ka shoba",
+"ke shobe"
+]
+],
+"s": 141,
+"e": 194
+},
+{
+"piece": "tha COPD ki shiddat mein izafe ke liye jo",
+"seg": "tha COPD ke beemari ki shiddat mein izaafa ke liye jo",
+"ratio": 0.8,
+"changes": [
+[
+"delete",
+"ke beemari",
+""
+],
+[
+"replace",
+"izaafa",
+"izafe"
+]
+],
+"s": 186,
+"e": 239
+},
+{
+"piece": "saal wo COPD ki shiddat mein izafe ki wajah se",
+"seg": "saal wo COPD beemari ki shiddat mein izaafa ki wajah se",
+"ratio": 0.86,
+"changes": [
+[
+"delete",
+"beemari",
+""
+],
+[
+"replace",
+"izaafa",
+"izafe"
+]
+],
+"s": 456,
+"e": 511
+},
+{
+"piece": "se 3 martaba shifa khane mein admit hua",
+"seg": "se 3 martaba shifa khana mein admit hua",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"khana",
+"khane"
+]
+],
+"s": 509,
+"e": 548
+},
+{
+"piece": "mein left main dil ki sharyan mein dil ka daura hai jo bypass ke 2 mahine",
+"seg": "mein left main dil ki sharyan dil ka daura hai jo bypass (bypass) ke 2 mahine",
+"ratio": 0.94,
+"changes": [
+[
+"insert",
+"",
+"mein"
+],
+[
+"delete",
+"(bypass)",
+""
+]
+],
+"s": 570,
+"e": 647
+}
+],
+"text": "Ek 80 saal ka mard apne daahine neechele jisam ke hisson mein shadid dard ke saath pesh aaya hai. Wo kehta hai ke uske alamaat achanak shuru huay jab wo intehai nigahdasht ka shoba mein tha COPD ke beemari ki shiddat mein izaafa ke liye jo ke ek haali oopri nizam-e-tanaffus ki infection ki wajah se tha, jiska ilaaj nebulized albuterol aur ipratropium bromide, musalsal oxygen, IV methylprednisolone, aur levofloxacin se kiya gaya tha. Wo kehta hai ke is saal wo COPD beemari ki shiddat mein izaafa ki wajah se 3 martaba shifa khana mein admit hua hai. Medical tareekh mein left main dil ki sharyan dil ka daura hai jo bypass (bypass) ke 2 mahine baad hua, halka zehni kamzori, aur type 2 diabetes mellitus shamil hain. Maujooda dawaein metformin, aspirin, clopidogrel, metoprolol, atorvastatin, galantamine, aur enalapril hain. Wo 40 pack saal ki smoking history batata hai magar 10 saal pehle chhor di thi. Uska temperature 39.0°C (102.5°F) hai; khoon ka dabao 100/75 mm Hg; nabz 122/min; saans ki raftaar 20/min, aur oxygen ki miqdar room air par 88% hai. Jismani imtehaan mein tasveer mein dikhaye gaye cutaneous nishan aham hain. Mutasir shuda ilaqa chhune par bohat dardnak hai aur wahan garmahat aur charcharahat hai. Ek badboo daar discharge bhi dekha gaya hai. Dard imtehaan ke nishanon ke muqablay mein zyada lagta hai. Intizamiyaat mein agla behtareen qadam kya hai?"
+},
+{
+"id": "medqa-1051|RU",
+"conf": "high",
+"reason": "Oblique and feminine agreement; duplicate modifier.",
+"props": [
+{
+"piece": "mareez jiski gahri ragon mein khoon jamne ki tareekh hai,",
+"seg": "gahri ragon mein khoon jamna ka tareekh hai,",
+"ratio": 0.67,
+"changes": [
+[
+"insert",
+"",
+"mareez jiski"
+],
+[
+"replace",
+"jamna ka",
+"jamne ki"
+]
+],
+"s": 33,
+"e": 77
+},
+{
+"piece": "ek nayi oral khoon patla karne wali dawa ke clinical trial",
+"seg": "ek naye oral khoon patla karne wali dawa ke clinical trial",
+"ratio": 0.91,
+"changes": [
+[
+"replace",
+"naye",
+"nayi"
+]
+],
+"s": 78,
+"e": 136
+},
+{
+"piece": "dawa ki plasma mein irtekaz 15 mg/L ho",
+"seg": "dawa ki plasma ka irtekaz 15 mg/L ho",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"mein"
+]
+],
+"s": 477,
+"e": 513
+},
+{
+"piece": "50% Dawa ki nisf hayat: 2 ghante Volume",
+"seg": "50%\nDawa ka nisf hayat: 2 ghante\nVolume",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ki"
+]
+],
+"s": 587,
+"e": 626
+},
+{
+"piece": "dena chahiye jo barqarar rakhne wali khorak ko zahir karti",
+"seg": "dena chahiye jo barqarar rakhne wali khorak ko zahir",
+"ratio": 0.95,
+"changes": [
+[
+"insert",
+"",
+"karti"
+]
+],
+"s": 715,
+"e": 767
+}
+],
+"text": "Ek 62 saal ka mareez jiska gehri gahri ragon mein khoon jamna ka tareekh hai, ek naye oral khoon patla karne wali dawa ke clinical trial mein shamil hai. Yeh naya dawa aisi khasiyat rakhta hai ke iska clearance mareez ke demographic data ke mutabiq taqreeban paishgoi kiya ja sakta hai aur dusre data se asani se extrapolate kiya ja sakta hai. Iska istehali nizam aur volume of distribution bhi mareez se mareez zyada farq nahi karta. Investigator chahta hai ke is mareez mein dawa ki plasma ka irtekaz 15 mg/L ho aur wo neeche diye gaye dawa ke khasoosiyat janta hai.\n\nBioavailability: 50%\nDawa ka nisf hayat: 2 ghante\nVolume of distribution: 14.3 liters\n\nNeeche mein se kaunsa dose is mareez ko har 8 ghante mein dena chahiye jo barqarar rakhne wali khorak ko zahir karta hai?"
+},
+{
+"id": "medqa-1105|RU",
+"conf": "high",
+"reason": "Oblique muayine before mein.",
+"props": [
+{
+"piece": "sab normal hai. tasveeri muayine mein subperiosteal resorption",
+"seg": "sab normal hai. tasveeri muaina mein subperiosteal resorption",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"muaina",
+"muayine"
+]
+],
+"s": 450,
+"e": 511
+}
+],
+"text": "Ek 55 saal ki aurat daftar mein aayi hai kyun ke woh kamzor mehsoos kar rahi hai. Pichle 2 saalon se, woh har dafa bathroom jaane par kafi miktar mein peshab kar rahi hai. Uska koi pehla tibbi tareekh nahi hai. Uski dil ki dhadkan 86/min, saans ki raftaar 15/min, temperature 37.4°C (99.3°F), aur khoon ka dabao 111/79 mm Hg hai. Lab ke mutaliq nateejon mein yeh numayan hai:\nCalcium 13.8 mg/dL\nPTH 230 pg/mL\nUska mukammal metabolic test panel baaqi sab normal hai. tasveeri muaina mein subperiosteal resorption aur haddiyon ka bharbhara pan nazar aata hai. Scintigraphy sab se aam pathological halat dikhata hai jo mareez ki tashkhees se mutaliq hai. In mein se sab se mumkin tashkhees kya hai is mareez mein?"
+},
+{
+"id": "medqa-1162|RU",
+"conf": "high",
+"reason": "Masculine dard and phailna; oblique raste.",
+"props": [
+{
+"piece": "daayein hisse mein dabane ke baad chhorne par dard paaya gaya hai.",
+"seg": "daayein hisse mein dabane ke baad chhorne par dard",
+"ratio": 0.86,
+"changes": [
+[
+"insert",
+"",
+"paaya gaya hai."
+]
+],
+"s": 134,
+"e": 184
+},
+{
+"piece": "mein door daraz sartaan ka phailna bhi paaya gaya",
+"seg": "mein door daraz sartaan ka phailna bhi",
+"ratio": 0.88,
+"changes": [
+[
+"insert",
+"",
+"paaya gaya"
+]
+],
+"s": 339,
+"e": 377
+},
+{
+"piece": "bemari dimagh tak lymphavi raste se phaili hogi?",
+"seg": "bemari dimagh tak lymphavi rasta se phaili hogi?",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"rasta",
+"raste"
+]
+],
+"s": 486,
+"e": 534
+}
+],
+"text": "Ek 51 saal ki Asian aurat apne ibtedai tibbi mualij ke paas pait ke dard ki shikayat lekar aayi hai. Jaanch mein, uske pait ke neeche daayein hisse mein dabane ke baad chhorne par dard paayi gayi hai. Mazeed jaach se maloom hua ke usay baiza dani ka sartan hai, jo baad mein is haftay stage 4 mein tasdeeq hua, jismein phaphdon aur dimagh mein door daraz sartaan ka phailna bhi paaye gaye hain. Neeche diye gaye raaston mein se kaunsa raasta sab se mumkin hai jis ke zariye yeh sartani bemari dimagh tak lymphavi rasta se phaili hogi?"
+},
+{
+"id": "mmlu-anatomy-031|RU",
+"conf": "high",
+"reason": "Oblique marhalay and masculine ke.",
+"props": [
+{
+"piece": "ko nigalne ke halaq ke marhalay ke dauran halaq mein dakhil hone",
+"seg": "ko nigalne ke halaq ka marhala ke dauran halaq mein dakhil hone",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"ka marhala",
+"ke marhalay"
+]
+],
+"s": 8,
+"e": 71
+}
+],
+"text": "Khuraak ko nigalne ke halaq ka marhala ke dauran halaq mein dakhil hone se rokne ke liye"
+},
+{
+"id": "mmlu-clinical_knowledge-094|RU",
+"conf": "high",
+"reason": "Verb phrase and feminine miqdar.",
+"props": [
+{
+"piece": "Agar kisi mareez ki jild neeli par gayi hai, to unki oxygen ki miqdar kya ho",
+"seg": "Agar koi mareez jild ka neela parna hai, to unka oxygen ki miqdar ka level kya ho",
+"ratio": 0.61,
+"changes": [
+[
+"replace",
+"koi",
+"kisi"
+],
+[
+"insert",
+"",
+"ki"
+],
+[
+"replace",
+"ka neela parna",
+"neeli par gayi"
+],
+[
+"replace",
+"unka",
+"unki"
+],
+[
+"delete",
+"ka level",
+""
+]
+],
+"s": 0,
+"e": 81
+}
+],
+"text": "Agar koi mareez jild ka neela parna hai, to unka oxygen ki miqdar ka level kya ho sakta hai?"
+},
+{
+"id": "mmlu-clinical_knowledge-094|UR",
+"conf": "high",
+"reason": "Finite verb and feminine miqdar.",
+"props": [
+{
+"piece": "اگر کوئی مریض نیلا پڑ گیا ہے، تو ان کی آکسیجن کی مقدار کیا ہو",
+"seg": "اگر کوئی مریض نیلا پڑنا ہے، تو ان کا آکسیجن کی مقدار کا لیول کیا ہو",
+"ratio": 0.77,
+"changes": [
+[
+"replace",
+"پڑنا",
+"پڑ گیا"
+],
+[
+"replace",
+"کا",
+"کی"
+],
+[
+"delete",
+"کا لیول",
+""
+]
+],
+"s": 0,
+"e": 67
+}
+],
+"text": "اگر کوئی مریض نیلا پڑنا ہے، تو ان کا آکسیجن کی مقدار کا لیول کیا ہو سکتا ہے؟"
+},
+{
+"id": "mmlu-clinical_knowledge-145|RU",
+"conf": "high",
+"reason": "Plural oblique cells.",
+"props": [
+{
+"piece": "Azlaati khaliyon mein sarcoplasmic reticulum",
+"seg": "Azlaati khaliya mein sarcoplasmic reticulum",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"khaliya",
+"khaliyon"
+]
+],
+"s": 0,
+"e": 43
+}
+],
+"text": "Azlaati khaliya mein sarcoplasmic reticulum ka kirdar hota hai:"
+},
+{
+"id": "mmlu-clinical_knowledge-145|UR",
+"conf": "high",
+"reason": "Plural oblique cells.",
+"props": [
+{
+"piece": "عضلاتی خلیوں میں سارکوپلاسمک ریٹیکولم",
+"seg": "عضلاتی خلیہ میں سارکوپلاسمک ریٹیکولم",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"خلیہ",
+"خلیوں"
+]
+],
+"s": 0,
+"e": 36
+}
+],
+"text": "عضلاتی خلیہ میں سارکوپلاسمک ریٹیکولم کا کردار ہوتا ہے:"
+},
+{
+"id": "mmlu-college_medicine-059|RU",
+"conf": "high",
+"reason": "Oblique patthay before ki.",
+"props": [
+{
+"piece": "Endurance training patthay ki salahiyat barhata",
+"seg": "Endurance training pattha ki salahiyat barhata",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"pattha",
+"patthay"
+]
+],
+"s": 0,
+"e": 46
+}
+],
+"text": "Endurance training pattha ki salahiyat barhata hai ke wo:"
+},
+{
+"id": "mmlu-college_medicine-059|UR",
+"conf": "high",
+"reason": "Oblique پٹھے; feminine training.",
+"props": [
+{
+"piece": "قوت برداشت کی تربیت پٹھے کی صلاحیت بڑھاتی",
+"seg": "قوت برداشت کی تربیت پٹھا کی صلاحیت",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"پٹھا",
+"پٹھے"
+],
+[
+"insert",
+"",
+"بڑھاتی"
+]
+],
+"s": 0,
+"e": 34
+}
+],
+"text": "قوت برداشت کی تربیت پٹھا کی صلاحیت بڑھاتا ہے کہ وہ:"
+},
+{
+"id": "mmlu-college_medicine-112|RU",
+"conf": "high",
+"reason": "Urooq is plural.",
+"props": [
+{
+"piece": "karta hai un urooq e sharia se jinka cross-sectional",
+"seg": "karta hai us urooq e sharia se jiska cross-sectional",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"us",
+"un"
+],
+[
+"replace",
+"jiska",
+"jinka"
+]
+],
+"s": 208,
+"e": 260
+}
+],
+"text": "Maan kar ke insano ka nizam e dauran e khoon Bernoulli ke fluid dynamics ke usool ki pairwi karta hai, in bayanat mein se kaun sa sab se durust tor par gardan ke urooq e sharia mein khoon ke dabao ka muqabla karta hai us urooq e sharia se jiska cross-sectional area barabar hai jo ke daahine ghutne mein hai?"
+},
+{
+"id": "mmlu-college_medicine-112|UR",
+"conf": "high",
+"reason": "Genitive دباؤ and plural عروق.",
+"props": [
+{
+"piece": "پر گردن کے عروق شعریہ میں خون کے دباؤ کا مقابلہ کرتا",
+"seg": "پر گردن کے عروق شعریہ میں خون کا دباؤ کا مقابلہ کرتا",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 128,
+"e": 180
+},
+{
+"piece": "کرتا ہے ان عروق شعریہ سے جن کا",
+"seg": "کرتا ہے اس عروق شعریہ سے جس کا",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"اس",
+"ان"
+],
+[
+"replace",
+"جس",
+"جن"
+]
+],
+"s": 176,
+"e": 206
+}
+],
+"text": "مان کر کہ انسانوں کا نظام دوران خون Bernoulli کے fluid dynamics کے اصول کی پیروی کرتا ہے، انبیانات میں سے کون سا سب سے درست طور پر گردن کے عروق شعریہ میں خون کا دباؤ کا مقابلہ کرتا ہے اس عروق شعریہ سے جس کا cross-sectional area برابر ہے جو کہ دائیں گھٹنے میں ہے؟"
+},
+{
+"id": "mmlu-professional_medicine-017|RU",
+"conf": "high",
+"reason": "Plural oblique forms and procedure agreement",
+"props": [
+{
+"piece": "hai. Mareez ke sufaid khaliyon se saaf kiya",
+"seg": "hai. Mareez ke sufaid khaliya se saaf kiya",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"khaliya",
+"khaliyon"
+]
+],
+"s": 135,
+"e": 177
+},
+{
+"piece": "diye gaye laboratory ke tariqon mein se kaunsa",
+"seg": "diye gaye laboratory ka tariqakar mein se kaunsa",
+"ratio": 0.75,
+"changes": [
+[
+"replace",
+"ka tariqakar",
+"ke tariqon"
+]
+],
+"s": 538,
+"e": 586
+}
+],
+"text": "Ek technician yeh tay karna chahta hai ke kya haddi kay goday ki peewand kari recipient ke khoon mein cytomegalovirus (CMV) DNA mojood hai. Mareez ke sufaid khaliya se saaf kiya gaya DNA ek mixture mein react kiya jata hai jisme CMV DNA ke liye specific oligonucleotides, thermostable DNA polymerase, aur nucleotides shamil hain. Garam karne aur thanda karne ke dauraniye baar baar kiye jate hain, aur reaction ka nateeja gel electrophoresis se pata lagaya jata hai. Technician ne is mareez ke khoon par sab se zyada imkaan hai ke neeche diye gaye laboratory ka tariqakar mein se kaunsa istemal kiya hoga?"
+},
+{
+"id": "mmlu-professional_medicine-018|RU",
+"conf": "high",
+"reason": "Gender, number and phrase structure",
+"props": [
+{
+"piece": "imtehan mein inspiratory kharkharahat paayi gayi hai.",
+"seg": "imtehan mein inspiratory kharkharahat",
+"ratio": 0.73,
+"changes": [
+[
+"insert",
+"",
+"paayi gayi hai."
+]
+],
+"s": 1017,
+"e": 1054
+},
+{
+"piece": "Gardan naram hai, kaan ke parde normal hain, aur",
+"seg": "Gardan naram hai, kaan ka parda normal hain, aur",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"ka parda",
+"ke parde"
+]
+],
+"s": 1071,
+"e": 1119
+},
+{
+"piece": "hai. Seene ko stethoscope se sunne mein dono taraf",
+"seg": "hai. Seene ki stethoscope se sunna mein dono taraf",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"ki",
+"ko"
+],
+[
+"replace",
+"sunna",
+"sunne"
+]
+],
+"s": 1174,
+"e": 1224
+},
+{
+"piece": "hai aur phephron ki koi kharkharahat nahi hai. Baaki",
+"seg": "hai aur koi phephron ki kharkharahat nahi hain. Baaki",
+"ratio": 0.78,
+"changes": [
+[
+"delete",
+"koi",
+""
+],
+[
+"insert",
+"",
+"koi"
+],
+[
+"replace",
+"hain.",
+"hai."
+]
+],
+"s": 1253,
+"e": 1306
+},
+{
+"piece": "bachcha ab bhi tez saans le raha hai aur use kharkharahat hai",
+"seg": "bachcha ab bhi tez saans lena aur kharkharahat hai",
+"ratio": 0.76,
+"changes": [
+[
+"replace",
+"lena",
+"le raha hai"
+],
+[
+"insert",
+"",
+"use"
+]
+],
+"s": 1458,
+"e": 1508
+}
+],
+"text": "Ek 2 saal ka larka apne babysitter ke saath hangami shoba mein laya gaya hai jise 30 minute se saans lene mein takleef ho rahi hai. Babysitter batati hai ke woh 15 saal ki hai aur pichle saal mein kai dafa is bache ki dekhbhal kar chuki hai. Bachay ki maa, jo ke single parent hai, is waqt business ke silsile mein shehar se bahar hai magar aaj raat wapas aa jayegi. Babysitter kehti hai, \"Jab se maine kal babysitting shuru ki hai, uska naak bah raha hai, lekin aaj dopahar ko wo nap se uth kar bhonkne ki awaaz nikal raha tha aur uski saans bhaari ho gayi thi.\" Use bachay ki pehle ki sehat ka pata nahi hai, na hi pata hai ke wo koi dawai rozana leta hai ya nahi. Bachcha thaka hua lag raha hai aur babysitter ki godh mein seedha baitha hai. Wo apni dekhbhal karne wale ke saath aaramda hai. buniadi alamat hain: temperature 38.7°C (101.7°F), nabz 110/min, saanson ki taadaad 28/min aur saans lena mushkil hai, aur khoon ka dabao 85/50 mm Hg. Room air par pulse oximetry oxygen ki miqdar 89% dikhati hai. Physical imtehan mein inspiratory kharkharahat paaya gaya hai. Gardan naram hai, kaan ka parda normal hain, aur naak se zyada nikal raha hai. halaq ka imtehan normal hai. Seene ki stethoscope se sunna mein dono taraf barabar hawa ki dakhil hoti hai aur koi phephron ki kharkharahat nahi hain. Baaki imtehan mein koi kharabi nahi mili. 40% oxygen venturi mask ke zariye aur wareedi sayaal shuru kiye gaye hain. Zyada oxygen aur hydration ke bawajood, bachcha ab bhi tez saans lena aur kharkharahat hai jab wo aaram mein hai. Oxygen saturation ab 93% hai. Racemic epinephrine nebulizer ke zariye dene ke ilawa, agla sab se munasib qadam kya hoga?"
+},
+{
+"id": "mmlu-professional_medicine-034|RU",
+"conf": "high",
+"reason": "Oblique forms and masculine verb agreement",
+"props": [
+{
+"piece": "hai. Seene ko stethoscope se sunne mein daahine darmiyani",
+"seg": "hai. Seene ki stethoscope se sunna mein daahine darmiyani",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"ki",
+"ko"
+],
+[
+"replace",
+"sunna",
+"sunne"
+]
+],
+"s": 967,
+"e": 1024
+},
+{
+"piece": "nahi ki gayi. seene ke x-ray mein daahine",
+"seg": "nahi ki gayi. seene ka x-ray mein daahine",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 1239,
+"e": 1280
+},
+{
+"piece": "Munasib intravenous antibiotic ilaaj shuru kiya gaya",
+"seg": "Munasib intravenous antibiotic ilaaj shuru",
+"ratio": 0.83,
+"changes": [
+[
+"insert",
+"",
+"kiya gaya"
+]
+],
+"s": 1361,
+"e": 1403
+}
+],
+"text": "Ek 67 saal ka mard jise Parkinson ki bemari hai, zaat-ul-riya ke ilaaj ke liye shifa khana mein dakhil kiya gaya hai. Mareez ki beti, jo mareez se mulaqat kar rahi hai, kehti hai ke uske walid ko pichle din se zyada susti mehsoos ho rahi hai aur pichle 6 mahino mein chalne phirne mein kami aayi hai. Wo yeh bhi kehti hai ke din ke kuch waqton mein uske kampan (tremors) zyada ho jate hain, halaanke wo ghar par apna khayal khud rakhta hai. Medical history mein buland fashar-e-khoon bhi hai. Dawaon mein hydrochlorothiazide, atenolol, levodopa, aur carbidopa shamil hain. Uski lambai 168 cm (5 ft 6 in) hai aur wazan 78 kg (172 lb) hai; BMI 28 kg/m2 hai. buniadi alamat hain: temperature 38.9°C (102.0°F), nabz 60/min supine aur 68/min khara hone par, saanson ki raftar 22/min, aur khoon ka dabao 100/60 mm Hg supine aur 80/50 mm Hg khara hone par. Mareez beemar lag raha hai aur apni umar se zyada budha nazar aa raha hai. Wo puri tarah se hosh mein hai magar sust hai. Seene ki stethoscope se sunna mein daahine darmiyani phaphre ke ilaqe mein rhonchi sunai deti hai. Peit ki jaanch mein koi kharabi nahi mili. aasaabi jaanch mein masked chehra, bradykinesia, aur cogwheel rigidity paayi gayi; admission ke waqt chalne phirne ki jaanch nahi ki gayi. seene ka x-ray mein daahine neeche wale lobe mein infiltrate nazar aata hai. ECG mein koi kharabi nahi hai. Munasib intravenous antibiotic ilaaj shuru ki gayi hai. Discharge se pehle, in mein se sab se munasib qadam kya hai?"
+},
+{
+"id": "mmlu-professional_medicine-041|RU",
+"conf": "high",
+"reason": "Missing linker, oblique form and feminine verb",
+"props": [
+{
+"piece": "khatoon office mein ghashi ke waqia ke jaayze",
+"seg": "khatoon office mein ghashi waqia ke jaayze",
+"ratio": 0.93,
+"changes": [
+[
+"insert",
+"",
+"ke"
+]
+],
+"s": 14,
+"e": 56
+},
+{
+"piece": "behtareen right upper seene ki haddi ke kinare par suna gaya.",
+"seg": "behtareen right upper seene ki haddi ka kinara par suna gaya.",
+"ratio": 0.82,
+"changes": [
+[
+"replace",
+"ka kinara",
+"ke kinare"
+]
+],
+"s": 169,
+"e": 230
+},
+{
+"piece": "par suna gaya. dil ki ghair mamooli awaz gardan tak phailti",
+"seg": "par suna gaya. dil ki ghair mamooli awaz gardan tak",
+"ratio": 0.95,
+"changes": [
+[
+"insert",
+"",
+"phailti"
+]
+],
+"s": 216,
+"e": 267
+}
+],
+"text": "Ek 77 saal ki khatoon office mein ghashi waqia ke jaayze ke liye aayi hain jo chalti hui hui tha. Dil ka imtehan karne par grade 3/6 systolic murmur suna gaya jo sab se behtareen right upper seene ki haddi ka kinara par suna gaya. dil ki ghair mamooli awaz gardan tak phailta hai. Jo dil ke dareeche se mutaalliq kharabi is waqia ka sab se mumkin sabab hai wo hai"
+},
+{
+"id": "mmlu-professional_medicine-041|UR",
+"conf": "high",
+"reason": "Postpositions require oblique forms",
+"props": [
+{
+"piece": "خاتون آفس میں غشی کے واقعہ کے جائزے",
+"seg": "خاتون آفس میں غشی کا واقعہ کے جائزے",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 14,
+"e": 49
+},
+{
+"piece": "بہترین رائٹ اپر سینے کی ہڈی کے کنارے پر سنا گیا۔",
+"seg": "بہترین رائٹ اپر سینے کی ہڈی کا کنارہ پر سنا گیا۔",
+"ratio": 0.82,
+"changes": [
+[
+"replace",
+"کا کنارہ",
+"کے کنارے"
+]
+],
+"s": 146,
+"e": 194
+}
+],
+"text": "ایک ۷۷ سال کی خاتون آفس میں غشی کا واقعہ کے جائزے کے لیے آئی ہیں جو چلتی ہوئی ہوا تھا۔ دل کا امتحان کرنے پر گریڈ ۳/۶ سسٹولک مرمر سنا گیا جو سب سے بہترین رائٹ اپر سینے کی ہڈی کا کنارہ پر سنا گیا۔ مرمر گردن تک پھیلتا ہے۔ جو دل کے دریچے کی خرابی اس واقعہ کا سب سے ممکن سبب ہے وہ ہے۔"
+},
+{
+"id": "mmlu-professional_medicine-118|RU",
+"conf": "high",
+"reason": "Oblique forms and duplicated vein",
+"props": [
+{
+"piece": "ka mard thyroid ke sartan ke liye radical",
+"seg": "ka mard thyroid ka sartan ke liye radical",
+"ratio": 0.88,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 11,
+"e": 52
+},
+{
+"piece": "ke liye radical thyroid nikalne ke operation se guzarta hai.",
+"seg": "ke liye radical thyroid nikalne ka operation se guzarta hai.",
+"ratio": 0.9,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 37,
+"e": 97
+},
+{
+"piece": "kai naso ko bandhna parta hai.",
+"seg": "kai naso ki rag ko bandhna",
+"ratio": 0.67,
+"changes": [
+[
+"delete",
+"ki rag",
+""
+],
+[
+"insert",
+"",
+"parta hai."
+]
+],
+"s": 176,
+"e": 202
+}
+],
+"text": "Ek 33 saal ka mard thyroid ka sartan ke liye radical thyroid nikalne ka operation se guzarta hai. Operation ke dauran, moderate khoon behne ki wajah se gardan ke baayein taraf kai naso ki rag ko bandhna karni parti hai. Operation ke baad, serum kay test mein calcium ki concentration 7.5 mg/dL, albumin ki concentration 4 g/dL, aur parathyroid hormone ki concentration 200 pg/mL paayi gayi hai. Kis nas ki nuqsan ne is mareez mein yeh nateeje paida kiye?"
+},
+{
+"id": "mmlu-professional_medicine-152|RU",
+"conf": "high",
+"reason": "Oblique forms, duplication and feminine agreement",
+"props": [
+{
+"piece": "mein dard aur pet ke sakht hone ke sath dabane",
+"seg": "mein dard aur pet ka sakht hona ke sath dabane",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"replace",
+"hona",
+"hone"
+]
+],
+"s": 345,
+"e": 391
+},
+{
+"piece": "paaya gaya hai. peru ke muaina mein reham",
+"seg": "paaya gaya hai. peru ka muaina imtehan mein reham",
+"ratio": 0.82,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"delete",
+"imtehan",
+""
+]
+],
+"s": 417,
+"e": 466
+},
+{
+"piece": "muaina mein reham ke munh par sailan-ul-rehm aur",
+"seg": "muaina imtehan mein reham ka munh par sailan-ul-rehm aur",
+"ratio": 0.82,
+"changes": [
+[
+"delete",
+"imtehan",
+""
+],
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 441,
+"e": 497
+},
+{
+"piece": "hain magar koi rasoli mehsoos nahi hoti.",
+"seg": "hain magar koi rasoli mehsoos nahi",
+"ratio": 0.92,
+"changes": [
+[
+"insert",
+"",
+"hoti."
+]
+],
+"s": 560,
+"e": 594
+}
+],
+"text": "Ek 29 saal ki aurat hangami shoba mein aayi hai kyun ke usay pichlay 2 din se neeche ki taraf pait mein dard aur matli barhta ja raha hai. Woh jinsani tor par faal hai aur koi hifazati tadabeer istemal nahi karti. Uska aakhri haiz 6 din pehle khatam hua tha. Hararat 38.3°C (101.0°F) hai. Jismani imtehan mein dono taraf neeche ke pait ke hisso mein dard aur pet ka sakht hona ke sath dabane ke baad chhorne par dard paaya gaya hai. peru ka muaina imtehan mein reham ka munh par sailan-ul-rehm aur rehem ko choone par dard mehsoos hua. Adnexal ilaqay dardnaak hain magar koi rasoli mehsoos nahi hota. In mein se kaunsa tashkheesi imtehan sab se munasib hai?"
+},
+{
+"id": "mmlu-professional_medicine-205|RU",
+"conf": "high",
+"reason": "Plural agreement and duplicated replacements",
+"props": [
+{
+"piece": "tarah fresh blistered jalne ke zakhm hain. Uski maa",
+"seg": "tarah fresh blistered jalne ka zakhm hain. Uski maa",
+"ratio": 0.89,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 109,
+"e": 160
+},
+{
+"piece": "gaya. murdah khaliyat ki safai, dard ki management,",
+"seg": "murdah khaliyat ki safai, dard ki management,",
+"ratio": 0.93,
+"changes": [
+[
+"insert",
+"",
+"gaya."
+]
+],
+"s": 295,
+"e": 340
+},
+{
+"piece": "imtihan, aur bunyadi laboratory studies ke ilawa,",
+"seg": "imtihan, aur bunyadi tajziya gah studies ke ilawa,",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"tajziya gah",
+"laboratory"
+]
+],
+"s": 370,
+"e": 420
+}
+],
+"text": "Ek 1 saal ka mardana bacha hangami shoba mein laya gaya hai jiske haathon aur paon par stocking aur glove ki tarah fresh blistered jalne ka zakhm hain. Uski maa ne bataya ke jab wo bedroom mein telephone ka jawab de rahi thi to bacha bathtub ka garam paani chala kar galti se jal gaya. Burns ki murdah khaliyat ki safai, dard ki management, mukammal tareekh aur jismani imtihan, aur bunyadi tajziya gah studies ke ilawa, sab se munasib agla qadam ye hai ke"
+},
+{
+"id": "mmlu-professional_medicine-270|RU",
+"conf": "high",
+"reason": "Tasweer is feminine",
+"props": [
+{
+"piece": "hai. Peit ki shuaai tasweer li gayi jo",
+"seg": "hai. Peit ka shuaai tasweer liya gaya jo",
+"ratio": 0.62,
+"changes": [
+[
+"replace",
+"ka",
+"ki"
+],
+[
+"replace",
+"liya gaya",
+"li gayi"
+]
+],
+"s": 525,
+"e": 565
+}
+],
+"text": "Ek 40 saal ka mard jo paranoid schizophrenia ka mareez hai, use uske rehaishi markaz se hangami shoba mein tabdeel kiya gaya hai 2 ghante baad jab usne ek keel nigal liya tha. Mareez kehta hai ke usay koi alamat nahi hain. Tibbi tareekh mein aur koi khaas baat nahi. Uski sirf maujooda dawa haloperidol hai. Mareez ko koi shadid takleef nahi hai. buniadi alamat normal hain. Jismani imtehan mein koi kharabi nahi nazar aayi. Zehni halat ke imtehan mein be-taasur chehra, tawajjo mein khalal, aur sochon ka behkana paaya gaya hai. Peit ka shuaai tasweer liya gaya jo ke baen upar ke hisse mein 4 cm ka keel dikhata hai. Koi azaad hawa nazar nahi aayi. Mareez ko shifa khana mein admit karne ke baad, in mein se sab se munasib intizam kya hoga?"
+},
+{
+"id": "pubmedqa-11481172|RU",
+"conf": "high",
+"reason": "Daura requires oblique form",
+"props": [
+{
+"piece": "ke mareezon mein junoon ke daure/makhloot kaifyat ke daure ka farq waqt",
+"seg": "ke mareezon mein junoon ka daura/makhloot kaifyat ka daura ka farq waqt",
+"ratio": 0.67,
+"changes": [
+[
+"replace",
+"ka daura/makhloot",
+"ke daure/makhloot"
+],
+[
+"replace",
+"ka daura",
+"ke daure"
+]
+],
+"s": 21,
+"e": 92
+}
+],
+"text": "Kya bipolar disorder ke mareezon mein junoon ka daura/makhloot kaifyat ka daura ka farq waqt ke sath barqarar rehta hai?"
+},
+{
+"id": "pubmedqa-11481172|UR",
+"conf": "high",
+"reason": "دورہ requires oblique form",
+"props": [
+{
+"piece": "کے مریضوں میں جنون کے دورے/مخلوط کیفیت کے دورے کا فرق وقت",
+"seg": "کے مریضوں میں جنون کا دورہ/مخلوط کیفیت کا دورہ کا فرق وقت",
+"ratio": 0.67,
+"changes": [
+[
+"replace",
+"کا دورہ/مخلوط",
+"کے دورے/مخلوط"
+],
+[
+"replace",
+"کا دورہ",
+"کے دورے"
+]
+],
+"s": 22,
+"e": 79
+}
+],
+"text": "کیا بائی پولر ڈس آرڈر کے مریضوں میں جنون کا دورہ/مخلوط کیفیت کا دورہ کا فرق وقت کے ساتھ برقرار رہتا ہے؟"
+},
+{
+"id": "pubmedqa-11833948|RU",
+"conf": "high",
+"reason": "Oblique forms and duplicated haddi",
+"props": [
+{
+"piece": "afraad ke liye bahali ke shobay mein inteqal mein",
+"seg": "afraad ke liye bahali ka shoba mein inteqal mein",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"ka shoba",
+"ke shobay"
+]
+],
+"s": 11,
+"e": 59
+},
+{
+"piece": "mein taakhir se raan ki haddi ke oopari hissay ke tootne ke baad nataij",
+"seg": "mein taakhir se raan ki haddi ka oopari hissa ke haddi ka tootna ke baad nataij",
+"ratio": 0.73,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+],
+[
+"replace",
+"hissa",
+"hissay"
+],
+[
+"replace",
+"haddi ka tootna",
+"tootne"
+]
+],
+"s": 55,
+"e": 134
+}
+],
+"text": "Kya buzurg afraad ke liye bahali ka shoba mein inteqal mein taakhir se raan ki haddi ka oopari hissa ke haddi ka tootna ke baad nataij par asar parta hai?"
+},
+{
+"id": "pubmedqa-11833948|UR",
+"conf": "high",
+"reason": "Oblique forms and duplicated ہڈی",
+"props": [
+{
+"piece": "افراد کے لیے بحالی کے شعبے میں انتقال میں",
+"seg": "افراد کے لیے بحالی کا شعبہ میں انتقال میں",
+"ratio": 0.78,
+"changes": [
+[
+"replace",
+"کا شعبہ",
+"کے شعبے"
+]
+],
+"s": 9,
+"e": 50
+},
+{
+"piece": "میں تاخیر سے ران کی ہڈی کے اوپری حصے کے ٹوٹنے کے بعد نتائج",
+"seg": "میں تاخیر سے ران کی ہڈی کا اوپری حصہ کے ہڈی کا ٹوٹنا کے بعد نتائج",
+"ratio": 0.73,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+],
+[
+"replace",
+"حصہ",
+"حصے"
+],
+[
+"replace",
+"ہڈی کا ٹوٹنا",
+"ٹوٹنے"
+]
+],
+"s": 47,
+"e": 112
+}
+],
+"text": "کیا بزرگ افراد کے لیے بحالی کا شعبہ میں انتقال میں تاخیر سے ران کی ہڈی کا اوپری حصہ کے ہڈی کا ٹوٹنا کے بعد نتائج پر اثر پڑتا ہے؟"
+},
+{
+"id": "pubmedqa-14692023|RU",
+"conf": "high",
+"reason": "Oblique masculine noun",
+"props": [
+{
+"piece": "Kya chhati ke sartan se bachnay ki",
+"seg": "Kya chhati ka sartan se bachnay ki",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 34
+}
+],
+"text": "Kya chhati ka sartan se bachnay ki salahiyat behtar ho rahi hai?"
+},
+{
+"id": "pubmedqa-14692023|UR",
+"conf": "high",
+"reason": "Oblique masculine noun",
+"props": [
+{
+"piece": "کیا چھاتی کے سرطان سے بچنے کی",
+"seg": "کیا چھاتی کا سرطان سے بچنے کی",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 29
+}
+],
+"text": "کیا چھاتی کا سرطان سے بچنے کی صلاحیت بہتر ہو رہی ہے؟"
+},
+{
+"id": "pubmedqa-16418930|RU",
+"conf": "high",
+"reason": "Missing conjunction between conditions",
+"props": [
+{
+"piece": "aur Snellen E nazar ki teezi: bheengapan aur sust aankh mein farq?",
+"seg": "aur Snellen E nazar ki teezi: bheengapan sust aankh mein farq?",
+"ratio": 0.96,
+"changes": [
+[
+"insert",
+"",
+"aur"
+]
+],
+"s": 10,
+"e": 72
+}
+],
+"text": "Landolt C aur Snellen E nazar ki teezi: bheengapan sust aankh mein farq?"
+},
+{
+"id": "pubmedqa-23992109|RU",
+"conf": "high",
+"reason": "Gurda needs oblique form",
+"props": [
+{
+"piece": "ki assessment tanha gurday ke tubular lesions",
+"seg": "ki assessment tanha gurda ke tubular lesions",
+"ratio": 0.86,
+"changes": [
+[
+"replace",
+"gurda",
+"gurday"
+]
+],
+"s": 23,
+"e": 67
+}
+],
+"text": "Kya urinary biomarkers ki assessment tanha gurda ke tubular lesions ke liye ek ghair-mudakhlati tareeqa hai?"
+},
+{
+"id": "pubmedqa-24625433|RU",
+"conf": "high",
+"reason": "Plural oblique phrase required",
+"props": [
+{
+"piece": "flow nasal cannulae qabal az waqt paida honay walay bachon ke liye bubble",
+"seg": "flow nasal cannulae qabal az waqt paida honay wala bachcha ke liye bubble",
+"ratio": 0.85,
+"changes": [
+[
+"replace",
+"wala bachcha",
+"walay bachon"
+]
+],
+"s": 9,
+"e": 82
+}
+],
+"text": "Kya high flow nasal cannulae qabal az waqt paida honay wala bachcha ke liye bubble CPAP se zyada shor karte hain?"
+},
+{
+"id": "pubmedqa-24625433|UR",
+"conf": "high",
+"reason": "Plural oblique phrase required",
+"props": [
+{
+"piece": "فلو نازل کنولا قبل از وقت پیدا ہونے والے بچوں کے لیے ببل",
+"seg": "فلو نازل کنولا قبل از وقت پیدا ہونے والا بچہ کے لیے ببل",
+"ratio": 0.85,
+"changes": [
+[
+"replace",
+"والا بچہ",
+"والے بچوں"
+]
+],
+"s": 9,
+"e": 64
+}
+],
+"text": "کیا ہائی فلو نازل کنولا قبل از وقت پیدا ہونے والا بچہ کے لیے ببل سی پی اے پی سے زیادہ شور کرتے ہیں؟"
+},
+{
+"id": "pubmedqa-25604390|RU",
+"conf": "high",
+"reason": "Oblique genitives required",
+"props": [
+{
+"piece": "Maiday ke sartaan mein dickkopf-3 ka",
+"seg": "Maiday ka sartaan mein dickkopf-3 ka",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 0,
+"e": 36
+},
+{
+"piece": "preoperative tor par lymphatic ghadood mein cancer ke phelaw ki peshgoi kar",
+"seg": "preoperative tor par lymphatic ghadood mein cancer ka phelaw ki peshgoi kar",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"ka",
+"ke"
+]
+],
+"s": 67,
+"e": 142
+}
+],
+"text": "Maiday ka sartaan mein dickkopf-3 ka ghair mamooli nuqsan: kya yeh preoperative tor par lymphatic ghadood mein cancer ka phelaw ki peshgoi kar sakta hai?"
+},
+{
+"id": "pubmedqa-25604390|UR",
+"conf": "high",
+"reason": "Oblique genitives required",
+"props": [
+{
+"piece": "معدے کے سرطان میں ڈک کوف-3",
+"seg": "معدے کا سرطان میں ڈک کوف-3",
+"ratio": 0.83,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 0,
+"e": 26
+},
+{
+"piece": "آپریٹو طور پر لمفی غدود میں کینسر کے پھیلاؤ کی پیش گوئی",
+"seg": "آپریٹو طور پر لمفی غدود میں کینسر کا پھیلاؤ کی پیش گوئی",
+"ratio": 0.92,
+"changes": [
+[
+"replace",
+"کا",
+"کے"
+]
+],
+"s": 59,
+"e": 114
+}
+],
+"text": "معدے کا سرطان میں ڈک کوف-3 کا غیر معمولی نقصان: کیا یہ پری آپریٹو طور پر لمفی غدود میں کینسر کا پھیلاؤ کی پیش گوئی کر سکتا ہے؟"
+},
+{
+"id": "pubmedqa-27044366|UR",
+"conf": "high",
+"reason": "Adjectival form required",
+"props": [
+{
+"piece": "والے واقعی غیر سوزشی ہیں؟",
+"seg": "والے واقعی غیر سوزش ہیں؟",
+"ratio": 0.8,
+"changes": [
+[
+"replace",
+"سوزش",
+"سوزشی"
+]
+],
+"s": 85,
+"e": 109
+}
+],
+"text": "بلغم اور سسٹمک سوزش کا تفصیلی تجزیہ دمہ کے فینیوٹائپس میں: کیا پوک گرینیولوسائٹک دمہ والے واقعی غیر سوزش ہیں؟"
+},
+{
+"id": "pubmedqa-9100537|RU",
+"conf": "high",
+"reason": "Oblique form before se",
+"props": [
+{
+"piece": "bina atypia ke bareek suee ke zariye khaliyat ke muainay se farq kiya",
+"seg": "bina atypia ke bareek suee ke zariye khaliyat ka muaina se farq kiya",
+"ratio": 0.85,
+"changes": [
+[
+"replace",
+"ka muaina",
+"ke muainay"
+]
+],
+"s": 69,
+"e": 137
+}
+],
+"text": "Kya nonproliferative breast disease aur proliferative breast disease bina atypia ke bareek suee ke zariye khaliyat ka muaina se farq kiya ja sakta hai?"
+},
+{
+"id": "pubmedqa-9100537|UR",
+"conf": "high",
+"reason": "Oblique form before سے",
+"props": [
+{
+"piece": "بغیر ایٹپیا کے باریک سوئی کے ذریعے خلیات کے معائنے سے فرق کیا",
+"seg": "بغیر ایٹپیا کے باریک سوئی کے ذریعے خلیات کا معائنہ سے فرق کیا",
+"ratio": 0.85,
+"changes": [
+[
+"replace",
+"کا معائنہ",
+"کے معائنے"
+]
+],
+"s": 60,
+"e": 121
+}
+],
+"text": "کیا نان پروولیٹریٹو بریسٹ ڈیزیز اور پروولیٹریٹو بریسٹ ڈیزیز بغیر ایٹپیا کے باریک سوئی کے ذریعے خلیات کا معائنہ سے فرق کیا جا سکتا ہے؟"
+}
+]
