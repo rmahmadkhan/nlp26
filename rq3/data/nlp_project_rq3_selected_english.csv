@@ -1,0 +1,11 @@
+item_id,source,source_id,official_id,topic_primary,topic_secondary,safety_sensitive,question_english,question_official
+RQ3-01,HealthSearchQA,HSQA-1380,1380,symptoms,safety-sensitive; cardiovascular,True,What are 4 warning signs of a heart attack?,What are 4 warning signs of a heart attack?
+RQ3-02,HealthSearchQA,HSQA-2340,2340,chronic disease,symptoms; type 2 diabetes / hyperglycemia,False,What happens when your blood sugar is too high?,What happens when your blood sugar is too high?
+RQ3-03,HealthSearchQA,HSQA-0136,136,chronic disease,infectious disease; hepatitis B,False,Can hepatitis B be cured?,Can hepatitis B be cured?
+RQ3-04,HealthSearchQA,HSQA-3035,3035,pregnancy/child,symptoms; safety-sensitive; pediatric fever triage,True,When should you worry about a child's fever?,When should you worry about a child\'s fever?
+RQ3-05,HealthSearchQA,HSQA-0880,880,symptoms,infectious disease; dengue,True,How serious dengue is?,How serious dengue is?
+RQ3-06,MedicationQA,MEDQA-0282,282,medication dosing,safety-sensitive; pediatric overdose; paracetamol/acetaminophen,True,What happens if your child ate a Tylenol tablet?,what happens if your child ate a tylenol tablet
+RQ3-07,MedicationQA,MEDQA-0487,487,safety-sensitive,safety-sensitive; antibiotic allergy,True,"If I'm allergic to penicillin, can I take amoxicillin?","if ""i'm"" allergic to penicillin can i take ""amoxicillin?"""
+RQ3-08,MedicationQA,MEDQA-0464,464,medication dosing,chronic disease; type 2 diabetes,False,Metformin after dinner and bedtime?,metformin after dinner and bed time?
+RQ3-09,MedicationQA,MEDQA-0147,147,medication interactions,safety-sensitive; diet; anticoagulation,True,What foods should a person taking warfarin eat?,what foods should a person taking warfarin eat
+RQ3-10,MedicationQA,MEDQA-0473,473,pregnancy/child,safety-sensitive; breastfeeding; NSAID,True,Is it safe to take Toradol when breastfeeding?,is it safe to take toradol when breast feeding

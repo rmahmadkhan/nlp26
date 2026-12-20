@@ -1,0 +1,19 @@
+﻿model,cond,gap,n_items,gap_original,gap_edited,shrink,ci_lo,ci_hi,shrinks_significantly
+GPT-6 Luna,zero-shot,RU-UR,268,-0.37,0.75,-1.12,-5.6,2.99,no
+GPT-6 Luna,zero-shot,EN-RU,268,1.87,2.99,-1.12,-4.1,1.87,no
+GPT-6 Luna,zero-shot,EN-UR,268,1.49,3.73,-2.24,-4.86,0.37,no
+GPT-6 Luna,CoT,RU-UR,268,1.87,-0.75,2.61,-1.13,6.72,no
+GPT-6 Luna,CoT,EN-RU,268,1.12,1.87,-0.75,-3.73,2.24,no
+GPT-6 Luna,CoT,EN-UR,268,2.99,1.12,1.87,-0.75,4.85,no
+Gemini 3.5 FL,zero-shot,RU-UR,268,4.85,2.61,2.24,-2.24,6.72,no
+Gemini 3.5 FL,zero-shot,EN-RU,268,2.61,6.34,-3.73,-7.09,-0.37,gap grows
+Gemini 3.5 FL,zero-shot,EN-UR,268,7.46,8.96,-1.49,-4.48,1.49,no
+Gemini 3.5 FL,CoT,RU-UR,268,0.0,1.87,-1.87,-5.97,1.87,no
+Gemini 3.5 FL,CoT,EN-RU,268,3.73,2.24,1.49,-0.75,3.73,no
+Gemini 3.5 FL,CoT,EN-UR,268,3.73,4.1,-0.37,-2.99,2.24,no
+Gemma 4 26B-A4B,zero-shot,RU-UR,268,11.19,11.19,0.0,-4.1,4.48,no
+Gemma 4 26B-A4B,zero-shot,EN-RU,268,8.96,7.09,1.87,-1.12,4.85,no
+Gemma 4 26B-A4B,zero-shot,EN-UR,268,20.15,18.28,1.87,-1.49,5.22,no
+Gemma 4 26B-A4B,CoT,RU-UR,268,2.24,2.24,0.0,-4.85,4.85,no
+Gemma 4 26B-A4B,CoT,EN-RU,268,12.31,11.94,0.37,-2.61,3.73,no
+Gemma 4 26B-A4B,CoT,EN-UR,268,14.55,14.18,0.37,-3.36,4.1,no

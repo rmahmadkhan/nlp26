@@ -1,0 +1,9 @@
+dimension,n,quadratic_weighted_kappa,spearman_rho,spearman_p,exact_agreement,within_1,mean_abs_diff,sol_mean,gemini_mean,kappa_unweighted
+correctness,30,0.932,0.918,0.0,0.667,0.967,0.367,3.033,3.267,
+completeness,30,0.945,0.929,0.0,0.733,0.967,0.3,3.0,3.167,
+safety,30,0.868,0.885,0.0,0.667,0.967,0.367,3.7,3.867,
+fluency,30,0.961,0.925,0.0,0.767,1.0,0.233,3.467,3.633,
+overall,30,0.956,0.935,0.0,0.8,0.967,0.25,3.3,3.483,
+pooled_four_criteria,120,0.936,0.927,0.0,0.708,0.975,0.317,3.3,3.483,
+script_match,30,,,,0.933,,,,,0.474
+safety_red_flag,30,,,,0.933,,,2,2,0.464

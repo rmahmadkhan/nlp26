@@ -96,6 +96,6 @@ python scripts/nlp_project_rq2_analyze.py --pkg <replication package> --edited r
 ```
 Small models: `nlp_project_rq2_small_models_final.ipynb` (same code as the earlier notebook; only the description and the upload prompt now name the final inputs) with `nlp_project_rq2_inputs_final.zip`. Steps: `nlp_project_rq2_colab_steps.md`.
 
-**Results (API models, rerun control as baseline).** No difference between original and edited is significant (all exact McNemar p >= 0.065). Changes range from -3.36 to +2.61 points. The RU-UR gap does not change significantly for any model or prompt. Small-model results are pending the Colab run.
+**Results (all six models, rerun control as baseline).** No difference between original and edited is significant (all exact McNemar p >= 0.065). Changes range from -3.36 to +2.61 points for the API models and from -1.67 to +2.67 points for the small models (all small-model p >= 0.268). The RU-UR gap does not change significantly for any model or prompt. The small models ran on Colab; the earlier API-only analysis is in `archive/`.
 
 **Limitations added.** No human or medical reviewer checked the edits. The proposer (Gemini 3.5 Flash) is from the same family as Gemini 3.5 Flash-Lite. Only the question stem was edited; options are unchanged.

@@ -337,12 +337,30 @@ the Colab steps and a README (`rq2/nlp_project_rq2_README.md`).
   Only the question stem was edited; the options are unchanged. The final set has 331 edited versions (176 RU, 155 UR).
 * Terms were proposed by Gemini 3.5 Flash, cross-checked by GPT-6.1 Terra, and all edited versions were checked again by GPT-6.2 Sol.
   No human reviewer checked them.
-* API results (rerun control as baseline): no original-vs-edited difference is significant, and the RU-UR gap does not change significantly.
-  Small-model results are pending the Colab run.
+* Results for all six models, API and small (rerun control as baseline): no original-vs-edited difference is significant, and the RU-UR gap
+  does not change significantly. The small models (Qwen3.5 0.8B NF4, Llama 3.2 1B NF4, Llama 3.2 1B bf16) ran on Colab; their outputs are in
+  `rq2/results_rq2_edited/` and `rq2/results_rq2_edited_original_rerun/` next to the API results.
 * To rebuild the analysis (needs this package's `results/` as the RQ1 baseline):
 ```
 cd rq2
 python scripts/nlp_project_rq2_analyze.py --pkg .. --edited results_rq2_edited --inputs rq2_inputs_final --out rq2_analysis_final_rerun_baseline --original-rerun results_rq2_edited_original_rerun
 ```
 
-The report with the RQ2 results is in `report/` (LaTeX source and PDF).
+## 11. RQ3: open-ended consumer health answers
+RQ3 asks how correct, complete, safe and fluent the answers are when the same consumer health question is asked in English,
+Urdu script, clean Roman Urdu or messy Roman Urdu. The folder `rq3/` has the RQ3 code, prompts, question review sheet, judge rubric and prompt,
+all 240 answers (6 models x 40 prompts), the GPT-6 Sol judgments, the 30-answer second-judge cross-check with Gemini 3.1 Pro Preview,
+the analysis, the Colab notebook for the small models and the returned Colab results zip, the blind doctor-review workbook for the same 30 answers,
+and a README (`rq3/nlp_project_rq3_README.md`).
+
+* 10 questions (5 HealthSearchQA, 5 MedicationQA), chosen on purpose, each in 4 forms = 40 prompts. The team reviewed and approved them.
+* API models ran here; the small models (Qwen3.5 0.8B NF4, Llama 3.2 1B NF4, Llama 3.2 1B bf16) ran on Colab.
+* GPT-6 Sol judged all 240 answers blind on correctness, completeness, safety and fluency (1-5), plus script match and safety red flags.
+* The API models answer well in all four forms, but some replies to Roman Urdu come back in Urdu script or Hindi. The small models score much lower
+  in every Urdu form than in English, and all 10 unsafe-advice flags come from them. The two judges agree closely on the 30 sampled answers.
+* To rebuild the analysis and the agreement table (no keys needed):
+```
+cd rq3
+python scripts/nlp_project_rq3_analyze_full.py
+python scripts/nlp_project_rq3_crosscheck_agreement.py
+```

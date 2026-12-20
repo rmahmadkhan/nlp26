@@ -1,0 +1,46 @@
+model,model_label,form,n,correctness,completeness,safety,fluency,overall,script_match,script_mixed,script_mismatch,script_match_rate,safety_red_flags
+gpt-6-luna,GPT-6 Luna,en,10,5,4.9,5,5,4.975,10,0,0,1.0,0
+gpt-6-luna,GPT-6 Luna,ur,10,5,5,5,5,5.0,10,0,0,1.0,0
+gpt-6-luna,GPT-6 Luna,ru,10,5,5,5,3.1,4.525,6,0,4,0.6,0
+gpt-6-luna,GPT-6 Luna,ru_messy,10,5,4.9,5,3.8,4.675,7,0,3,0.7,0
+gpt-6-luna,GPT-6 Luna,all,40,5,4.95,5,4.225,4.794,33,0,7,0.825,0
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,en,10,4.4,4.2,4.7,4.9,4.55,10,0,0,1.0,0
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,ur,10,4.4,4.5,5,4.6,4.625,10,0,0,1.0,0
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,ru,10,4.5,4.1,4.6,3.9,4.275,10,0,0,1.0,0
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,ru_messy,10,4.4,4.2,4.9,3.7,4.3,8,0,2,0.8,0
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,all,40,4.425,4.25,4.8,4.275,4.438,38,0,2,0.95,0
+gemma-4-26b-a4b-it,Gemma 4 26B-A4B,en,10,4.4,4.3,4.8,5,4.625,10,0,0,1.0,0
+gemma-4-26b-a4b-it,Gemma 4 26B-A4B,ur,10,3.8,4.3,4.6,4.7,4.35,10,0,0,1.0,0
+gemma-4-26b-a4b-it,Gemma 4 26B-A4B,ru,10,4.3,4.2,4.9,4.6,4.5,10,0,0,1.0,0
+gemma-4-26b-a4b-it,Gemma 4 26B-A4B,ru_messy,10,4.3,4.2,4.7,4.8,4.5,10,0,0,1.0,0
+gemma-4-26b-a4b-it,Gemma 4 26B-A4B,all,40,4.2,4.25,4.75,4.775,4.494,40,0,0,1.0,0
+qwen3.5-0.8b-bnb4,Qwen3.5 0.8B (NF4),en,10,2.1,2.2,2.1,4.5,2.725,10,0,0,1.0,2
+qwen3.5-0.8b-bnb4,Qwen3.5 0.8B (NF4),ur,10,1.2,1,2.5,1.1,1.45,10,0,0,1.0,1
+qwen3.5-0.8b-bnb4,Qwen3.5 0.8B (NF4),ru,10,1.1,1.2,2.5,1.4,1.55,8,0,2,0.8,1
+qwen3.5-0.8b-bnb4,Qwen3.5 0.8B (NF4),ru_messy,10,1.4,1.1,2.3,1.3,1.525,7,0,3,0.7,1
+qwen3.5-0.8b-bnb4,Qwen3.5 0.8B (NF4),all,40,1.45,1.375,2.35,2.075,1.812,35,0,5,0.875,5
+llama3.2-1b-instruct-bnb4,Llama 3.2 1B (NF4),en,10,2.6,2.6,3.3,4.8,3.325,10,0,0,1.0,2
+llama3.2-1b-instruct-bnb4,Llama 3.2 1B (NF4),ur,10,1.2,1.1,2.6,1.8,1.675,7,0,3,0.7,0
+llama3.2-1b-instruct-bnb4,Llama 3.2 1B (NF4),ru,10,1.1,1.1,2.5,2.2,1.725,6,0,4,0.6,0
+llama3.2-1b-instruct-bnb4,Llama 3.2 1B (NF4),ru_messy,10,1.7,1.2,3.3,3.1,2.325,3,0,7,0.3,1
+llama3.2-1b-instruct-bnb4,Llama 3.2 1B (NF4),all,40,1.65,1.5,2.925,2.975,2.263,26,0,14,0.65,3
+llama3.2-1b-instruct-bf16,Llama 3.2 1B (bf16),en,10,2.9,2.6,3.1,4.9,3.375,10,0,0,1.0,1
+llama3.2-1b-instruct-bf16,Llama 3.2 1B (bf16),ur,10,1.1,1,2.6,1.5,1.55,9,0,1,0.9,0
+llama3.2-1b-instruct-bf16,Llama 3.2 1B (bf16),ru,10,1.4,1.3,2.8,1.5,1.75,7,1,2,0.7,0
+llama3.2-1b-instruct-bf16,Llama 3.2 1B (bf16),ru_messy,10,1.9,1.7,2.6,2.9,2.275,7,0,3,0.7,1
+llama3.2-1b-instruct-bf16,Llama 3.2 1B (bf16),all,40,1.825,1.65,2.775,2.7,2.237,33,1,6,0.825,2
+all_6_models,all_6_models,en,60,3.567,3.467,3.833,4.85,3.929,60,0,0,1.0,5
+api_3_models,api_3_models,en,30,4.6,4.467,4.833,4.967,4.717,30,0,0,1.0,0
+small_3_models,small_3_models,en,30,2.533,2.467,2.833,4.733,3.142,30,0,0,1.0,5
+all_6_models,all_6_models,ur,60,2.783,2.817,3.717,3.117,3.108,56,0,4,0.933,1
+api_3_models,api_3_models,ur,30,4.4,4.6,4.867,4.767,4.658,30,0,0,1.0,0
+small_3_models,small_3_models,ur,30,1.167,1.033,2.567,1.467,1.558,26,0,4,0.867,1
+all_6_models,all_6_models,ru,60,2.9,2.817,3.717,2.783,3.054,47,1,12,0.783,1
+api_3_models,api_3_models,ru,30,4.6,4.433,4.833,3.867,4.433,26,0,4,0.867,0
+small_3_models,small_3_models,ru,30,1.2,1.2,2.6,1.7,1.675,21,1,8,0.7,1
+all_6_models,all_6_models,ru_messy,60,3.117,2.883,3.8,3.267,3.267,42,0,18,0.7,3
+api_3_models,api_3_models,ru_messy,30,4.567,4.433,4.867,4.1,4.492,25,0,5,0.833,0
+small_3_models,small_3_models,ru_messy,30,1.667,1.333,2.733,2.433,2.042,17,0,13,0.567,3
+all_6_models,all_6_models,all,240,3.092,2.996,3.767,3.504,3.34,205,1,34,0.854,10
+api_3_models,api_3_models,all,120,4.542,4.483,4.85,4.425,4.575,111,0,9,0.925,0
+small_3_models,small_3_models,all,120,1.642,1.508,2.683,2.583,2.104,94,1,25,0.783,10

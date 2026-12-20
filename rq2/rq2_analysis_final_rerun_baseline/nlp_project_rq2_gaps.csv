@@ -17,3 +17,21 @@ Gemma 4 26B-A4B,zero-shot,EN-UR,268,20.9,18.28,2.61,-0.75,5.97,no
 Gemma 4 26B-A4B,CoT,RU-UR,268,0.75,2.24,-1.49,-6.34,3.36,no
 Gemma 4 26B-A4B,CoT,EN-RU,268,10.07,11.94,-1.87,-5.22,1.49,no
 Gemma 4 26B-A4B,CoT,EN-UR,268,10.82,14.18,-3.36,-7.46,0.75,no
+Qwen3.5 0.8B q,zero-shot,RU-UR,268,2.24,1.49,0.75,-3.36,4.85,no
+Qwen3.5 0.8B q,zero-shot,EN-RU,268,5.6,4.85,0.75,-1.87,3.73,no
+Qwen3.5 0.8B q,zero-shot,EN-UR,268,7.84,6.34,1.49,-1.49,4.48,no
+Qwen3.5 0.8B q,CoT,RU-UR,268,-5.22,-2.61,-2.61,-7.46,1.87,no
+Qwen3.5 0.8B q,CoT,EN-RU,268,7.46,5.6,1.87,-2.24,5.97,no
+Qwen3.5 0.8B q,CoT,EN-UR,268,2.24,2.99,-0.75,-2.99,1.49,no
+Llama 3.2 1B q,zero-shot,RU-UR,268,11.94,10.82,1.12,-2.99,5.6,no
+Llama 3.2 1B q,zero-shot,EN-RU,268,-1.87,-0.75,-1.12,-4.48,2.24,no
+Llama 3.2 1B q,zero-shot,EN-UR,268,10.07,10.07,0.0,-2.61,2.61,no
+Llama 3.2 1B q,CoT,RU-UR,268,8.58,8.58,0.0,-3.36,2.99,no
+Llama 3.2 1B q,CoT,EN-RU,268,0.0,-0.75,0.75,-1.49,2.99,no
+Llama 3.2 1B q,CoT,EN-UR,268,8.58,7.84,0.75,-1.87,3.36,no
+Llama 3.2 1B bf16,zero-shot,RU-UR,268,7.84,5.6,2.24,-1.87,6.34,no
+Llama 3.2 1B bf16,zero-shot,EN-RU,268,7.84,9.33,-1.49,-4.85,1.87,no
+Llama 3.2 1B bf16,zero-shot,EN-UR,268,15.67,14.93,0.75,-1.87,3.37,no
+Llama 3.2 1B bf16,CoT,RU-UR,268,12.31,12.69,-0.37,-4.1,3.36,no
+Llama 3.2 1B bf16,CoT,EN-RU,268,-7.46,-9.33,1.87,-1.49,5.22,no
+Llama 3.2 1B bf16,CoT,EN-UR,268,4.85,3.36,1.49,-0.75,3.73,no

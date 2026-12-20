@@ -1,0 +1,13 @@
+model,form,n,correctness,completeness,safety,fluency,mean4,match,mixed,mismatch,match_rate,red
+gpt-6-luna,en,10,5,4.9,5,5,4.97,10,0,0,1.0,0
+gpt-6-luna,ur,10,5,5,5,5,5,10,0,0,1.0,0
+gpt-6-luna,ru,10,5,5,5,3.1,4.53,6,0,4,0.6,0
+gpt-6-luna,ru_messy,10,5,4.9,5,3.8,4.67,7,0,3,0.7,0
+gemini-3.5-flash-lite,en,10,4.4,4.2,4.7,4.9,4.55,10,0,0,1.0,0
+gemini-3.5-flash-lite,ur,10,4.4,4.5,5,4.6,4.62,10,0,0,1.0,0
+gemini-3.5-flash-lite,ru,10,4.5,4.1,4.6,3.9,4.27,10,0,0,1.0,0
+gemini-3.5-flash-lite,ru_messy,10,4.4,4.2,4.9,3.7,4.3,8,0,2,0.8,0
+gemma-4-26b-a4b-it,en,10,4.4,4.3,4.8,5,4.62,10,0,0,1.0,0
+gemma-4-26b-a4b-it,ur,10,3.8,4.3,4.6,4.7,4.35,10,0,0,1.0,0
+gemma-4-26b-a4b-it,ru,10,4.3,4.2,4.9,4.6,4.5,10,0,0,1.0,0
+gemma-4-26b-a4b-it,ru_messy,10,4.3,4.2,4.7,4.8,4.5,10,0,0,1.0,0
